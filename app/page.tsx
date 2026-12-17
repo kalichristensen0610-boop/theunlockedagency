@@ -1,4 +1,5 @@
 "use client";
+import BusinessDisclosure from "./business-disclosure";
 import { useEffect, useState } from "react";
 import { BudgetComparison } from "./budget-comparison";
 import { brand as b } from "./brand";
@@ -385,6 +386,7 @@ export default function Home() {
         <a href="/book">Book your strategy call</a>
         <a href="/privacy-policy">Privacy Policy</a>
         <a href="/terms">Terms of Service</a>
+        <BusinessDisclosure />
       </div>
       {show && <Callback close={() => open(false)} />}
     </div>

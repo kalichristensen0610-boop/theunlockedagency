@@ -1,4 +1,5 @@
 "use client";
+import BusinessDisclosure from "../business-disclosure";
 import {useEffect,useRef,useState} from "react";
 import {questions,keysFor,errorFor,cleanAnswers,type Answers} from "./questions";
 import Schedule from "./scheduler";
@@ -92,5 +93,6 @@ export default function Intake(){
  </div>
  </section>
  <div className="uf-foot"><span>Free strategy call · 30 min · Google Meet</span>{legal}</div>
+  <BusinessDisclosure />
  </main>;
 }
