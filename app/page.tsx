@@ -208,13 +208,14 @@ export default function Home() {
               <li>You send the estimate. Who follows up, and when?</li>
               <li>If the homeowner goes quiet, do follow-ups go out automatically?</li>
             </ol>
-            <p>I’ve seen $5,000 videos flop. Word of mouth, Google and Facebook can all bring people in. A better video won’t follow up on a quote.</p>
+            <p>I’ve seen contractors spend $5,000 on a video because someone told them they needed better content. I’ve seen those videos flop. Sometimes the best thing to film is the answer to a question you get on every estimate. And even the best video won’t follow up on a quote.</p>
             <p>Those conversations shaped what we built. In year one, we helped our clients generate <strong>over $20 million in revenue.</strong></p>
             <h3>Then we put our own money on the line.</h3>
-            <p>My husband, Caleb, brought years of sales and contracting experience. We put the same systems to work at <strong>Rugged American Exteriors</strong>, our North Texas contracting business, and collected seven figures in our first six months.</p>
-            <p>Caleb and I started adding up what a monthly retainer would’ve cost us. That was money for payroll, equipment and our family. We kept coming back to one question.</p>
+            <p>My husband, Caleb, brought years of sales and contracting experience. We put the same systems to work at <a className="rugged-link" href="https://ruggedamericanexteriors.com/" target="_blank" rel="noopener noreferrer">Rugged American Exteriors<span aria-hidden="true"> ↗</span></a>, our North Texas contracting business, and collected seven figures in our first six months.</p>
+            <p>Caleb and I started adding up what we’d have spent if we’d hired an agency to run our ads. Even at $2,500 a month, that’s <strong>$30,000 a year</strong> in retainers alone. After covering the cost of running it ourselves, what could we put back into the business? What could we bring home to our family?</p>
             <blockquote>“What if we built this for other owners and taught them to run it themselves?”</blockquote>
-            <p>That’s how <strong>The Unlocked Agency</strong> started. We build it in your accounts and work alongside you for 12 weeks. You own it from day one.</p>
+            <p>That’s exactly how <strong>The Unlocked Agency</strong> started. We believe you should hold the keys to your marketing from day one.</p>
+            <p>We build the system in your accounts and coach you for 12 weeks. Together, we decide what to film on the job, turn it into an ad and automate follow-up on open estimates. Then we trace paid jobs back to the ads that brought them in.</p>
             <div className="actions">{button}</div>
           </div>
         </section>

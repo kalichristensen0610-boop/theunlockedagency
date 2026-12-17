@@ -2029,6 +2029,9 @@ dialog.blueprint {
 .story .owner-portrait .photo.owners {max-width:100%}
 .portrait-note {font-size:13px;line-height:1.45;margin-top:14px;color:#cfcec6}
 .portrait-note span {white-space:nowrap;color:var(--g)}
+.story-text .rugged-link {font-weight:700;color:var(--g);text-decoration:underline;text-underline-offset:.18em;text-decoration-thickness:1px}
+.story-text .rugged-link:hover,.story-text .rugged-link:focus-visible {color:var(--paper)}
+.story-text .rugged-link span {white-space:nowrap}
 .story-text h2 {margin-bottom:30px}
 .story-text h2 em {display:block}
 .story-text h3 {font-size:clamp(28px,2.55vw,42px);line-height:1.12;letter-spacing:-.035em;color:var(--g);margin:36px 0 16px}
