@@ -13,7 +13,7 @@ export function Policy({title,children}:{title:string;children:ReactNode}){
   <h1>{title}</h1><p>Effective December 16, 2026</p>
   {children}
   <h2>Contact us</h2>
-  <p>The Unlocked Agency · Crowley, TX<br/><a href="mailto:info@theunlockedagency.com">info@theunlockedagency.com</a><br/><a href="tel:+16822903986">(682) 290-3986</a></p>
+  <p>The Unlocked Agency · Dallas–Fort Worth, TX<br/><a href="mailto:info@theunlockedagency.com">info@theunlockedagency.com</a><br/><a href="tel:+16822903986">(682) 290-3986</a></p>
   <p><a href="/privacy-policy">Privacy Policy</a> · <a href="/terms">Terms of Service</a> · <a href="/book">Book a strategy call</a></p>
  </main>
 }

@@ -13,6 +13,6 @@ export default function Book(){
  <h1>Book your free<br/>business strategy call</h1>
  <iframe title="Choose a time for a strategy call with Kali" src={url}/>
  <div className="below"><a href="/">The Unlocked Agency</a><a href={url} target="_blank" rel="noopener noreferrer">Open calendar separately</a><a href="/privacy-policy">Privacy Policy</a><a href="/terms">Terms of Service</a></div>
- <div className="below">Crowley, TX <a href="tel:+16822903986">(682) 290-3986</a><a href="mailto:info@theunlockedagency.com">info@theunlockedagency.com</a></div>
+ <div className="below">Dallas–Fort Worth, TX <a href="tel:+16822903986">(682) 290-3986</a><a href="mailto:info@theunlockedagency.com">info@theunlockedagency.com</a></div>
  </main>
 }
