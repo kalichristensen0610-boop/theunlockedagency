@@ -1941,32 +1941,10 @@ dialog.blueprint {
 
   .jobfeed li small {margin-top:3px}
 }
-.spend h2 {font-size:clamp(42px,5.3vw,88px);max-width:none}
-.spend-inputs,.spend-breakdown {display:grid;grid-template-columns:1fr 1fr;gap:5vw}
-.spend-slider span {display:flex;align-items:center;justify-content:space-between;gap:12px;font-weight:600}
-.spend-slider b {color:var(--g);font-size:clamp(19px,2vw,30px)}
-.spend-slider input {display:block;appearance:none;accent-color:var(--g);background:transparent center/100% 4px no-repeat;cursor:pointer;width:100%;margin:0;height:44px}
-.spend-slider input::-webkit-slider-thumb {appearance:none;width:20px;height:20px;border-radius:50%;background:var(--g);box-shadow:0 0 0 4px #14221e,0 0 0 5px #a4c65a88}
-.spend-breakdown {margin:26px 0 30px;grid-template-columns:1.2fr 1fr;align-items:stretch}
-.ad-bars {display:grid;align-content:center;gap:30px}
-.ad-bars span {display:flex;justify-content:space-between;align-items:baseline;gap:12px}
-.ad-bars b {white-space:nowrap;font-variant-numeric:tabular-nums}
-.ad-bars div div {background:#ffffff24;margin-top:12px}
-.ad-bars i {display:block;height:10px;background:var(--paper)}
-.ad-bars > div:last-child i {background:var(--g)}
-.spend-result {background:var(--g);color:var(--ink);padding:clamp(24px,3vw,52px);display:flex;flex-direction:column;justify-content:center}
-.spend-result span {font-weight:700}
-.spend-result strong {font:clamp(46px,5.6vw,92px)/1.2 "Times New Roman",serif;letter-spacing:-.055em;margin:12px 0}
-.spend-result p {opacity:1;font-size:clamp(16px,1.22vw,20px)}
-.spend small {display:block;opacity:.76;margin-top:18px;max-width:105ch}
-@media(max-width:819px){
-.hero .copy h1 {font-size:min(11vw,72px)}
-.spend-inputs,.spend-breakdown {grid-template-columns:1fr;gap:12px}
-.spend-breakdown {margin-top:12px;gap:24px}
-.spend-slider span,.ad-bars span {font-size:14px}
-}
-.spend-result strong {font-size:clamp(40px,4.65vw,80px)}
-@media(max-width:819px){.spend-result strong{font-size:clamp(32px,9.5vw,62px)}}
+.spend .grid {align-items:center}
+.spend h2 {margin:0;font-size:clamp(42px,5.3vw,88px)}
+.spend p {opacity:1;text-wrap:pretty}
+.spend strong {color:var(--g)}
 
 .story .photo.owners {
   position: relative;
