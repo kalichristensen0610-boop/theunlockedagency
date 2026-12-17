@@ -151,7 +151,7 @@ export default function Home() {
                 <span><em>in-house.</em></span>
               </h1>
               <p>
-                We build marketing systems for contractors and service-based businesses. Over 12 weeks, we work with you one-on-one to launch ads, track paying customers and teach your team to run it all.
+                We build marketing systems for contractors and service-based businesses. In 30 minutes a week for 12 weeks, we coach you on running your ads and tracking which jobs pay off.
               </p>
               <div className="independent">You own the accounts. No required retainer.</div>
               <div className="actions">{button}</div>
@@ -167,9 +167,8 @@ export default function Home() {
             </div>
           </div>
         </section>
-        <section className="track-record" aria-label="Our team’s experience and typical launch time">
+        <section className="track-record" aria-label="Client results and typical launch time">
           <dl className="wrap">
-            <div><dt>In marketing</dt><dd>10+ years</dd></div>
             <div><dt>Contractors served</dt><dd>200+</dd></div>
             <div><dt>Client revenue</dt><dd>$40M+</dd></div>
             <div><dt>Typical launch time</dt><dd>7 days</dd></div>
@@ -195,13 +194,23 @@ export default function Home() {
           </div>
         </div>
 
-        <ServiceExample />
+        <section className="wrap area grid handoff" aria-labelledby="three-options">
+          <div>
+            <div className="tag">Getting more work</div>
+            <h2 id="three-options">It used to feel like you had <em>three options.</em></h2>
+          </div>
+          <div className="choices">
+            <p><strong>Hire an agency.</strong> A $2,000–$5,000 monthly retainer can eat up a big part of your budget before you spend a dollar on ads.</p>
+            <p><strong>Buy shared leads.</strong> Ever paid for a lead through Angi or HomeAdvisor only to find three other contractors already called? Now you’re competing on price.</p>
+            <p><strong>Buy a course.</strong> Where do you fit 40 hours of lessons between estimates, jobs and payroll? And you still have to build everything yourself.</p>
+          </div>
+        </section>
         <section className="light" id="how">
           <div className="area wrap grid">
             <div>
-              <div className="tag">Our 12-week program</div>
+              <div className="tag">The fourth option · 12 weeks</div>
               <h2>We build it. <em>You learn to run it.</em></h2>
-              <p>You own your accounts from day one. We build around how you book work today, then coach you on your own campaigns in live, weekly video calls.</p>
+              <p>Our team handles the setup in accounts you own. Set aside 30 minutes a week to work with us face-to-face on your actual ads, bookings and profit.</p>
               <div className="actions">{button}</div>
             </div>
             <div className="steps">
@@ -212,7 +221,7 @@ export default function Home() {
                 ],
                 [
                   "Weeks 2–11 // Work side by side",
-                  "Every week, we spend 30 minutes with you or your team. We look at what’s left after ad spend and the cost of doing the work. Then we adjust your ads and budget together.",
+                  "We follow a lead from the first call to a paid invoice, subtract ad spend and job costs, then adjust your ads and budget together.",
                 ],
                 [
                   "Week 12 // Take the lead",
@@ -227,6 +236,7 @@ export default function Home() {
             </div>
           </div>
         </section>
+        <ServiceExample />
         <BudgetComparison />
         <section className="wrap area grid story">
           <div className={b.portrait ? "photo owners" : "photo"}>
@@ -239,7 +249,7 @@ export default function Home() {
           <div>
             <div className="tag">Our team</div>
             <h2>Why we built <em>The Unlocked Agency.</em></h2>
-            <p>We’ve spent more than a decade in marketing. We also run a service business here in North Texas. When the phone rings, we want to know which ad brought in the call, who followed up and what we made on the job.</p>
+            <p>We run a service business here in North Texas, too. When the phone rings, we want to know which ad brought in the call, who followed up and what we made on the job.</p>
             <p>We built this agency so you can answer those questions yourself. Want us to keep managing your ads because your calendar is full? We’d love to. Want to take it from here? That’s what we trained you for.</p>
             <div className="actions"><a className="story-link" href="/testimonials">Hear from business owners →</a></div>
           </div>
