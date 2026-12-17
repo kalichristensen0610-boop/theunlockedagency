@@ -2067,3 +2067,25 @@ dialog.blueprint {
   .video-stories {grid-template-columns:1fr;gap:36px}
   .video-stories h1 {font-size:clamp(38px,10vw,60px)}
 }
+
+.track-record dl {grid-template-columns:repeat(4,minmax(0,1fr))}
+.example .service-switch {display:flex;flex-wrap:wrap;gap:9px;margin-top:26px}
+.service-switch button {font-size:15px;min-height:44px;border:1px solid #ffffff59;padding:9px 17px;border-radius:30px}
+.service-switch button[aria-pressed=true] {background:var(--g);border-color:var(--g);color:var(--ink)}
+.service-switch button:hover {border-color:var(--g)}
+.service-path {margin:0;padding:0;list-style:none}
+.service-path li {display:grid;grid-template-columns:auto 1fr;gap:20px;border-top:1px solid #ffffff40;padding:22px 0}
+.service-path li>span {color:var(--g);font:italic 26px/1.1 Georgia,serif}
+.service-path strong {font:normal clamp(24px,2.1vw,34px)/1.14 "Times New Roman",serif;letter-spacing:-.025em}
+.service-path p {margin:7px 0 0;font-size:clamp(16px,1.15vw,19px);color:#d3d3ca}
+.example .service-invite {margin:0;padding-top:18px;border-top:1px solid #ffffff40;font-size:16px}
+.service-invite a,.story-link {color:var(--g);text-decoration:underline;text-underline-offset:4px}
+.story .photo.owners {max-width:490px}
+.story {border-top:1px solid #ffffff30}
+@media(max-width:700px){
+  .track-record dl {grid-template-columns:1fr 1fr;row-gap:24px;width:90%}
+  .track-record dl div:nth-child(3) {border-left:0}
+  .track-record dt {max-width:none}
+  .service-path li {gap:14px}
+  .service-switch button {font-size:14px;padding:9px 13px}
+}

@@ -27,8 +27,7 @@ export function BudgetComparison(){
       <div className="tag">Your marketing budget</div>
       <h2 id="spend-title">Where else could your <em>retainer go?</em></h2>
       <p style={{maxWidth:"65ch", marginBottom:"30px"}}>
-        Already have a marketing team? If they took over your campaigns, how much
-        more could you put into ads without increasing your monthly budget?
+        If you run your own ads, you can put the retainer toward growth or keep more of what you earn. Try your numbers below.
       </p>
       <div className="spend-inputs">
         <Slider label="Monthly budget (ads + retainer)" amount={budget} min={500} max={50000} step={250}
@@ -42,7 +41,7 @@ export function BudgetComparison(){
             <div aria-hidden="true"><i style={{width: (currentAds / budget * 100) + "%"}} /></div>
           </div>
           <div>
-            <span>Ad spend with your team <b>{money(budget)}/mo</b></span>
+            <span>If you reinvest it all <b>{money(budget)}/mo</b></span>
             <div aria-hidden="true"><i /></div>
           </div>
         </div>

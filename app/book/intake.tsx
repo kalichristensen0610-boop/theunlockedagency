@@ -54,7 +54,7 @@ export default function Intake(){
   try{
    const id=applicationId.current ||= crypto.randomUUID();
    const res=await fetch("/api/apply",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({id,answers,interest,consent:true}),signal:AbortSignal.timeout(16000)});
-   if(!res.ok||!(await res.json()).saved)throw Error();
+   if(!res.ok||!(await res.json() as {saved?: boolean}).saved)throw Error();
 
   }catch{
    lock.current=false;wait(false);

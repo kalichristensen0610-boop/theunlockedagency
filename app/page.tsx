@@ -118,7 +118,7 @@ export default function Home() {
     b.links.calendar ? location.assign(b.links.calendar) : open(true);
   const button = (
     <button className="cta book" onClick={book}>
-      Book a Strategy Call
+      Book a Free Call
     </button>
   );
   return (
@@ -145,17 +145,15 @@ export default function Home() {
         <section className="hero">
           <div className="wrap">
             <div className="copy">
-              <div className="tag">For service-based businesses</div>
+              <div className="tag">The anti-agency agency</div>
               <h1>
-                <span>Stop renting leads.</span>
-                <span><em>Own the system.</em></span>
+                <span>Bring marketing</span>
+                <span><em>in-house.</em></span>
               </h1>
               <p>
-                We build your lead generation system in accounts you own from day one.
-                Your first campaign typically goes live within a week. Over
-                12 weeks, we coach you to manage it in about 30 minutes a week.
+                We help service business owners run their own marketing. We build your website, connect your CRM and teach you to run ads that you can track all the way to a sale.
               </p>
-              <div className="independent">No required retainer. No shared leads.</div>
+              <div className="independent">You own the accounts. No required retainer.</div>
               <div className="actions">{button}</div>
             </div>
           </div>
@@ -169,24 +167,23 @@ export default function Home() {
             </div>
           </div>
         </section>
-        <section className="track-record" aria-label="Contractor results and typical launch time">
+        <section className="track-record" aria-label="Our team’s experience and typical launch time">
           <dl className="wrap">
+            <div><dt>In marketing</dt><dd>10+ years</dd></div>
             <div><dt>Contractors served</dt><dd>200+</dd></div>
-            <div><dt>In booked jobs</dt><dd>$40M</dd></div>
+            <div><dt>Client revenue</dt><dd>$40M+</dd></div>
             <div><dt>Typical launch time</dt><dd>7 days</dd></div>
           </dl>
         </section>
         <div className="strip">
-          <div className="trade-caption">For service-based pros with work worth showing off</div>
+          <div className="trade-caption">Built for service businesses</div>
           <div className="belt">
             {[0, 1, 2, 3].map((i) => (
               <div key={i} aria-hidden={i !== 0}>
                 {[
-                  "Med spas", "Aesthetics", "General contractors", "House cleaning", "Carpet cleaning",
-                  "Power washing", "Photography", "Remodeling", "Kitchens & baths", "Basements", "Roofing",
-                  "Decks & fences", "Painting", "Landscaping", "Concrete & coatings",
-                  "Windows & doors", "Siding", "Gutters", "Electrical",
-                  "HVAC", "Plumbing", "Pools", "Exterior cleaning", "And more",
+                  "Med spas", "Photography", "Contracting", "Aesthetics", "Health & wellness",
+                  "Landscaping", "Salons", "Professional services", "Fitness studios", "Home cleaning",
+                  "Event planning", "Roofing", "Dental practices", "HVAC", "Interior design", "Plumbing",
                 ].map((t) => (
                   <span key={t}>
                     {t}
@@ -198,51 +195,28 @@ export default function Home() {
           </div>
         </div>
 
-        <section
-          className="wrap area grid handoff"
-          aria-labelledby="lead-options"
-        >
-          <div>
-            <div className="tag">The anti-agency agency</div>
-            <h2 id="lead-options">
-              You used to have <em>three options.</em>
-            </h2>
-          </div>
-          <div className="choices">
-            <p><strong>Hire an agency.</strong> You get an experienced team, but ongoing management can cost $2,000–$5,000 a month before ad spend.</p>
-            <p><strong>Figure it out yourself.</strong> You spend evenings learning how to run ads, track calls and connect everything to your CRM.</p>
-            <p><strong>Buy a course.</strong> You could spend 40 hours learning how to run ads and still have to build the whole system yourself.</p>
-          </div>
-        </section>
+        <ServiceExample />
         <section className="light" id="how">
           <div className="area wrap grid">
             <div>
-              <div className="tag">12 weeks · Build &amp; Handoff</div>
-              <h2>
-                You get the keys <em>on day one.</em>
-              </h2>
-              <p>
-                We offer a fourth option. We build the system in your accounts and teach your team to
-                run it using your own campaigns. You have admin access from
-                the start and can see exactly where your budget goes.
-              </p>
+              <div className="tag">How it works · 12 weeks</div>
+              <h2>We build it. <em>You learn to run it.</em></h2>
+              <p>We start with how you book work today. We’ll keep the tools you like, show you where leads slip through and build the missing pieces in accounts you control from day one.</p>
               <div className="actions">{button}</div>
             </div>
             <div className="steps">
               {[
                 [
-                  "Week 1 // Build & launch",
-                  "We start with the services you want to book more often. Your customers, location and budget guide how we split your ad spend between Facebook, Google Search and, where eligible, Google Local Services Ads.",
-                  "We build ads and landing pages for those services, set up call tracking numbers and test every form and phone line. You can see which campaign brought in each lead in your existing CRM or one we set up for you.",
-                  "When someone requests a quote or consultation and opts in to texts, they get an immediate reply. If they don’t reply, a drip campaign follows up by text and email. We also help set up your Google Business Profile, automated review requests and AI-assisted replies.",
+                  "Week 1 // Launch together",
+                  "We connect your website, landing pages, call tracking and automated follow-up to your CRM. We launch your first ads together, typically within seven days.",
                 ],
                 [
-                  "Weeks 2–11 // Coaching",
-                  "Once a week, we spend 30 minutes one-on-one with you, your office manager or whoever will run the system. Together, we trace jobs and appointments back to the ads that brought them in and see which inquiries still need follow-up. When something needs to change, we show you how to edit an ad, adjust your budget or update a landing page.",
+                  "Weeks 2–11 // Work side by side",
+                  "Every week, we spend 30 minutes with you or your team. We look at what’s left after ad spend and the cost of doing the work. Then we adjust your ads and budget together.",
                 ],
                 [
-                  "Week 12 // Handoff",
-                  "Your team leads the weekly review. We’re there to answer questions. You leave with a written guide to running your campaigns and follow-up. From here, you can run everything in-house or keep us on for coaching or management. There’s no required retainer.",
+                  "Week 12 // Take the lead",
+                  "You run the review. You know how to change an ad, follow up with leads and decide where to spend your next dollar. You keep the playbook and all your accounts.",
                 ],
               ].map(([t, ...paragraphs]) => (
                 <article key={t}>
@@ -254,25 +228,6 @@ export default function Home() {
           </div>
         </section>
         <BudgetComparison />
-        <section className="light" aria-labelledby="retainer">
-          <div className="wrap area grid budget handoff">
-            <div>
-              <div className="tag">After week 12</div>
-              <h2 id="retainer">Your system. <em>Your call.</em></h2>
-              <p>
-                If your team is ready to take over, there’s no retainer to
-                keep paying. Some owners prefer working with us long term
-                because it makes more sense than hiring a full-time marketer.
-              </p>
-              <p>
-                Either way, your team keeps the same access to your accounts,
-                leads, automations and campaign history it had from the start.
-              </p>
-              <div className="actions">{button}</div>
-            </div>
-            <JobFeed />
-          </div>
-        </section>
         <section className="wrap area grid story">
           <div className={b.portrait ? "photo owners" : "photo"}>
             <img
@@ -282,38 +237,11 @@ export default function Home() {
             />
           </div>
           <div>
-            <div className="tag">Meet the owners</div>
-            <h2>Kali &amp; Caleb <em>Christensen</em></h2>
-            <p>
-              Within my first year at one of the country’s largest marketing
-              companies, I became the top sales rep in my market. I loved
-              working with contractors. But too often, what we delivered
-              fell short of what I’d promised them.
-            </p>
-            <p>
-              I was the one who’d asked them to trust me with thousands of
-              dollars. When all I could show them was a report full of clicks,
-              I felt like I’d let them down.
-            </p>
-            <p>
-              So I opened my own agency and asked contractors to show me
-              where they were losing work. Was it the time it took to return
-              a call? An estimate nobody followed up on? Their answers shaped
-              what we built. In our first year,
-              we helped businesses generate over $20 million in revenue.
-            </p>
-            <p>
-              My husband, Caleb, brought years of sales and contracting
-              experience. Together we built <strong>Rugged American Exteriors</strong>
-              {" "}in North Texas and collected seven figures in six months.
-            </p>
-            <p>
-              Building a business we could run on our own terms changed
-              our family’s life. We started {b.name} to help other families
-              do the same. If you choose to keep
-              working with us, we want it to be because we’ve earned it.
-            </p>
-            <p>— {b.founders}, Founders</p>
+            <div className="tag">Our team</div>
+            <h2>Why we built <em>The Unlocked Agency.</em></h2>
+            <p>We’ve spent more than a decade in marketing. We also run a service business here in North Texas. When the phone rings, we want to know which ad brought in the call, who followed up and what we made on the job.</p>
+            <p>We built this agency so you can answer those questions yourself. Want us to keep managing your ads because your calendar is full? We’d love to. Want to take it from here? That’s what we trained you for.</p>
+            <div className="actions"><a className="story-link" href="/testimonials">Hear from business owners →</a></div>
           </div>
         </section>
         <section className="light" id="faq">
@@ -324,36 +252,24 @@ export default function Home() {
             <div>
               {[
                 [
-                  "Is this a traditional marketing agency?",
-                  "We’re an agency that teaches you how to run your own marketing. We build in your ad account and CRM, explain the decisions as we go and coach you for 12 weeks. We never sell or share your leads.",
+                  "I’m just starting out. Can you help?",
+                  "Yes. Tell us what you sell and who you’d love to work with. We’ll help you decide what to build first and what can wait.",
                 ],
                 [
-                  "Do I have to wait 12 weeks to get access?",
-                  "No. You control your accounts from the day we start. You can review spending, see every lead and make changes throughout the build. Week 12 is when you take over the routine. You already have the keys.",
+                  "Can I keep my website or booking software?",
+                  "We’ll check your current setup together. Where your tools support it, we connect your booking or invoicing software to your CRM so you can follow a lead through to payment.",
                 ],
                 [
-                  "Do I have to keep paying you after week 12?",
-                  "No. There’s no required retainer after week 12. You can run the system yourself or choose a longer-term partnership for guidance or campaign management. You keep control either way.",
+                  "What can go live in seven days?",
+                  "Your first campaign typically launches within a week of getting access to your accounts, photos and offer details. A full website, custom integrations or ad approvals can take longer.",
                 ],
                 [
-                  "Is my business a fit?",
-                  "We work with service-based businesses across industries. Whether you run a med spa, offer aesthetics treatments, photograph weddings or own a contracting business, we build around the way your clients book consultations, appointments, sessions or estimates.",
+                  "Will I need to keep paying an agency?",
+                  "No. We quote the build and training together. Ongoing management is optional. You still budget for your ads, software and hosting.",
                 ],
                 [
-                  "How soon can we launch?",
-                  "A typical first campaign goes live within seven days of receiving account access, project photos and offer details. A new website, custom integrations or platform approvals can take longer.",
-                ],
-                [
-                  "How much time should I set aside?",
-                  "During weeks 2–11, we meet one-on-one for 30 minutes each week. After handoff, plan on about 30 minutes a week to review lead quality, compare bookings and adjust your ads. Calling customers, preparing estimates and creating new campaigns take additional time.",
-                ],
-                [
-                  "What will I pay for?",
-                  "We quote the 12-week build and coaching program based on your existing setup. You pay for ad spend, hosting and software separately. Those costs continue as long as you use the services.",
-                ],
-                [
-                  "Can I see results from businesses like mine?",
-                  "Yes. Tell us what services you offer and we’ll share relevant examples on the call. Your results depend on your market, budget and follow-up.",
+                  "What if I want to try a different ad platform?",
+                  "We’ll show you how to connect a new campaign to the same CRM, track where inquiries come from and compare the bookings each channel brings in.",
                 ],
               ].map(([q, a]) => (
                 <details key={q}>
@@ -366,12 +282,11 @@ export default function Home() {
         </section>
         <section className="wrap area end">
           <h2>
-            What would you like to <em>book more of?</em>
+            Let’s talk about <em>your business.</em>
           </h2>
           <p>
-            On your strategy call, we’ll choose a service to promote, outline
-            a campaign for your area and map out how to follow up. The plan
-            is yours whether you hire us or run it yourself.
+            Tell us what you want to book more of and what’s getting in the way.
+            We’ll spend 30 minutes talking through what we’d tackle first. No pressure to hire us.
           </p>
           <div className="actions">{button}</div>
         </section>
@@ -393,54 +308,49 @@ export default function Home() {
   );
 }
 
-const projectIdeas = [
-  ["Concrete driveway", "Fort Worth, TX", "Facebook", 11900],
-  ["Kitchen remodel", "Boise, ID", "Google Search", 38400],
-  ["Cedar fence", "Arlington, TX", "Instagram", 7650],
-  ["Roof replacement", "Frisco, TX", "Google Search", 18200],
-  ["Patio cover", "Burleson, TX", "Facebook", 14600],
-  ["Bathroom remodel", "Meridian, ID", "Instagram", 21500],
-] as const;
+const examples = [
+  { label: "Med spa", steps: [
+    ["Consultation request", "A client finds your Instagram ad and requests a skin consultation on your landing page."],
+    ["Appointment", "Your CRM records the ad and sends a booking link. Your team can see who still needs a call."],
+    ["Treatment revenue", "When the client books a treatment, you can trace the sale back to the ad."]
+  ]},
+  { label: "Photography", steps: [
+    ["Wedding inquiry", "A couple finds your portfolio through Google and asks about a date."],
+    ["Discovery call", "Your CRM saves the inquiry and sends your availability. A reminder prompts you to follow up on the proposal."],
+    ["Paid deposit", "With your invoices connected, you can see which search led to a deposit."]
+  ]},
+  { label: "Contracting", steps: [
+    ["Tracked call", "A homeowner calls about a patio from a Google ad. Call tracking records the source in your CRM."],
+    ["Estimate", "Your office schedules a visit and gets a reminder to follow up after the quote goes out."],
+    ["Completed job", "Compare the paid invoice with job costs and ad spend to see what you kept."]
+  ]},
+  { label: "Other services", steps: [
+    ["First inquiry", "A future client calls or fills out your form. You see where they came from in your CRM."],
+    ["Next step", "Your team sees who needs a call, a proposal or a link to book, all in one place."],
+    ["Paying client", "Track which inquiries turned into sales and use that history to plan your next campaign."]
+  ]}
+];
 
-function JobFeed() {
-  const [start, setStart] = useState(0);
-  const [playing, setPlaying] = useState(false);
-  useEffect(() => {
-    const motion = matchMedia("(prefers-reduced-motion: no-preference)");
-    const update = () => setPlaying(motion.matches);
-    update();
-    motion.addEventListener("change", update);
-    return () => motion.removeEventListener("change", update);
-  }, []);
-  useEffect(() => {
-    if (!playing) return;
-    const timer = setInterval(() => {
-      setStart(i => (i + projectIdeas.length - 1) % projectIdeas.length);
-    }, 6500);
-    return () => clearInterval(timer);
-  }, [playing]);
+function ServiceExample() {
+  const [selected, select] = useState(0);
   return (
-    <aside className="jobfeed" aria-label="What could you book next?">
-      <div className="tag">$40M in booked jobs</div>
-      <h3>What could you book next? <span aria-hidden="true">🔥</span></h3>
-      <ul aria-live={playing ? "off" : "polite"}>
-        {[0, 1, 2].map(offset => {
-          const [job, city, source, amount] = projectIdeas[(start + offset) % projectIdeas.length];
-          return (
-            <li key={job}>
-              <div><strong>{job}</strong><small>{city} · {source} ad</small></div>
-              <span>${amount.toLocaleString("en-US")}</span>
-            </li>
-          );
-        })}
-      </ul>
-      <div className="feed-controls">
-        <button onClick={() => setPlaying(!playing)}>{playing ? "Pause" : "Play"} feed</button>
-        <button onClick={() => {
-          setPlaying(false);
-          setStart((start + projectIdeas.length - 1) % projectIdeas.length);
-        }}>Next project →</button>
+    <section className="wrap area grid handoff example" aria-labelledby="lead-options">
+      <div>
+        <div className="tag">See how it connects</div>
+        <h2 id="lead-options">Which ad brought in <em>that client?</em></h2>
+        <p>Pick a business to follow a lead from the first click to a sale. We tailor the steps to the way you work.</p>
+        <div className="service-switch" role="group" aria-label="Choose a business example">
+          {examples.map(({label},index)=><button key={label} type="button" aria-pressed={selected===index} onClick={()=>select(index)}>{label}</button>)}
+        </div>
       </div>
-    </aside>
+      <div>
+        <ol aria-live="polite" aria-atomic="true" className="service-path">
+          {examples[selected].steps.map(([title,body],i)=>
+            <li key={title}><span aria-hidden="true">0{i+1}</span><div><strong>{title}</strong><p>{body}</p></div></li>
+          )}
+        </ol>
+        <p className="service-invite">Don’t see your industry? <a href="/book">Book a call anyway →</a></p>
+      </div>
+    </section>
   );
 }
