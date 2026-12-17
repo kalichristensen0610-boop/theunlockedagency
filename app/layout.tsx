@@ -2,7 +2,7 @@ import "./globals.css";
 import { brand as b } from "./brand";
 const title = b.name + " | Bring your marketing in-house";
 const description =
-  "Our team builds your website, connects your CRM and teaches you to run ads for your service business in 12 weeks. Book a free 30-minute call.";
+  "We build websites, connect CRMs and teach contractors and service-based businesses to run their own ads. Book a free 30-minute call.";
 export const metadata = {
   metadataBase: new URL(b.origin),
   title,

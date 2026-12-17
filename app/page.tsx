@@ -151,7 +151,7 @@ export default function Home() {
                 <span><em>in-house.</em></span>
               </h1>
               <p>
-                We help service business owners run their own marketing. We build your website, connect your CRM and teach you to run ads that you can track all the way to a sale.
+                We help contractors and service-based businesses run their own ads. We build your website, connect your CRM and show you which ads turn into paying jobs and appointments.
               </p>
               <div className="independent">You own the accounts. No required retainer.</div>
               <div className="actions">{button}</div>
@@ -176,14 +176,14 @@ export default function Home() {
           </dl>
         </section>
         <div className="strip">
-          <div className="trade-caption">Built for service businesses</div>
+          <div className="trade-caption">For contractors and service businesses ready to grow</div>
           <div className="belt">
             {[0, 1, 2, 3].map((i) => (
               <div key={i} aria-hidden={i !== 0}>
                 {[
-                  "Med spas", "Photography", "Contracting", "Aesthetics", "Health & wellness",
-                  "Landscaping", "Salons", "Professional services", "Fitness studios", "Home cleaning",
-                  "Event planning", "Roofing", "Dental practices", "HVAC", "Interior design", "Plumbing",
+                  "General contractors", "Roofing", "Concrete", "HVAC", "Plumbing", "Remodeling",
+                  "Landscaping", "Electrical", "Home cleaning", "Med spas", "Aesthetics",
+                  "Fitness studios", "Salons", "Health & wellness", "Professional services",
                 ].map((t) => (
                   <span key={t}>
                     {t}
@@ -252,8 +252,8 @@ export default function Home() {
             <div>
               {[
                 [
-                  "I’m just starting out. Can you help?",
-                  "Yes. Tell us what you sell and who you’d love to work with. We’ll help you decide what to build first and what can wait.",
+                  "Is my business a good fit?",
+                  "We work best with contractors and service business owners who are already booking work and ready to invest in ads and weekly training. If you’re newer and have those pieces in place, let’s talk.",
                 ],
                 [
                   "Can I keep my website or booking software?",
@@ -285,7 +285,7 @@ export default function Home() {
             Let’s talk about <em>your business.</em>
           </h2>
           <p>
-            Tell us what you want to book more of and what’s getting in the way.
+            Already booking jobs or appointments and ready to grow? Tell us what you’d like more of.
             We’ll spend 30 minutes talking through what we’d tackle first. No pressure to hire us.
           </p>
           <div className="actions">{button}</div>
@@ -309,20 +309,20 @@ export default function Home() {
 }
 
 const examples = [
-  { label: "Med spa", steps: [
+  { label: "Contractors", steps: [
+    ["Tracked call", "A homeowner calls about a patio from a Google ad. Call tracking records the source in your CRM."],
+    ["Estimate", "Your office schedules a visit and gets a reminder to follow up after the quote goes out."],
+    ["Completed job", "Compare the paid invoice with job costs and ad spend to see what you kept."]
+  ]},
+  { label: "Med spas", steps: [
     ["Consultation request", "A client finds your Instagram ad and requests a skin consultation on your landing page."],
     ["Appointment", "Your CRM records the ad and sends a booking link. Your team can see who still needs a call."],
     ["Treatment revenue", "When the client books a treatment, you can trace the sale back to the ad."]
   ]},
-  { label: "Photography", steps: [
-    ["Wedding inquiry", "A couple finds your portfolio through Google and asks about a date."],
-    ["Discovery call", "Your CRM saves the inquiry and sends your availability. A reminder prompts you to follow up on the proposal."],
-    ["Paid deposit", "With your invoices connected, you can see which search led to a deposit."]
-  ]},
-  { label: "Contracting", steps: [
-    ["Tracked call", "A homeowner calls about a patio from a Google ad. Call tracking records the source in your CRM."],
-    ["Estimate", "Your office schedules a visit and gets a reminder to follow up after the quote goes out."],
-    ["Completed job", "Compare the paid invoice with job costs and ad spend to see what you kept."]
+  { label: "Studios", steps: [
+    ["Trial class", "Someone finds your fitness studio through an ad and signs up for a trial class."],
+    ["First visit", "Your booking system sends a reminder. Your team can see who attended and who needs a new time."],
+    ["Membership", "When a visitor joins, you can see which campaign brought you a paying member."]
   ]},
   { label: "Other services", steps: [
     ["First inquiry", "A future client calls or fills out your form. You see where they came from in your CRM."],
@@ -337,7 +337,7 @@ function ServiceExample() {
     <section className="wrap area grid handoff example" aria-labelledby="lead-options">
       <div>
         <div className="tag">See how it connects</div>
-        <h2 id="lead-options">Which ad brought in <em>that client?</em></h2>
+        <h2 id="lead-options">Which ad landed <em>that job?</em></h2>
         <p>Pick a business to follow a lead from the first click to a sale. We tailor the steps to the way you work.</p>
         <div className="service-switch" role="group" aria-label="Choose a business example">
           {examples.map(({label},index)=><button key={label} type="button" aria-pressed={selected===index} onClick={()=>select(index)}>{label}</button>)}

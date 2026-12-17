@@ -2,7 +2,7 @@ import {validate} from "../fields";
 export const questions = [
  {name:"Stage", title:"Where are you in your business?", hint:"Tell us a little about your business, then pick a time for a free 30-minute chat with our team. No pressure to hire us.", choices:["I’m preparing to launch","I’m established but need more customers","I’m established and ready to scale","I want to bring marketing in-house"]},
  {name:"Contact",title:"Where can we reach you?",hint:"Our team will use these details to follow up about your strategy call."},
- {name:"Industry",title:"What kind of service do you offer?",hint:"Don’t see your industry? Choose “Another service business” and tell us what you do.",choices:["Med spa","Aesthetics & beauty","Photography & videography","Contracting & home services","Health & wellness","Professional services","Events & creative services","Other"]},
+ {name:"Industry",title:"What kind of service do you offer?",hint:"Don’t see your industry? Choose “Another service business” and tell us what you do.",choices:["Contracting & home services","Med spa","Aesthetics & beauty","Fitness & studios","Health & wellness","Professional services","Events & creative services","Other"]},
  {name:"Website",title:"Do you have a website?",choices:["Yes","No","It’s in progress"]},
  {name:"Systems",title:"What do you already have in place?",hint:"Select everything you use.",choices:["Website","Dedicated landing page","Google Business Profile","Google Ads","Facebook Ads","Instagram Ads","CRM","Automated follow-up","Online booking or scheduling","None of the above"]},
  {name:"Management",title:"Who manages your marketing?",choices:["I manage it myself","I pay a marketing agency","I have an internal team","I’m not actively marketing"]},

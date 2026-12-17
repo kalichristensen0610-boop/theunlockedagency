@@ -92,7 +92,7 @@ export default function Intake(){
  {k==="Contact"&&<div className="uf-contact">{input("Name","Your name","text","name")}{input("Business name","Current or planned name","text","organization")}{input("Email","you@business.com","email","email")}{input("Phone","Your phone number","tel","tel")}</div>}
  {k==="Contact"&&<small>We’ll receive your details for phone or email follow-up only when you submit at the end. Text updates are optional when you book.</small>}
  {k==="Revenue"&&input("Revenue","A range is fine, or leave blank")}
- {k==="Goals"&&input("Goals",a.Industry==="Med spa"||a.Industry==="Aesthetics & beauty"?"For example, book 15 more consultations a month.":a.Industry==="Photography & videography"?"For example, fill my next six weekends with sessions.":"For example, book five more clients a month.")}
+ {k==="Goals"&&input("Goals",a.Industry==="Med spa"||a.Industry==="Aesthetics & beauty"?"For example, book 15 more consultations a month.":a.Industry==="Fitness & studios"?"For example, turn 10 trial visits into memberships.":a.Industry==="Contracting & home services"?"For example, book five more estimates a week.":"For example, book five more clients a month.")}
  {single&&extra&&input(extra,k==="Website"?"example.com":k==="Industry"?"Describe your service":"Tell us more")}
  {isReview&&<form ref={reviewForm} id="strategy-application" name="Strategy call application" method="post" action="/api/apply" onSubmit={e=>e.preventDefault()} onKeyDown={e=>{if(e.key==="Enter"&&e.target instanceof HTMLInputElement)e.preventDefault()}}>
  <div className="uf-summary">{questions.map((item,n)=><div key={item.name}><div>{keysFor(item.name,a).map(field=><label key={field}>{field}
