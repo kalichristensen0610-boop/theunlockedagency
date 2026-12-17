@@ -113,8 +113,8 @@ export default function Home() {
           <a href="#lead-options">Job Calculator</a>
           <a href="#faq">FAQ</a>
         </nav>
-        <a href="#about" className="mobileStories">
-          Our Story
+        <a href="#recent-sales" className="mobileStories">
+          Client Wins
         </a>
         <button className="member" onClick={book}>
           Book a Call

@@ -52,8 +52,8 @@ export default function ClosedSales(){
     <div className="wrap">
       <div className="wins-head">
         <div>
-          <h2 id="sales-heading">What our clients <em>closed.</em></h2>
-          <p>Recent sales from local contractors and service businesses using the same system we teach.</p>
+          <h2 id="sales-heading">What our clients have <em>recently closed.</em></h2>
+          <p>These local contractors and service businesses use the same system we teach.</p>
         </div>
         <div className="wins-actions">
           <button className="wins-toggle" type="button" aria-expanded={expanded} aria-controls="sale-list" onClick={()=>setExpanded(!expanded)}>
@@ -78,6 +78,10 @@ export default function ClosedSales(){
           </li>
         )}
       </ul>
+      <div className="wins-book">
+        <p>Ready to bring your marketing in-house?</p>
+        <a className="cta" href="/book">Book Your Call <span aria-hidden="true">→</span></a>
+      </div>
     </div>
   </section>
 }
