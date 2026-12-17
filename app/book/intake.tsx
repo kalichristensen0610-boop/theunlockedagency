@@ -8,7 +8,7 @@ const letters="ABCDEFGHIJ";
 export default function Intake(){
  const [i,step]=useState(0),[a,set]=useState<Answers>({}),[err,warn]=useState(""),[busy,wait]=useState(false);
  const [editing,edit]=useState(false),heading=useRef<HTMLHeadingElement>(null),lock=useRef(false),ids=useRef(new Map<string,string>()),last=useRef("");
- const q=questions[i],k=q?.name,percent=Math.round((i+1)/total),multi=k==="Systems",selected=(a.Systems||"").split(" | ").filter(Boolean);
+ const q=questions[i],k=q?.name,percent=Math.round(100*(i+1)/total),multi=k==="Systems",selected=(a.Systems||"").split(" | ").filter(Boolean);
  const isReview=i===review,calendar=i>review;
  const jump=(n:number)=>{warn("");step(n)};
  useEffect(()=>{if(i>0||editing)heading.current?.focus({preventScroll:true});window.scrollTo(0,0)},[i,editing]);
@@ -62,7 +62,7 @@ export default function Intake(){
  {name==="Goals"?<textarea name={name} value={a[name]||""} placeholder={placeholder} rows={4} maxLength={800} onChange={e=>{warn("");set({...a,[name]:e.target.value})}}/>:
  <input name={name} type={type} autoComplete={auto} maxLength={160} value={a[name]||""} placeholder={placeholder} required={name!=="Revenue"} onChange={e=>{warn("");set({...a,[name]:e.target.value})}}/>}</label>;
  const legal=<div className="uf-links"><a href="/privacy-policy" target="_blank" rel="noreferrer">Privacy Policy</a><a href="/terms" target="_blank" rel="noreferrer">Terms of Service</a></div>;
- if(calendar)return <><div className="uf-complete" role="status">Application received · Choose a time below to confirm your call.</div><Schedule/></>;
+ if(calendar)return <><div className="uf-complete" role="status"><div role="progressbar" aria-label="Application progress" aria-valuenow={100} aria-valuemin={0} aria-valuemax={100} style={{height:5,background:"var(--g)",margin:"-13px 0 13px"}}/>100% · Application received. Choose a time below to confirm your call.</div><Schedule/></>;
  const extra=keysFor(k||"",a)[1];
  const single=!!q?.choices&&!multi;
  return <main className="uf">
