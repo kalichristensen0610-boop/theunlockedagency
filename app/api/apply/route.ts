@@ -1,14 +1,5 @@
-import { env } from "cloudflare:workers";
+import { save } from "../../records";
 import { groups, validate } from "../../fields";
-declare global {
-  namespace Cloudflare {
-    interface Env {
-      DB: D1Database;
-      GHL_INTAKE_URL?: string;
-      GHL_INTAKE_TOKEN?: string;
-    }
-  }
-}
 export async function POST(req: Request) {
   const bad = () => new Response(null, { status: 400 });
   if (
@@ -58,33 +49,6 @@ export async function POST(req: Request) {
     smsOptIn: false,
     emailMarketingOptIn: false,
   };
-  const result = await env.DB.prepare(
-    "INSERT OR IGNORE INTO applications(id,interest,email,answers) VALUES(?,?,?,?)",
-  )
-    .bind(data.id, data.interest, answers.Email, JSON.stringify(payload))
-    .run();
-  if (
-    result.meta.changes &&
-    env.GHL_INTAKE_URL?.startsWith("https://") &&
-    env.GHL_INTAKE_TOKEN
-  ) {
-    let status = "pending";
-    try {
-      const response = await fetch(env.GHL_INTAKE_URL, {
-        method: "POST",
-        redirect: "error",
-        signal: AbortSignal.timeout(4500),
-        headers: {
-          "Content-Type": "application/json",
-          Authorization: "Bearer " + env.GHL_INTAKE_TOKEN,
-        },
-        body: JSON.stringify(payload),
-      });
-      if (response.ok) status = "delivered";
-    } catch {}
-    await env.DB.prepare("UPDATE applications SET sync_status=? WHERE id=?")
-      .bind(status, data.id)
-      .run();
-  }
+  await save("callbacks",data.id,payload);
   return Response.json({ saved: true });
 }

@@ -1,1 +1,0 @@
-CREATE TABLE applications (id TEXT PRIMARY KEY, submitted_at TEXT DEFAULT CURRENT_TIMESTAMP, interest TEXT NOT NULL, email TEXT NOT NULL, answers TEXT NOT NULL, sync_status TEXT NOT NULL DEFAULT "local");

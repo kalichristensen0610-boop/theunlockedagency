@@ -1,5 +1,5 @@
 export const brand = {
-  origin: "https://agency-unlocked.tkyy67t28j.chatgpt.site",
+  origin: "https://theunlockedagency.com",
   name: "The Unlocked Agency",
   logo: "/the-unlocked-agency.svg",
   art: "/lock-body.webp",

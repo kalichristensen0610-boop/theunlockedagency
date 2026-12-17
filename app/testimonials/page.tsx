@@ -1,4 +1,4 @@
-import { env } from "cloudflare:workers";
+import { reviews } from "../records";
 import { brand } from "../brand";
 import Stories from "./stories";
 export const dynamic = "force-dynamic";
@@ -11,8 +11,5 @@ export const metadata = {
     ".",
 };
 export default async function Testimonials() {
-  const rows = await env.DB.prepare(
-    "SELECT id,author,business,quote FROM testimonials WHERE approved=1 AND permission=1 ORDER BY submitted_at DESC",
-  ).all<{ id: string; author: string; business: string; quote: string }>();
-  return <Stories reviews={rows.results} />;
+  return <Stories reviews={await reviews()} />;
 }

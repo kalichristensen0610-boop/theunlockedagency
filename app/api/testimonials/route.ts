@@ -1,4 +1,4 @@
-import { env } from "cloudflare:workers";
+import { save } from "../../records";
 import { validate } from "../../fields";
 export async function POST(req: Request) {
   const invalid = () => new Response(null, { status: 400 });
@@ -28,17 +28,7 @@ export async function POST(req: Request) {
     !validate("Email", data.email)
   )
     return invalid();
-  await env.DB.prepare(
-    "INSERT OR IGNORE INTO testimonials(id,author,business,email,quote,permission) VALUES(?,?,?,?,?,?)",
-  )
-    .bind(
-      data.id,
-      data.author.trim(),
-      data.business.trim(),
-      data.email.trim(),
-      data.quote.trim(),
-      data.permission === true ? 1 : 0,
-    )
-    .run();
+  const {id,author,business,email,quote,permission}=data;
+  await save("feedback",id,{id,author,business,email,quote,permission:permission===true,approved:false});
   return Response.json({ saved: true });
 }
