@@ -18,7 +18,6 @@ const sales = [
   ["Radiance Skin Studio", "Laser Treatment Package", 2800],
   ["Patriot Metal Buildings", "Custom 40×60 Shop", 96000],
   ["Blue Ridge Plumbing", "Whole-Home Repipe", 14200],
-  ["Wildflower Photography", "Luxury Wedding Collection", 6500],
   ["Southern Shade Outdoor Living", "Attached Patio Cover", 18750],
   ["Elevate Wellness", "Six-Month Wellness Program", 3200],
   ["Heritage Foundation Repair", "Residential Foundation Repair", 22400],
