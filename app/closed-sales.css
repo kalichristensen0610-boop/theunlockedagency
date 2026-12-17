@@ -1,0 +1,36 @@
+.wins {padding-bottom:clamp(42px,4vw,70px);scroll-margin-top:12px}
+.wins .wrap {border-top:1px solid #10101035;padding-top:clamp(30px,3vw,52px)}
+.wins-head,.wins-actions,.sale-line,.sale-line>span {display:flex;align-items:center}
+.wins-head {justify-content:space-between;gap:18px;flex-wrap:wrap}
+.wins h2 {font-size:clamp(38px,3.65vw,64px);margin:0 0 12px}
+.wins p {font-size:clamp(16px,1.14vw,19px);max-width:60ch;text-wrap:pretty}
+.wins-actions {gap:8px}
+.wins-actions button {display:inline-flex;align-items:center;justify-content:center;min-width:42px;min-height:42px;border:1px solid #10101050;border-radius:100px;font-size:20px}
+.wins-actions .wins-toggle {font-size:14px;font-weight:600;gap:10px;padding:0 16px;margin-right:5px}
+.wins-toggle span {font-size:18px}
+.wins-actions button:hover {color:var(--paper);background:var(--ink)}
+.sale-list {list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.sale-list li {padding:18px clamp(18px,1.6vw,28px) 22px;display:flex;flex-direction:column;border-radius:24px 24px 24px 5px;background:#fffefa;border:1px solid #1010101c;box-shadow:0 5px 14px #14221e08}
+.sale-line {justify-content:space-between;gap:6px;margin-bottom:12px;flex-wrap:wrap}
+.sale-line>span {gap:7px;font-size:11px;text-transform:uppercase;letter-spacing:.07em;font-weight:700;color:#40551b}
+.sale-line strong {font:normal clamp(25px,2.2vw,40px)/1.1 "Times New Roman",serif;letter-spacing:-.04em}
+.sale-list b {font-size:clamp(16px,1.2vw,21px);line-height:1.3}
+.sale-list li>span {font-size:15px;color:#55564f;margin-top:4px}
+@media(prefers-reduced-motion:no-preference){
+ .sale-list:not(.all-sales) li {animation:sale-arrive .35s ease-out}
+ @keyframes sale-arrive {from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}
+}
+@media(max-width:1110px){
+ .sale-list {grid-template-columns:repeat(2,minmax(0,1fr))}
+ .sale-list:not(.all-sales) li:nth-child(3) {display:none}
+}
+@media(max-width:740px){
+ .sale-list {grid-template-columns:1fr;margin-top:16px}
+ .sale-list:not(.all-sales) li:nth-child(2) {display:none}
+ .wins-actions {width:100%;gap:6px}
+ .wins-actions .wins-toggle {margin-right:auto}
+ .sale-line>span {letter-spacing:.025em;font-size:10px}
+}
+/* Reserve room for longer company names as the sales rotate. */
+.sale-list:not(.all-sales) li {min-height:166px}
+@media(max-width:370px){.sale-list:not(.all-sales) li {min-height:188px}}

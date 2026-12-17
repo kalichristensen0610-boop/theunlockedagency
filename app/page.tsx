@@ -1,4 +1,5 @@
 "use client";
+import ClosedSales from "./closed-sales";
 import BusinessDisclosure from "./business-disclosure";
 import { useEffect, useState } from "react";
 import { BudgetComparison } from "./budget-comparison";
@@ -143,25 +144,7 @@ export default function Home() {
             <div><dt>Typical launch time</dt><dd>7 days</dd></div>
           </dl>
         </section>
-        <div className="strip">
-          <div className="trade-caption">For contractors and service businesses ready to grow</div>
-          <div className="belt">
-            {[0, 1, 2, 3].map((i) => (
-              <div key={i} aria-hidden={i !== 0}>
-                {[
-                  "General contractors", "Roofing", "Concrete", "HVAC", "Plumbing", "Remodeling",
-                  "Landscaping", "Electrical", "Home cleaning", "Med spas", "Aesthetics",
-                  "Fitness studios", "Salons", "Health & wellness", "Professional services",
-                ].map((t) => (
-                  <span key={t}>
-                    {t}
-                    <b>//</b>
-                  </span>
-                ))}
-              </div>
-            ))}
-          </div>
-        </div>
+        <ClosedSales />
 
         <section className="wrap area grid handoff options" aria-labelledby="three-options">
           <div>
