@@ -1,39 +1,19 @@
-import { brand } from "../brand";
-
-export const metadata = {
-  title: "Book a strategy call with Kali | The Unlocked Agency",
-  description: "Meet Kali on Google Meet for a 30-minute strategy call about your business, your customers and your next campaign."
-};
-const scheduler = "https://api.leadconnectorhq.com/widget/booking/VYh0roM0ee0UWSP0BvAg";
-
-export default function Book() {
-  return <main className="call-page">
-    <style>{`
-      .call-page{max-width:1440px;margin:auto;padding:clamp(16px,3vw,42px)}
-      .call-page .call-home{display:inline-block;margin-bottom:24px;font-weight:bold;letter-spacing:.04em}
-      .call-grid{display:grid;grid-template-columns:minmax(260px,0.75fr) minmax(600px,1.55fr);gap:4vw;align-items:start}
-      .call-copy{padding-top:6vh}
-      .call-copy h1{font:normal clamp(44px,4.9vw,80px)/1.01 Georgia,serif;letter-spacing:-.047em;margin:20px 0}
-      .call-copy em,.call-copy small{color:var(--g)}
-      .call-copy p{font-size:17px;line-height:1.55;max-width:44ch}
-      .call-copy small{letter-spacing:.13em;font-weight:bold;text-transform:uppercase}
-      .call-page iframe{width:100%;display:block;border:0;background:white;border-radius:14px;height:clamp(580px,78dvh,1050px)}
-      .call-links{font-size:14px;display:flex;flex-wrap:wrap;gap:10px 24px;padding:14px 0}
-      .call-links a{text-decoration:underline;text-underline-offset:4px}
-      @media(max-width:990px){.call-grid{display:block}.call-copy{padding:0}.call-copy h1{font-size:clamp(37px,7vw,54px);margin:10px 0}.call-copy p{font-size:15px;max-width:65ch;margin:10px 0 18px}.call-page iframe{height:86dvh;min-height:460px}.call-page .call-home{margin-bottom:18px}}
-    `}</style>
-    <a className="call-home" href="/">← {brand.name}</a>
-    <div className="call-grid">
-      <div className="call-copy">
-        <small>Strategy call · 30 minutes · Google Meet</small>
-        <h1>Let’s unlock <em>your business.</em></h1>
-        <p>Tell me a little about where you’re at, what you want to do and where you want to go. I’ll use your answers to make the most of our strategy call.</p>
-        <p>Choose a time after you complete the form. You’ll get a Google Meet link by email once you book.</p>
-      </div>
-      <div>
-        <iframe title="Schedule your strategy call with Kali" src={scheduler} allow="fullscreen" />
-        <div className="call-links"><a href={scheduler} target="_blank" rel="noopener noreferrer">Open calendar in a new tab ↗</a><a href="mailto:info@theunlockedagency.com">Email Kali</a><a href="/privacy-policy">Privacy Policy</a><a href="/terms">Terms of Service</a></div>
-      </div>
-    </div>
-  </main>
+export const metadata = {title:"Book a free strategy call | The Unlocked Agency",description:"Choose a time for a free 30-minute strategy call with Kali on Google Meet."};
+const url="https://api.leadconnectorhq.com/widget/booking/VYh0roM0ee0UWSP0BvAg";
+export default function Book(){
+ return <main className="ua-book">
+ <style>{`
+ .ua-book{background:white;color:#141414;min-height:100dvh;text-align:center;padding:clamp(26px,4vw,64px) 12px 30px}
+ .ua-book h1{font:700 clamp(32px,3.55vw,51px)/1.18 Georgia,"Times New Roman",serif;letter-spacing:-.035em;margin:0 auto 36px;text-transform:none;max-width:900px}
+ .ua-book iframe{border:0;display:block;width:100%;height:735px;max-width:1120px;background:white;margin:0 auto}
+ .ua-book .below{font:14px/1.6 Arial,sans-serif;color:#494949;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:center;align-items:center;margin:16px auto}
+ .ua-book a{text-decoration:underline;text-underline-offset:3px}
+ .ua-book a:hover{color:#476315}
+ @media(max-width:680px){.ua-book{padding-inline:0}.ua-book h1{margin-bottom:16px;padding-inline:10px}.ua-book iframe{height:920px}.ua-book .below{padding:0 16px}}
+ `}</style>
+ <h1>Book your free<br/>business strategy call</h1>
+ <iframe title="Choose a time for a strategy call with Kali" src={url}/>
+ <div className="below"><a href="/">The Unlocked Agency</a><a href={url} target="_blank" rel="noopener noreferrer">Open calendar separately</a><a href="/privacy-policy">Privacy Policy</a><a href="/terms">Terms of Service</a></div>
+ <div className="below">1120 Birchwood Drive, Crowley, TX 76036 <a href="tel:+16822903986">(682) 290-3986</a><a href="mailto:info@theunlockedagency.com">info@theunlockedagency.com</a></div>
+ </main>
 }
