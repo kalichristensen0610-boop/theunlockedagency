@@ -199,19 +199,22 @@ export default function Home() {
           <div className="story-text">
             <div className="tag">Our story · In Kali’s words</div>
             <h2 id="owners-name">Kali &amp; Caleb <em>Christensen</em></h2>
-            <p>I grew up in the trades. My dad and much of my family worked in contracting. So when I got my start in marketing ten years ago at one of the country’s largest marketing companies, I had a soft spot for contractors.</p>
-            <p>Within my first year, I became a top sales rep in my market. I was also the one contractors called when we fell short of what I’d promised.</p>
-            <p>If a contractor trusted me with $5,000, I wanted to tell them how much went toward ads, how much went to fees and which jobs they booked because of it. Too often, I had a report full of clicks and couldn’t answer those questions.</p>
-            <h3>So I started asking different questions.</h3>
-            <p>When I opened my own agency, I asked contractors and service business owners to show me where they were losing work. How long did it take to return a call? Who followed up on estimates? When the phone got quiet, did we need a better video of the crew at work, or was there a stack of open quotes worth revisiting?</p>
-            <p>Their answers shaped what we built. In our first year, we helped those business owners generate <strong>over $20 million in revenue.</strong></p>
+            <p>I grew up in the trades. My family ran contracting businesses, so I’ve always had a soft spot for contractors.</p>
+            <p>Ten years ago, I started selling ads at one of the country’s largest marketing companies. Within a year, I was a top rep in my market. But my job ended right where I saw the biggest gaps.</p>
+            <h3>What happened after the phone rang?</h3>
+            <p>I think in systems. When I opened my own agency, I’d ask owners to walk me through their last lead.</p>
+            <ol className="story-questions">
+              <li>You miss a call while you’re on a roof. Does your system flag it for a callback?</li>
+              <li>You send the estimate. Who follows up, and when?</li>
+              <li>If the homeowner goes quiet, do follow-ups go out automatically?</li>
+            </ol>
+            <p>I’ve seen $5,000 videos flop. Word of mouth, Google and Facebook can all bring people in. A better video won’t follow up on a quote.</p>
+            <p>Those conversations shaped what we built. In year one, we helped our clients generate <strong>over $20 million in revenue.</strong></p>
             <h3>Then we put our own money on the line.</h3>
-            <p>My husband, Caleb, brought years of sales and contracting experience. Together, we started <strong>Rugged American Exteriors</strong> here in North Texas to put our approach to the test. In our first six months, we collected seven figures in revenue.</p>
-            <p>Now when a homeowner calls while we’re out on a job, it’s our estimate on the line. Every dollar we spend on marketing is a dollar we could put toward a truck, equipment or payroll.</p>
-            <p>Why should you have to pay the equivalent of another salary just to keep your ads running? And why should canceling a retainer mean losing the website, leads and systems you paid to build?</p>
-            <p>You know your customers and your craft better than anyone. You know when an ad sounds like you. At <strong>The Unlocked Agency</strong>, we build everything in accounts you own and sit down with you every week for 12 weeks to teach you how to run it.</p>
-            <p>Building a business on our own terms changed our family’s life. We started The Unlocked Agency because a monthly retainer shouldn’t stand between another family and that same opportunity.</p>
-            <blockquote>“If you choose to keep working with us, we want it to be because we’ve earned it.”</blockquote>
+            <p>My husband, Caleb, brought years of sales and contracting experience. We put the same systems to work at <strong>Rugged American Exteriors</strong>, our North Texas contracting business, and collected seven figures in our first six months.</p>
+            <p>Caleb and I started adding up what a monthly retainer would’ve cost us. That was money for payroll, equipment and our family. We kept coming back to one question.</p>
+            <blockquote>“What if we built this for other owners and taught them to run it themselves?”</blockquote>
+            <p>That’s how <strong>The Unlocked Agency</strong> started. We build it in your accounts and work alongside you for 12 weeks. You own it from day one.</p>
             <div className="actions">{button}</div>
           </div>
         </section>

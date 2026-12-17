@@ -2033,7 +2033,12 @@ dialog.blueprint {
 .story-text h2 em {display:block}
 .story-text h3 {font-size:clamp(28px,2.55vw,42px);line-height:1.12;letter-spacing:-.035em;color:var(--g);margin:36px 0 16px}
 .story-text p {font-size:clamp(17px,1.22vw,20px);line-height:1.65;max-width:58ch;opacity:.92}
-.story-text blockquote {margin:32px 0 0;padding:24px 0 0;border-top:1px solid #ffffff47;color:var(--g);font:italic clamp(28px,2.6vw,44px)/1.14 "Times New Roman",serif;letter-spacing:-.028em}
+.story-questions {list-style:none;margin:22px 0 24px;padding:0;max-width:58ch}
+.story-questions li {position:relative;padding:0 0 16px 26px;font-size:clamp(16px,1.16vw,19px);line-height:1.5}
+.story-questions li:last-child {padding-bottom:0}
+.story-questions li::before {content:"";position:absolute;left:0;top:.48em;width:9px;height:9px;border-radius:50%;background:var(--g)}
+.story-questions li:not(:last-child)::after {content:"";position:absolute;top:calc(.48em + 9px);bottom:-.48em;left:4px;border-left:1px solid #a4c65a70}
+.story-text blockquote {margin:30px 0 24px;padding:0 0 0 20px;border-left:3px solid var(--g);color:var(--g);font:italic clamp(28px,2.6vw,44px)/1.14 "Times New Roman",serif;letter-spacing:-.028em}
 @media(min-width:820px){
   .story.grid {grid-template-columns:.9fr 1.1fr}
   .owner-portrait {position:sticky;top:7vh;max-width:min(520px,64vh)}
