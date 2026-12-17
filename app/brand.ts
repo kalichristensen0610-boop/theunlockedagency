@@ -14,7 +14,7 @@ export const brand = {
     green: "#A4C65A",
     charcoal: "#292929",
   },
-  links: { login: "", calendar: "", crmCheckout: "", privacy: "" },
+  links: { login: "", calendar: "/book", crmCheckout: "", privacy: "/privacy-policy" },
   studies: [] as { title: string; story: string; link: string }[],
 };
 export const offers = [

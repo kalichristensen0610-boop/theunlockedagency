@@ -380,6 +380,11 @@ export default function Home() {
         <a href="/testimonials">Testimonials</a>
         <a href="#top">Back to top</a>
       </footer>
+      <div className="wrap" style={{display:"flex",gap:24,flexWrap:"wrap",paddingBottom:36,fontSize:14}}>
+        <a href="/book">Book your strategy call</a>
+        <a href="/privacy-policy">Privacy Policy</a>
+        <a href="/terms">Terms of Service</a>
+      </div>
       {show && <Callback close={() => open(false)} />}
     </div>
   );
