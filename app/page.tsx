@@ -118,7 +118,7 @@ export default function Home() {
     b.links.calendar ? location.assign(b.links.calendar) : open(true);
   const button = (
     <button className="cta book" onClick={book}>
-      Book a Free Call
+      Book a Call
     </button>
   );
   return (
@@ -151,7 +151,7 @@ export default function Home() {
                 <span><em>in-house.</em></span>
               </h1>
               <p>
-                We help contractors and service-based businesses run their own ads. We build your website, connect your CRM and show you which ads turn into paying jobs and appointments.
+                We build marketing systems for contractors and service-based businesses. Over 12 weeks, we work with you one-on-one to launch ads, track paying customers and teach your team to run it all.
               </p>
               <div className="independent">You own the accounts. No required retainer.</div>
               <div className="actions">{button}</div>
@@ -199,9 +199,9 @@ export default function Home() {
         <section className="light" id="how">
           <div className="area wrap grid">
             <div>
-              <div className="tag">How it works · 12 weeks</div>
+              <div className="tag">Our 12-week program</div>
               <h2>We build it. <em>You learn to run it.</em></h2>
-              <p>We start with how you book work today. We’ll keep the tools you like, show you where leads slip through and build the missing pieces in accounts you control from day one.</p>
+              <p>You own your accounts from day one. We build around how you book work today, then coach you on your own campaigns in live, weekly video calls.</p>
               <div className="actions">{button}</div>
             </div>
             <div className="steps">
@@ -253,7 +253,11 @@ export default function Home() {
               {[
                 [
                   "Is my business a good fit?",
-                  "We work best with contractors and service business owners who are already booking work and ready to invest in ads and weekly training. If you’re newer and have those pieces in place, let’s talk.",
+                  "We work best with contractors and service business owners who are already booking work, have a budget for growth and want to learn how to run their marketing. You or someone on your team should be able to join us for 30 minutes each week.",
+                ],
+                [
+                  "What happens on the first call?",
+                  "You’ll meet the team you’d work with. We’ll talk about where you want to take your business, what we’d build together and the time and budget involved. Then we’ll decide together whether the 12-week program makes sense.",
                 ],
                 [
                   "Can I keep my website or booking software?",
@@ -285,8 +289,8 @@ export default function Home() {
             Let’s talk about <em>your business.</em>
           </h2>
           <p>
-            Already booking jobs or appointments and ready to grow? Tell us what you’d like more of.
-            We’ll spend 30 minutes talking through what we’d tackle first. No pressure to hire us.
+            Where do you want to take it, and what systems will you need to get there?
+            Meet our team face-to-face on Google Meet for 30 minutes. We’ll talk through the investment and decide together if our 12-week program fits.
           </p>
           <div className="actions">{button}</div>
         </section>
@@ -298,7 +302,7 @@ export default function Home() {
       </footer>
       <div className="wrap" style={{display:"flex",gap:24,flexWrap:"wrap",paddingBottom:36,fontSize:14}}>
         <span style={{width:"100%"}}>The Unlocked Agency · Dallas–Fort Worth, TX · <a href="mailto:info@theunlockedagency.com">info@theunlockedagency.com</a> · <a href="tel:+16822903986">(682) 290-3986</a></span>
-        <a href="/book">Book your strategy call</a>
+        <a href="/book">Book a call</a>
         <a href="/privacy-policy">Privacy Policy</a>
         <a href="/terms">Terms of Service</a>
         <BusinessDisclosure />
@@ -349,7 +353,7 @@ function ServiceExample() {
             <li key={title}><span aria-hidden="true">0{i+1}</span><div><strong>{title}</strong><p>{body}</p></div></li>
           )}
         </ol>
-        <p className="service-invite">Don’t see your industry? <a href="/book">Book a call anyway →</a></p>
+        <p className="service-invite">Don’t see your industry? <a href="/book">Tell us about your business →</a></p>
       </div>
     </section>
   );

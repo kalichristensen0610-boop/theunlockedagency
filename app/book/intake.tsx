@@ -74,12 +74,12 @@ export default function Intake(){
  return <main className="uf">
  <div className="uf-bar"><a href="/" aria-label="The Unlocked Agency home"><img src="/the-unlocked-agency.svg" alt="The Unlocked Agency"/></a><a href="/" className="uf-close" aria-label="Close form">×</a></div>
  <section className="uf-box">
- <div className="uf-meter"><span>Strategy call &nbsp; / &nbsp; {i+1} of {total}</span><b>{percent}%</b></div>
+ <div className="uf-meter"><span>Book a call &nbsp; / &nbsp; {i+1} of {total}</span><b>{percent}%</b></div>
  <div className="uf-track" role="progressbar" aria-label="Application progress" aria-valuenow={percent} aria-valuemin={0} aria-valuemax={100}><div style={{width:percent+"%"}}/></div>
  {i>0&&!editing&&<button type="button" className="uf-back" disabled={busy} onClick={()=>jump(i-1)}>← Back</button>}
  <div className="uf-content" key={i}>
  <h1 tabIndex={-1} ref={heading}>{isReview?"Ready to book your call?":q.title}</h1>
- {(q?.hint||isReview)&&<p>{isReview?"Review your answers, then choose a time for your free 30-minute Google Meet with our team.":q.hint}</p>}
+ {(q?.hint||isReview)&&<p>{isReview?"Review your answers, then choose a time to meet our team. We’ll talk through your goals, the investment and whether the program fits.":q.hint}</p>}
  {q?.choices&&<div className={"uf-options"+(q.choices.length>5?" uf-columns":"")}>{q.choices.map((v,n)=>{
  const checked=multi?selected.includes(v):a[k]===v;
  return <button key={v} aria-pressed={checked} type="button" onClick={()=>toggle(v)}><span>{checked?"✓":multi?"":letters[n]}</span>{v==="Other"&&k==="Industry"?"Another service business":v}</button>
@@ -102,7 +102,7 @@ export default function Intake(){
  </div>}
  </div>
  </section>
- <div className="uf-foot"><span>Free strategy call · 30 min · Google Meet</span>{legal}</div>
+ <div className="uf-foot"><span>Meet our team · 30 min · Google Meet</span>{legal}</div>
   <BusinessDisclosure />
  </main>;
 }

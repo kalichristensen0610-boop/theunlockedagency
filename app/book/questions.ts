@@ -1,7 +1,7 @@
 import {validate} from "../fields";
 export const questions = [
- {name:"Stage", title:"Where are you in your business?", hint:"Tell us a little about your business, then pick a time for a free 30-minute chat with our team. No pressure to hire us.", choices:["I’m preparing to launch","I’m established but need more customers","I’m established and ready to scale","I want to bring marketing in-house"]},
- {name:"Contact",title:"Where can we reach you?",hint:"Our team will use these details to follow up about your strategy call."},
+ {name:"Stage", title:"Where is your business today?", hint:"This call is for owners ready to invest in their growth. Tell us where you’re headed, then meet the team who would build your systems and coach you for 12 weeks.", choices:["I’m preparing to launch","I’m established but need more customers","I’m established and ready to scale","I want to bring marketing in-house"]},
+ {name:"Contact",title:"Where can we reach you?",hint:"Our team will use these details to follow up about your call."},
  {name:"Industry",title:"What kind of service do you offer?",hint:"Don’t see your industry? Choose “Another service business” and tell us what you do.",choices:["Contracting & home services","Med spa","Aesthetics & beauty","Fitness & studios","Health & wellness","Professional services","Events & creative services","Other"]},
  {name:"Website",title:"Do you have a website?",choices:["Yes","No","It’s in progress"]},
  {name:"Systems",title:"What do you already have in place?",hint:"Select everything you use.",choices:["Website","Dedicated landing page","Google Business Profile","Google Ads","Facebook Ads","Instagram Ads","CRM","Automated follow-up","Online booking or scheduling","None of the above"]},
@@ -10,7 +10,7 @@ export const questions = [
  {name:"Investment",title:"What do you invest in marketing each month?",hint:"Include ad spend, agency fees and marketing tools.",choices:["$0","Under $1,000","$1,000–$2,999","$3,000–$4,999","$5,000–$9,999","$10,000+"]},
  {name:"Revenue",title:"What’s your monthly revenue?",hint:"Optional. A rough range is enough to help us set realistic goals."},
  {name:"Goals",title:"What would you like to achieve in the next 90 days?",hint:"Think about the clients, appointments, projects or revenue you’re working toward."},
- {name:"Timeline",title:"When would you like to start?",choices:["As soon as possible","Within 30 days","Within 90 days","I’m exploring my options"]},
+ {name:"Timeline",title:"If we’re a fit, when would you be ready to invest?",hint:"Our 12-week program includes a custom build and weekly coaching. We’ll discuss the cost together on the call.",choices:["As soon as possible","Within 30 days","Within 90 days","I’m exploring my options"]},
 ];
 export type Answers=Record<string,string>;
 export const contacts=["Name","Business name","Email","Phone"];
