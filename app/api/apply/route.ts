@@ -1,3 +1,4 @@
+import {cleanAnswers} from "../../book/questions";
 import { save } from "../../records";
 import { groups, validate } from "../../fields";
 export async function POST(req: Request) {
@@ -17,7 +18,7 @@ export async function POST(req: Request) {
   }
   if (
     !data ||
-    !["ownership", "managed", "blueprint", "crm", "callback"].includes(
+    !["ownership", "managed", "blueprint", "crm", "callback", "strategy", "strategy-contact"].includes(
       data.interest,
     ) ||
     data.consent !== true ||
@@ -25,6 +26,9 @@ export async function POST(req: Request) {
     !/^([a-f0-9-]{36})$/.test(data.id)
   )
     return bad();
+  const strategy = data.interest === "strategy" || data.interest === "strategy-contact";
+  const intake = strategy ? cleanAnswers(data.answers, data.interest === "strategy-contact") : null;
+  if(strategy && !intake) return bad();
   const keys =
     data.interest === "callback"
       ? ["Name", "Email", "Phone", "Best time"]
@@ -32,13 +36,13 @@ export async function POST(req: Request) {
         ? groups.flat()
         : groups[0].slice(0, 3);
   if (
-    !keys.every(
+    !strategy && !keys.every(
       (k) =>
         typeof data.answers[k] === "string" && validate(k, data.answers[k]),
     )
   )
     return bad();
-  const answers = Object.fromEntries(
+  const answers = intake ?? Object.fromEntries(
     keys.map((k) => [k, data.answers[k].trim()]),
   );
   const payload = {

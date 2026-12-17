@@ -1,0 +1,96 @@
+"use client";
+import {useEffect,useRef,useState} from "react";
+import {questions,keysFor,errorFor,cleanAnswers,type Answers} from "./questions";
+import Schedule from "./scheduler";
+import "./intake.css";
+const review=questions.length, total=review+2;
+const letters="ABCDEFGHIJ";
+export default function Intake(){
+ const [i,step]=useState(0),[a,set]=useState<Answers>({}),[err,warn]=useState(""),[busy,wait]=useState(false);
+ const [editing,edit]=useState(false),heading=useRef<HTMLHeadingElement>(null),lock=useRef(false),ids=useRef(new Map<string,string>()),last=useRef("");
+ const q=questions[i],k=q?.name,percent=Math.round((i+1)/total),multi=k==="Systems",selected=(a.Systems||"").split(" | ").filter(Boolean);
+ const isReview=i===review,calendar=i>review;
+ const jump=(n:number)=>{warn("");step(n)};
+ useEffect(()=>{if(i>0||editing)heading.current?.focus({preventScroll:true});window.scrollTo(0,0)},[i,editing]);
+ useEffect(()=>{
+  if(location.hostname!=="theunlockedagency.com"&&location.hostname!=="www.theunlockedagency.com")return;
+  if(document.querySelector("script[data-tracking-id]"))return;
+  const script=document.createElement("script");
+  script.src="https://links.theunlockedagency.com/js/external-tracking.js";
+  script.dataset.trackingId="tk_c426851bef934aa9962fb1bd69a5eb4b";
+  script.async=true;
+  script.onload=()=>{document.documentElement.dataset.agencyTracking="ready"};
+  script.onerror=()=>{document.documentElement.dataset.agencyTracking="unavailable"};
+  document.body.appendChild(script);
+ },[]);
+ function advance(){edit(false);jump(editing?review:i+1)}
+ function toggle(v:string){
+  warn("");
+  if(multi){
+   const none="None of the above";
+   const next=selected.includes(v)?selected.filter(x=>x!==v):v===none?[none]:[...selected.filter(x=>x!==none),v];
+   set({...a,Systems:next.join(" | ")});return;
+  }
+  const next={...a,[k]:v};
+  if(k==="Website"&&v!=="Yes")delete next["Current website"];
+  if(v!=="Other")delete next["Other "+k.toLowerCase()];
+  set(next);
+  if(keysFor(k,next).length===1)advance();
+ }
+ async function submit(){
+  if(lock.current||calendar)return;
+  if(!isReview){
+    const issue=errorFor(i,a);
+    if(issue){warn(issue);return}
+    if(k!=="Contact"){advance();return}
+  }
+  const answers=cleanAnswers(a,!isReview);
+  if(!answers){warn("Please check your answers before continuing.");return}
+  const interest=isReview?"strategy":"strategy-contact",key=JSON.stringify(answers);
+  if(!isReview&&last.current===key){advance();return}
+  lock.current=true;wait(true);warn("");
+  try{
+   const id=ids.current.get(key)||crypto.randomUUID();ids.current.set(key,id);
+   const res=await fetch("/api/apply",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({id,answers,interest,consent:true}),signal:AbortSignal.timeout(16000)});
+   if(!res.ok||!(await res.json()).saved)throw Error();
+   if(!isReview)last.current=key;
+   advance();
+  }catch{warn("We couldn’t save your answers. Please try again or email info@theunlockedagency.com.")}
+  finally{lock.current=false;wait(false)}
+ }
+ const input=(name:string,placeholder:string,type="text",auto="off")=><label className="uf-input" key={name}>{name==="Name"?"Full name":name==="Revenue"?"Monthly revenue (optional)":name==="Goals"?"Your goal":name}
+ {name==="Goals"?<textarea name={name} value={a[name]||""} placeholder={placeholder} rows={4} maxLength={800} onChange={e=>{warn("");set({...a,[name]:e.target.value})}}/>:
+ <input name={name} type={type} autoComplete={auto} maxLength={160} value={a[name]||""} placeholder={placeholder} required={name!=="Revenue"} onChange={e=>{warn("");set({...a,[name]:e.target.value})}}/>}</label>;
+ const legal=<div className="uf-links"><a href="/privacy-policy" target="_blank" rel="noreferrer">Privacy Policy</a><a href="/terms" target="_blank" rel="noreferrer">Terms of Service</a></div>;
+ if(calendar)return <><div className="uf-complete" role="status">Application received · Choose a time below to confirm your call.</div><Schedule/></>;
+ const extra=keysFor(k||"",a)[1];
+ const single=!!q?.choices&&!multi;
+ return <main className="uf">
+ <div className="uf-bar"><a href="/" aria-label="The Unlocked Agency home"><img src="/the-unlocked-agency.svg" alt="The Unlocked Agency"/></a><a href="/" className="uf-close" aria-label="Close form">×</a></div>
+ <section className="uf-box">
+ <div className="uf-meter"><span>Strategy call &nbsp; / &nbsp; {i+1} of {total}</span><b>{percent}%</b></div>
+ <div className="uf-track" role="progressbar" aria-label="Application progress" aria-valuenow={percent} aria-valuemin={0} aria-valuemax={100}><div style={{width:percent+"%"}}/></div>
+ {i>0&&!editing&&<button type="button" className="uf-back" disabled={busy} onClick={()=>jump(i-1)}>← Back</button>}
+ <div className="uf-content" key={i}>
+ <h1 tabIndex={-1} ref={heading}>{isReview?"Ready to book your call?":q.title}</h1>
+ {(q?.hint||isReview)&&<p>{isReview?"Review your answers, then choose a time for your free 30-minute Google Meet with Kali.":q.hint}</p>}
+ {q?.choices&&<div className={"uf-options"+(q.choices.length>5?" uf-columns":"")}>{q.choices.map((v,n)=>{
+ const checked=multi?selected.includes(v):a[k]===v;
+ return <button key={v} aria-pressed={checked} type="button" onClick={()=>toggle(v)}><span>{checked?"✓":multi?"":letters[n]}</span>{v}</button>
+ })}</div>}
+ {(!single||extra)&&<form id={isReview?"strategy-application":k==="Contact"?"strategy-inquiry":"strategy-step"} name={isReview?"Strategy call application":k==="Contact"?"Strategy call inquiry":"Strategy question"} onSubmit={e=>{e.preventDefault();void submit()}} method="post" action="/api/apply">
+ {k==="Contact"&&<div className="uf-contact">{input("Name","Your name","text","name")}{input("Business name","Current or planned name","text","organization")}{input("Email","you@business.com","email","email")}{input("Phone","Your phone number","tel","tel")}</div>}
+ {k==="Contact"&&<small>Save &amp; continue sends your details to The Unlocked Agency for follow-up by phone or email. Text updates are optional when you book.</small>}
+ {k==="Revenue"&&input("Revenue","A range is fine, or leave blank")}
+ {k==="Goals"&&input("Goals","For example, book five more projects a month.")}
+ {single&&extra&&input(extra,k==="Website"?"example.com":"Tell me more")}
+ {isReview&&<div className="uf-summary">{questions.map((item,n)=><div key={item.name}><div>{keysFor(item.name,a).map(field=><label key={field}>{field}
+ {field==="Systems"||field==="Goals"||(a[field]||"").length>60?<textarea readOnly name={field} rows={Math.max(2,Math.ceil((a[field]||"").length/42))} value={a[field]||""}/>:<input name={field} type={field==="Email"?"email":field==="Phone"?"tel":"text"} readOnly value={a[field]||""} placeholder="Skipped"/>}</label>)}</div><button type="button" disabled={busy} aria-label={"Edit "+item.name} onClick={()=>{edit(true);jump(n)}}>Edit</button></div>)}</div>}
+ {err&&<div role="alert">{err}</div>}
+ <button className="uf-go" type="submit" disabled={busy}>{busy?"Saving…":isReview?"Submit & choose a time":k==="Contact"?"Save & continue":editing?"Return to review":k==="Revenue"&&!a.Revenue?"Skip":"Continue"} <span>→</span></button>
+ </form>}
+ </div>
+ </section>
+ <div className="uf-foot"><span>Free strategy call · 30 min · Google Meet</span>{legal}</div>
+ </main>;
+}

@@ -1,0 +1,48 @@
+import {validate} from "../fields";
+export const questions = [
+ {name:"Stage", title:"Where are you in your business?", hint:"Tell me where you’re starting so we can make the most of our call.", choices:["I’m preparing to launch","I’m established but need more customers","I’m established and ready to scale","I want to bring marketing in-house"]},
+ {name:"Contact",title:"Where can I reach you?",hint:"We’ll use these details to follow up about your strategy call."},
+ {name:"Industry",title:"What type of business do you own?",choices:["Contracting & home services","Health & wellness","Photography","Professional services","Retail & e-commerce","Other"]},
+ {name:"Website",title:"Do you have a website?",choices:["Yes","No","It’s in progress"]},
+ {name:"Systems",title:"What do you already have in place?",hint:"Select everything you use.",choices:["Website","Dedicated landing page","Google Business Profile","Google Ads","Facebook Ads","Instagram Ads","CRM","Automated follow-up","Online booking or scheduling","None of the above"]},
+ {name:"Management",title:"Who manages your marketing?",choices:["I manage it myself","I pay a marketing agency","I have an internal team","I’m not actively marketing"]},
+ {name:"Challenge",title:"What’s your biggest challenge?",choices:["Generating consistent leads","Turning leads into paying customers","Following up with potential customers","Knowing which marketing works","Paying too much for an agency","Relying on HomeAdvisor or Angi","Knowing where to start","Growing without adding to my workload","Other"]},
+ {name:"Investment",title:"What do you invest in marketing each month?",hint:"Include ad spend, agency fees and marketing tools.",choices:["$0","Under $1,000","$1,000–$2,999","$3,000–$4,999","$5,000–$9,999","$10,000+"]},
+ {name:"Revenue",title:"What’s your monthly revenue?",hint:"Optional. A rough range is enough to help us set realistic goals."},
+ {name:"Goals",title:"What would you like to achieve in the next 90 days?",hint:"Think about the customers, projects or revenue you’re working toward."},
+ {name:"Timeline",title:"When would you like to start?",choices:["As soon as possible","Within 30 days","Within 90 days","I’m exploring my options"]},
+];
+export type Answers=Record<string,string>;
+export const contacts=["Name","Business name","Email","Phone"];
+export function keysFor(q:string,a:Answers){
+ if(q==="Contact")return contacts;
+ if(q==="Website"&&a.Website==="Yes")return [q,"Current website"];
+ if((q==="Industry"||q==="Challenge")&&a[q]==="Other")return [q,"Other "+q.toLowerCase()];
+ return [q];
+}
+export function errorFor(i:number,a:Answers){
+ const q=questions[i], val=a[q.name];
+ if(q.name==="Systems"){
+  const selected=(val||"").split(" | ");
+  if(selected.some(s=>!q.choices?.includes(s))||(selected.length>1&&selected.includes("None of the above")))return "Select at least one option.";
+ }else if(q.choices&&!q.choices.includes(val))return "Choose an answer to continue.";
+ for(const key of keysFor(q.name,a)){
+  const v=(a[key]||"").trim();
+  if(key==="Revenue"&&!v)continue;
+  if(!v||!validate(key,v))return key==="Phone"?"Enter a valid phone number.":key==="Email"?"Enter a valid email address.":key==="Current website"?"Enter your website address, like example.com.":key==="Goals"?"Share a goal to help us prepare.":"Please complete the "+key.toLowerCase()+" field.";
+ }
+ return "";
+}
+export function cleanAnswers(raw:unknown,partial:boolean){
+ if(!raw||typeof raw!=="object")return null;
+ const a:Answers={};
+ for(const q of questions.slice(0,partial?2:questions.length)){
+  for(const key of keysFor(q.name,raw as Answers)){
+   const v=(raw as Answers)[key]??"";
+   if(typeof v!=="string"||v.length>800)return null;
+   a[key]=v.trim();
+  }
+  if(errorFor(questions.indexOf(q),a))return null;
+ }
+ return a;
+}
