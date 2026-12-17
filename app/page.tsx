@@ -216,11 +216,18 @@ export default function Home() {
           <div className="story-text">
             <div className="tag">Our story · In Kali’s words</div>
             <h2 id="owners-name">Kali &amp; Caleb <em>Christensen</em></h2>
-            <p>I’ve spent ten years in marketing. Within my first year at one of the country’s largest marketing companies, I became the top sales rep in my market. I loved working with contractors. But too often, what we delivered fell short of what I’d promised them.</p>
-            <p>I was the one who’d asked them to trust me with thousands of dollars. When all I could show them was a report full of clicks, I felt like I’d let them down.</p>
-            <p>So I opened my own agency and asked contractors to show me where they were losing work. Was it the time it took to return a call? An estimate nobody followed up on? Their answers shaped what we built. In our first year, we helped businesses generate over $20 million in revenue.</p>
-            <p>My husband, Caleb, brought years of sales and contracting experience. Together we built <strong>Rugged American Exteriors</strong> here in North Texas and collected seven figures in six months. Now when a homeowner calls while we’re out on a job, it’s our own estimate on the line.</p>
-            <p>Building a business we could run on our own terms changed our family’s life. We started The Unlocked Agency to help other families do the same.</p>
+            <p>I grew up in the trades. My dad and much of my family worked in contracting. So when I got my start in marketing ten years ago at one of the country’s largest marketing companies, I had a soft spot for contractors.</p>
+            <p>Within my first year, I became a top sales rep in my market. I was also the one contractors called when we fell short of what I’d promised.</p>
+            <p>If a contractor trusted me with $5,000, I wanted to tell them how much went toward ads, how much went to fees and which jobs they booked because of it. Too often, I had a report full of clicks and couldn’t answer those questions.</p>
+            <h3>So I started asking different questions.</h3>
+            <p>When I opened my own agency, I asked contractors and service business owners to show me where they were losing work. How long did it take to return a call? Who followed up on estimates? When the phone got quiet, did we need a better video of the crew at work, or was there a stack of open quotes worth revisiting?</p>
+            <p>Their answers shaped what we built. In our first year, we helped those business owners generate <strong>over $20 million in revenue.</strong></p>
+            <h3>Then we put our own money on the line.</h3>
+            <p>My husband, Caleb, brought years of sales and contracting experience. Together, we started <strong>Rugged American Exteriors</strong> here in North Texas to put our approach to the test. In our first six months, we collected seven figures in revenue.</p>
+            <p>Now when a homeowner calls while we’re out on a job, it’s our estimate on the line. Every dollar we spend on marketing is a dollar we could put toward a truck, equipment or payroll.</p>
+            <p>Why should you have to pay the equivalent of another salary just to keep your ads running? And why should canceling a retainer mean losing the website, leads and systems you paid to build?</p>
+            <p>You know your customers and your craft better than anyone. You know when an ad sounds like you. At <strong>The Unlocked Agency</strong>, we build everything in accounts you own and sit down with you every week for 12 weeks to teach you how to run it.</p>
+            <p>Building a business on our own terms changed our family’s life. We started The Unlocked Agency because a monthly retainer shouldn’t stand between another family and that same opportunity.</p>
             <blockquote>“If you choose to keep working with us, we want it to be because we’ve earned it.”</blockquote>
             <div className="actions">{button}</div>
           </div>

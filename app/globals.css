@@ -2053,6 +2053,7 @@ dialog.blueprint {
 .portrait-note span {white-space:nowrap;color:var(--g)}
 .story-text h2 {margin-bottom:30px}
 .story-text h2 em {display:block}
+.story-text h3 {font-size:clamp(28px,2.55vw,42px);line-height:1.12;letter-spacing:-.035em;color:var(--g);margin:36px 0 16px}
 .story-text p {font-size:clamp(17px,1.22vw,20px);line-height:1.65;max-width:58ch;opacity:.92}
 .story-text blockquote {margin:32px 0 0;padding:24px 0 0;border-top:1px solid #ffffff47;color:var(--g);font:italic clamp(28px,2.6vw,44px)/1.14 "Times New Roman",serif;letter-spacing:-.028em}
 @media(min-width:820px){
