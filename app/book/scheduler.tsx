@@ -11,7 +11,7 @@ export default function Book(){
  @media(max-width:680px){.ua-book{padding-inline:0}.ua-book h1{margin-bottom:16px;padding-inline:10px}.ua-book iframe{height:920px}.ua-book .below{padding:0 16px}}
  `}</style>
  <h1>Book your free<br/>business strategy call</h1>
- <iframe title="Choose a time for a strategy call with Kali" src={url}/>
+ <iframe title="Choose a time for a strategy call with our team" src={url}/>
  <div className="below"><a href="/">The Unlocked Agency</a><a href={url} target="_blank" rel="noopener noreferrer">Open calendar separately</a><a href="/privacy-policy">Privacy Policy</a><a href="/terms">Terms of Service</a></div>
  <div className="below">Dallas–Fort Worth, TX <a href="tel:+16822903986">(682) 290-3986</a><a href="mailto:info@theunlockedagency.com">info@theunlockedagency.com</a></div>
  </main>

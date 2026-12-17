@@ -1,7 +1,7 @@
 import {validate} from "../fields";
 export const questions = [
  {name:"Stage", title:"Where are you in your business?", hint:"From med spas and photography studios to home services, we work with service businesses at every stage.", choices:["I’m preparing to launch","I’m established but need more customers","I’m established and ready to scale","I want to bring marketing in-house"]},
- {name:"Contact",title:"Where can I reach you?",hint:"We’ll use these details to follow up about your strategy call."},
+ {name:"Contact",title:"Where can we reach you?",hint:"Our team will use these details to follow up about your strategy call."},
  {name:"Industry",title:"What kind of service do you offer?",choices:["Med spa","Aesthetics & beauty","Photography & videography","Contracting & home services","Health & wellness","Professional services","Events & creative services","Other"]},
  {name:"Website",title:"Do you have a website?",choices:["Yes","No","It’s in progress"]},
  {name:"Systems",title:"What do you already have in place?",hint:"Select everything you use.",choices:["Website","Dedicated landing page","Google Business Profile","Google Ads","Facebook Ads","Instagram Ads","CRM","Automated follow-up","Online booking or scheduling","None of the above"]},
