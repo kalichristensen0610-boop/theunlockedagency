@@ -8,12 +8,13 @@ const review=questions.length, total=review+2;
 const letters="ABCDEFGHIJ";
 export default function Intake(){
  const [i,step]=useState(0),[a,set]=useState<Answers>({}),[err,warn]=useState(""),[busy,wait]=useState(false);
- const [editing,edit]=useState(false),heading=useRef<HTMLHeadingElement>(null),lock=useRef(false),ids=useRef(new Map<string,string>()),last=useRef("");
+ const [editing,edit]=useState(false),heading=useRef<HTMLHeadingElement>(null),lock=useRef(false),applicationId=useRef(""),reviewForm=useRef<HTMLFormElement>(null);
  const q=questions[i],k=q?.name,percent=Math.round(100*(i+1)/total),multi=k==="Systems",selected=(a.Systems||"").split(" | ").filter(Boolean);
  const isReview=i===review,calendar=i>review;
  const jump=(n:number)=>{warn("");step(n)};
  useEffect(()=>{if(i>0||editing)heading.current?.focus({preventScroll:true});window.scrollTo(0,0)},[i,editing]);
  useEffect(()=>{
+  if(!isReview)return;
   if(location.hostname!=="theunlockedagency.com"&&location.hostname!=="www.theunlockedagency.com")return;
   if(document.querySelector("script[data-tracking-id]"))return;
   const script=document.createElement("script");
@@ -23,7 +24,7 @@ export default function Intake(){
   script.onload=()=>{document.documentElement.dataset.agencyTracking="ready"};
   script.onerror=()=>{document.documentElement.dataset.agencyTracking="unavailable"};
   document.body.appendChild(script);
- },[]);
+ },[isReview]);
  function advance(){edit(false);jump(editing?review:i+1)}
  function toggle(v:string){
   warn("");
@@ -43,21 +44,25 @@ export default function Intake(){
   if(!isReview){
     const issue=errorFor(i,a);
     if(issue){warn(issue);return}
-    if(k!=="Contact"){advance();return}
+    advance();return
   }
-  const answers=cleanAnswers(a,!isReview);
+  const answers=cleanAnswers(a,false);
   if(!answers){warn("Please check your answers before continuing.");return}
-  const interest=isReview?"strategy":"strategy-contact",key=JSON.stringify(answers);
-  if(!isReview&&last.current===key){advance();return}
+  // Only the completed review may be saved or sent to the form tracker.
+  const interest="strategy";
   lock.current=true;wait(true);warn("");
   try{
-   const id=ids.current.get(key)||crypto.randomUUID();ids.current.set(key,id);
+   const id=applicationId.current ||= crypto.randomUUID();
    const res=await fetch("/api/apply",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({id,answers,interest,consent:true}),signal:AbortSignal.timeout(16000)});
    if(!res.ok||!(await res.json()).saved)throw Error();
-   if(!isReview)last.current=key;
-   advance();
-  }catch{warn("We couldn’t save your answers. Please try again or email info@theunlockedagency.com.")}
-  finally{lock.current=false;wait(false)}
+
+  }catch{
+   lock.current=false;wait(false);
+   warn("We couldn’t save your answers. Please try again or email info@theunlockedagency.com.");
+   return;
+  }
+  // Emit one native submit only after a successful save, even on retries.
+  try{reviewForm.current?.requestSubmit()}finally{advance()}
  }
  const input=(name:string,placeholder:string,type="text",auto="off")=><label className="uf-input" key={name}>{name==="Name"?"Full name":name==="Revenue"?"Monthly revenue (optional)":name==="Goals"?"Your goal":name}
  {name==="Goals"?<textarea name={name} value={a[name]||""} placeholder={placeholder} rows={4} maxLength={800} onChange={e=>{warn("");set({...a,[name]:e.target.value})}}/>:
@@ -79,17 +84,22 @@ export default function Intake(){
  const checked=multi?selected.includes(v):a[k]===v;
  return <button key={v} aria-pressed={checked} type="button" onClick={()=>toggle(v)}><span>{checked?"✓":multi?"":letters[n]}</span>{v==="Other"&&k==="Industry"?"Another service business":v}</button>
  })}</div>}
- {(!single||extra)&&<form id={isReview?"strategy-application":k==="Contact"?"strategy-inquiry":"strategy-step"} name={isReview?"Strategy call application":k==="Contact"?"Strategy call inquiry":"Strategy question"} onSubmit={e=>{e.preventDefault();void submit()}} method="post" action="/api/apply">
+ {(!single||extra)&&<div className="uf-step" onKeyDown={e=>{
+  if(!isReview&&e.key==="Enter"&&!e.nativeEvent.isComposing&&e.target instanceof HTMLInputElement){
+   e.preventDefault();void submit();
+  }
+ }}>
  {k==="Contact"&&<div className="uf-contact">{input("Name","Your name","text","name")}{input("Business name","Current or planned name","text","organization")}{input("Email","you@business.com","email","email")}{input("Phone","Your phone number","tel","tel")}</div>}
- {k==="Contact"&&<small>Save &amp; continue sends your details to The Unlocked Agency for follow-up by phone or email. Text updates are optional when you book.</small>}
+ {k==="Contact"&&<small>We’ll receive your details for phone or email follow-up only when you submit at the end. Text updates are optional when you book.</small>}
  {k==="Revenue"&&input("Revenue","A range is fine, or leave blank")}
  {k==="Goals"&&input("Goals",a.Industry==="Med spa"||a.Industry==="Aesthetics & beauty"?"For example, book 15 more consultations a month.":a.Industry==="Photography & videography"?"For example, fill my next six weekends with sessions.":"For example, book five more clients a month.")}
  {single&&extra&&input(extra,k==="Website"?"example.com":k==="Industry"?"Describe your service":"Tell us more")}
- {isReview&&<div className="uf-summary">{questions.map((item,n)=><div key={item.name}><div>{keysFor(item.name,a).map(field=><label key={field}>{field}
- {field==="Systems"||field==="Goals"||(a[field]||"").length>60?<textarea readOnly name={field} rows={Math.max(2,Math.ceil((a[field]||"").length/42))} value={a[field]||""}/>:<input name={field} type={field==="Email"?"email":field==="Phone"?"tel":"text"} readOnly value={a[field]||""} placeholder="Skipped"/>}</label>)}</div><button type="button" disabled={busy} aria-label={"Edit "+item.name} onClick={()=>{edit(true);jump(n)}}>Edit</button></div>)}</div>}
+ {isReview&&<form ref={reviewForm} id="strategy-application" name="Strategy call application" method="post" action="/api/apply" onSubmit={e=>e.preventDefault()} onKeyDown={e=>{if(e.key==="Enter"&&e.target instanceof HTMLInputElement)e.preventDefault()}}>
+ <div className="uf-summary">{questions.map((item,n)=><div key={item.name}><div>{keysFor(item.name,a).map(field=><label key={field}>{field}
+ {field==="Systems"||field==="Goals"||(a[field]||"").length>60?<textarea readOnly name={field} rows={Math.max(2,Math.ceil((a[field]||"").length/42))} value={a[field]||""}/>:<input name={field} type={field==="Email"?"email":field==="Phone"?"tel":"text"} readOnly value={a[field]||""} placeholder="Skipped"/>}</label>)}</div><button type="button" disabled={busy} aria-label={"Edit "+item.name} onClick={()=>{edit(true);jump(n)}}>Edit</button></div>)}</div></form>}
  {err&&<div role="alert">{err}</div>}
- <button className="uf-go" type="submit" disabled={busy}>{busy?"Saving…":isReview?"Submit & choose a time":k==="Contact"?"Save & continue":editing?"Return to review":k==="Revenue"&&!a.Revenue?"Skip":"Continue"} <span>→</span></button>
- </form>}
+ <button className="uf-go" type="button" onClick={()=>void submit()} disabled={busy}>{busy?"Saving…":isReview?"Submit & choose a time":editing?"Return to review":k==="Revenue"&&!a.Revenue?"Skip":"Continue"} <span>→</span></button>
+ </div>}
  </div>
  </section>
  <div className="uf-foot"><span>Free strategy call · 30 min · Google Meet</span>{legal}</div>
