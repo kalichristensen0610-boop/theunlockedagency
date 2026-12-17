@@ -76,14 +76,14 @@ export default function Intake(){
  {(q?.hint||isReview)&&<p>{isReview?"Review your answers, then choose a time for your free 30-minute Google Meet with Kali.":q.hint}</p>}
  {q?.choices&&<div className={"uf-options"+(q.choices.length>5?" uf-columns":"")}>{q.choices.map((v,n)=>{
  const checked=multi?selected.includes(v):a[k]===v;
- return <button key={v} aria-pressed={checked} type="button" onClick={()=>toggle(v)}><span>{checked?"✓":multi?"":letters[n]}</span>{v}</button>
+ return <button key={v} aria-pressed={checked} type="button" onClick={()=>toggle(v)}><span>{checked?"✓":multi?"":letters[n]}</span>{v==="Other"&&k==="Industry"?"Another service business":v}</button>
  })}</div>}
  {(!single||extra)&&<form id={isReview?"strategy-application":k==="Contact"?"strategy-inquiry":"strategy-step"} name={isReview?"Strategy call application":k==="Contact"?"Strategy call inquiry":"Strategy question"} onSubmit={e=>{e.preventDefault();void submit()}} method="post" action="/api/apply">
  {k==="Contact"&&<div className="uf-contact">{input("Name","Your name","text","name")}{input("Business name","Current or planned name","text","organization")}{input("Email","you@business.com","email","email")}{input("Phone","Your phone number","tel","tel")}</div>}
  {k==="Contact"&&<small>Save &amp; continue sends your details to The Unlocked Agency for follow-up by phone or email. Text updates are optional when you book.</small>}
  {k==="Revenue"&&input("Revenue","A range is fine, or leave blank")}
- {k==="Goals"&&input("Goals","For example, book five more projects a month.")}
- {single&&extra&&input(extra,k==="Website"?"example.com":"Tell me more")}
+ {k==="Goals"&&input("Goals",a.Industry==="Med spa"||a.Industry==="Aesthetics & beauty"?"For example, book 15 more consultations a month.":a.Industry==="Photography & videography"?"For example, fill my next six weekends with sessions.":"For example, book five more clients a month.")}
+ {single&&extra&&input(extra,k==="Website"?"example.com":k==="Industry"?"Describe your service":"Tell me more")}
  {isReview&&<div className="uf-summary">{questions.map((item,n)=><div key={item.name}><div>{keysFor(item.name,a).map(field=><label key={field}>{field}
  {field==="Systems"||field==="Goals"||(a[field]||"").length>60?<textarea readOnly name={field} rows={Math.max(2,Math.ceil((a[field]||"").length/42))} value={a[field]||""}/>:<input name={field} type={field==="Email"?"email":field==="Phone"?"tel":"text"} readOnly value={a[field]||""} placeholder="Skipped"/>}</label>)}</div><button type="button" disabled={busy} aria-label={"Edit "+item.name} onClick={()=>{edit(true);jump(n)}}>Edit</button></div>)}</div>}
  {err&&<div role="alert">{err}</div>}

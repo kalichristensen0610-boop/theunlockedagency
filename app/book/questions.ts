@@ -1,15 +1,15 @@
 import {validate} from "../fields";
 export const questions = [
- {name:"Stage", title:"Where are you in your business?", hint:"Tell me where you’re starting so we can make the most of our call.", choices:["I’m preparing to launch","I’m established but need more customers","I’m established and ready to scale","I want to bring marketing in-house"]},
+ {name:"Stage", title:"Where are you in your business?", hint:"From med spas and photography studios to home services, we work with service businesses at every stage.", choices:["I’m preparing to launch","I’m established but need more customers","I’m established and ready to scale","I want to bring marketing in-house"]},
  {name:"Contact",title:"Where can I reach you?",hint:"We’ll use these details to follow up about your strategy call."},
- {name:"Industry",title:"What type of business do you own?",choices:["Contracting & home services","Health & wellness","Photography","Professional services","Retail & e-commerce","Other"]},
+ {name:"Industry",title:"What kind of service do you offer?",choices:["Med spa","Aesthetics & beauty","Photography & videography","Contracting & home services","Health & wellness","Professional services","Events & creative services","Other"]},
  {name:"Website",title:"Do you have a website?",choices:["Yes","No","It’s in progress"]},
  {name:"Systems",title:"What do you already have in place?",hint:"Select everything you use.",choices:["Website","Dedicated landing page","Google Business Profile","Google Ads","Facebook Ads","Instagram Ads","CRM","Automated follow-up","Online booking or scheduling","None of the above"]},
  {name:"Management",title:"Who manages your marketing?",choices:["I manage it myself","I pay a marketing agency","I have an internal team","I’m not actively marketing"]},
- {name:"Challenge",title:"What’s your biggest challenge?",choices:["Generating consistent leads","Turning leads into paying customers","Following up with potential customers","Knowing which marketing works","Paying too much for an agency","Relying on HomeAdvisor or Angi","Knowing where to start","Growing without adding to my workload","Other"]},
+ {name:"Challenge",title:"What’s your biggest challenge?",choices:["Generating consistent leads","Turning leads into paying customers","Following up with potential customers","Knowing which marketing works","Paying too much for an agency","Depending on paid lead platforms","Knowing where to start","Growing without adding to my workload","Other"]},
  {name:"Investment",title:"What do you invest in marketing each month?",hint:"Include ad spend, agency fees and marketing tools.",choices:["$0","Under $1,000","$1,000–$2,999","$3,000–$4,999","$5,000–$9,999","$10,000+"]},
  {name:"Revenue",title:"What’s your monthly revenue?",hint:"Optional. A rough range is enough to help us set realistic goals."},
- {name:"Goals",title:"What would you like to achieve in the next 90 days?",hint:"Think about the customers, projects or revenue you’re working toward."},
+ {name:"Goals",title:"What would you like to achieve in the next 90 days?",hint:"Think about the clients, appointments, projects or revenue you’re working toward."},
  {name:"Timeline",title:"When would you like to start?",choices:["As soon as possible","Within 30 days","Within 90 days","I’m exploring my options"]},
 ];
 export type Answers=Record<string,string>;

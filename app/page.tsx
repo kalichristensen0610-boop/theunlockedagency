@@ -181,7 +181,7 @@ export default function Home() {
             {[0, 1, 2, 3].map((i) => (
               <div key={i} aria-hidden={i !== 0}>
                 {[
-                  "General contractors", "Med spas", "House cleaning", "Carpet cleaning",
+                  "Med spas", "Aesthetics", "General contractors", "House cleaning", "Carpet cleaning",
                   "Power washing", "Photography", "Remodeling", "Kitchens & baths", "Basements", "Roofing",
                   "Decks & fences", "Painting", "Landscaping", "Concrete & coatings",
                   "Windows & doors", "Siding", "Gutters", "Electrical",
@@ -336,7 +336,7 @@ export default function Home() {
                 ],
                 [
                   "Is my business a fit?",
-                  "We work with contractors, home service companies, med spas and other service-based businesses. Whether you’re booking a roof estimate, a carpet cleaning, a power washing job or a consultation, we build around how your customers find you and book with you.",
+                  "We work with service-based businesses across industries. Whether you run a med spa, offer aesthetics treatments, photograph weddings or own a contracting business, we build around the way your clients book consultations, appointments, sessions or estimates.",
                 ],
                 [
                   "How soon can we launch?",
