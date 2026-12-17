@@ -2,8 +2,6 @@ export const brand = {
   origin: "https://theunlockedagency.com",
   name: "The Unlocked Agency",
   logo: "/the-unlocked-agency.svg",
-  art: "/lock-body.webp",
-  trades: "/trades.webp",
   founders: "Caleb and Kali Christensen",
   portrait: "/caleb-and-kali.webp",
   method: "The Ownership Method",

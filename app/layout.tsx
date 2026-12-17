@@ -11,13 +11,13 @@ export const metadata = {
     title,
     description,
     type: "website",
-    images: [new URL("/lock-preview.jpg", b.origin).href],
+    images: [new URL(b.portrait, b.origin).href],
   },
   twitter: {
     card: "summary_large_image",
     title,
     description,
-    images: [new URL("/lock-preview.jpg", b.origin).href],
+    images: [new URL(b.portrait, b.origin).href],
   },
   icons: { icon: b.logo },
 };

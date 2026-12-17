@@ -2,11 +2,6 @@
 import { useRef, useState } from "react";
 import { brand as b } from "../brand";
 import { Callback } from "../callback";
-const videos = [
-  { file: "cta-plumbing-100", name: "CTA Plumbing 100", trade: "Plumbing · Nampa, Idaho" },
-  { file: "aesthetics-barn", name: "The Aesthetics Barn", trade: "Medical aesthetics" },
-];
-
 export default function Stories({
   reviews,
 }: {
@@ -41,6 +36,7 @@ export default function Stories({
       set("error");
     }
   }
+  const Heading = reviews.length ? "h2" : "h1";
   return (
     <>
       <header className="wrap">
@@ -58,35 +54,15 @@ export default function Stories({
         </button>
       </header>
       <main className="clientpage">
-        <section className="drawing">
-          <div className="area wrap video-stories">
-            <div className="story-intro">
+        {reviews.length > 0 && (
+          <section className="drawing">
+            <div className="area wrap">
               <div className="tag">Client testimonials</div>
               <h1>In their <em>own words.</em></h1>
               <a className="link" href="#share">Share your experience</a>
             </div>
-            {videos.map(({file, name, trade}) => (
-              <figure key={file}>
-                <video
-                  controls playsInline preload="none"
-                  width="512" height="910"
-                  aria-label={name + " video testimonial"}
-                  poster={`/${file}.webp`}
-                  src={`/${file}.mp4`}
-                  onPlay={event => {
-                    const active = event.currentTarget;
-                    document.querySelectorAll<HTMLVideoElement>(".video-stories video").forEach(video => {
-                      if (video !== active) video.pause();
-                    });
-                  }}
-                >
-                  <a href={`/${file}.mp4`}>Watch {name}’s testimonial</a>
-                </video>
-                <figcaption><strong>{name}</strong>{trade}</figcaption>
-              </figure>
-            ))}
-          </div>
-        </section>
+          </section>
+        )}
         {reviews.map((r) => (
           <figure className="wrap area" key={r.id}>
             <blockquote>“{r.quote}”</blockquote>
@@ -99,9 +75,9 @@ export default function Stories({
           <div className="area wrap grid">
             <div>
               <div className="tag">For clients</div>
-              <h2>
+              <Heading>
                 Share your <em>experience.</em>
-              </h2>
+              </Heading>
               <p>
                 What did we build for your business? Describe how your team used
                 it and what changed in your day-to-day operations.

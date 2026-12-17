@@ -8,8 +8,6 @@ function Motion() {
   useEffect(() => {
     const motion = matchMedia("(prefers-reduced-motion: no-preference)");
     const desktop = matchMedia("(pointer:fine) and (min-width:820px)");
-    const hero = document.querySelector<HTMLElement>(".hero")!;
-    const art = hero.querySelector<HTMLElement>(".art")!;
     const bar = document.querySelector<HTMLElement>(".reading")!;
     let frame = 0;
     const animations = new Set<Animation>();
@@ -63,31 +61,12 @@ function Motion() {
       if (!motion.matches) {
         animations.forEach((a) => a.cancel());
         animations.clear();
-        art.style.translate = "";
-        reset();
         return;
       }
-      if (scrollY < 1300)
-        art.style.translate = "0 " + Math.min(36, scrollY * 0.055) + "px";
     }
     function schedule() {
       if (!frame) frame = requestAnimationFrame(paint);
     }
-    function move(e: PointerEvent) {
-      if (!motion.matches || !desktop.matches) return;
-      const box = hero.getBoundingClientRect();
-      art.style.setProperty("--dx", (e.clientX / innerWidth - 0.5) * 22 + "px");
-      art.style.setProperty(
-        "--dy",
-        ((e.clientY - box.top) / box.height - 0.5) * 16 + "px",
-      );
-    }
-    function reset() {
-      art.style.removeProperty("--dx");
-      art.style.removeProperty("--dy");
-    }
-    hero.addEventListener("pointermove", move);
-    hero.addEventListener("pointerleave", reset);
     addEventListener("scroll", schedule, { passive: true });
     addEventListener("resize", schedule);
     motion.addEventListener("change", schedule);
@@ -97,8 +76,6 @@ function Motion() {
       cancelAnimationFrame(frame);
       removeEventListener("scroll", schedule);
       removeEventListener("resize", schedule);
-      hero.removeEventListener("pointermove", move);
-      hero.removeEventListener("pointerleave", reset);
       motion.removeEventListener("change", schedule);
       animations.forEach((a) => a.cancel());
     };
@@ -132,7 +109,7 @@ export default function Home() {
         <nav>
           <a href="#how">How It Works</a>
           <a href="#about">Our Story</a>
-          <a href="/testimonials">Testimonials</a>
+          <a href="#lead-options">Job Calculator</a>
           <a href="#faq">FAQ</a>
         </nav>
         <a href="#about" className="mobileStories">
@@ -156,15 +133,6 @@ export default function Home() {
               </p>
               <div className="independent">12 weeks. 30 minutes a week. No required retainer.</div>
               <div className="actions">{button}<a className="jump-story" href="#about">Meet Kali &amp; Caleb <span aria-hidden="true">↓</span></a></div>
-            </div>
-          </div>
-          <div className="art lock-stage">
-            <div className="lock-graphic">
-              <span className="lock-assembly" aria-hidden="true">
-                <img className="bolt lift"
-                  src="/lock-shackle.webp" alt="" width="1200" height="1200" fetchPriority="high" />
-                <img className="case" src={b.art} alt="" width="1200" height="1200" fetchPriority="high" />
-              </span>
             </div>
           </div>
         </section>
@@ -199,7 +167,6 @@ export default function Home() {
           <div>
             <div className="tag">For contractors &amp; service businesses</div>
             <h2 id="three-options">It used to feel like you had <em>three options.</em></h2>
-            <img className="trades-photo" src={b.trades} loading="lazy" width="1536" height="1024" alt="Roofing, framing and HVAC work on residential jobs" />
           </div>
           <div className="choices">
             <p><strong>Hire an agency.</strong> A $2,000–$5,000 monthly retainer can eat up a big part of your budget before you spend a dollar on ads.</p>
@@ -239,7 +206,6 @@ export default function Home() {
           </div>
         </section>
         <ServiceExample />
-        <ClientVoices />
         <section id="about" className="wrap area grid story" aria-labelledby="owners-name">
           <div className="owner-portrait">
             <div className="photo owners">
@@ -324,7 +290,7 @@ export default function Home() {
       </main>
       <footer className="wrap">
         <Logo />
-        <a href="/testimonials">Testimonials</a>
+        <a href="/testimonials#share">Client feedback</a>
         <a href="#top">Back to top</a>
       </footer>
       <div className="wrap" style={{display:"flex",gap:24,flexWrap:"wrap",paddingBottom:36,fontSize:14}}>
@@ -408,26 +374,4 @@ function JobMath({example}:{example:typeof examples[number]}) {
     <div className="ledger-total" aria-live="polite"><span>Left before overhead</span><strong>{format.format(left)}</strong></div>
     <small>Use the ad cost per paying customer. These numbers are illustrative.</small>
   </div>
-}
-
-function ClientVoices(){
-  return <section className="light client-voices" aria-labelledby="client-heading">
-    <div className="wrap area">
-      <div className="voice-intro">
-        <div className="tag">Client stories</div>
-        <h2 id="client-heading">Hear it from <em>the owners.</em></h2>
-        <a className="link" href="/testimonials">All testimonials →</a>
-      </div>
-      {[
-        ["cta-plumbing-100","CTA Plumbing 100","Plumbing · Idaho"],
-        ["aesthetics-barn","The Aesthetics Barn","Medical aesthetics"]
-      ].map(([slug,name,field])=>
-        <figure key={slug}>
-          <video controls playsInline preload="none" width="512" height="910"
-            aria-label={name+" testimonial"} poster={"/"+slug+".webp"} src={"/"+slug+".mp4"}
-            onPlay={e=>{const current=e.currentTarget;current.closest("section")?.querySelectorAll("video").forEach(video=>{if(video!==current)video.pause()})}}/>
-          <figcaption><strong>{name}</strong>{field}</figcaption>
-        </figure>)}
-    </div>
-  </section>
 }

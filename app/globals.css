@@ -1941,44 +1941,6 @@ dialog.blueprint {
 
   .jobfeed li small {margin-top:3px}
 }
-.hero::before {
-  background-image:radial-gradient(ellipse at 74% 53%,#343735, transparent 48%);
-  background-size:100% 100%;
-  opacity:.64;
-}
-.hero .art.lock-stage {
-  width:min(44vw,760px,78vh);
-  right:max(4vw,calc(50% - 753px));
-}
-.lock-graphic {display:block;width:100%;pointer-events:auto;isolation:isolate}
-.lock-assembly {
-  position:relative;display:block;aspect-ratio:1;
-  transform:translate(var(--dx,0px),var(--dy,0px)) rotate(-8deg);
-  transition:transform .55s ease-out;
-}
-.lock-stage img {position:absolute;inset:0;height:100%;width:100%}
-.lock-stage .case {filter:drop-shadow(0 18px 17px #0008)}
-.lock-stage .bolt {transform:translateY(11%)}
-.lock-stage .bolt.lift {transform:none}
-@media(max-width:819px) {
-  .hero .art.lock-stage {width:min(90%,410px);right:auto;margin:18px auto 44px}
-  .hero::before {background-image:radial-gradient(ellipse at 50% 76%,#343735,transparent 40%)}
-}
-@media(prefers-reduced-motion:no-preference){
-  .lock-stage .bolt.lift {animation:open-shackle 1.85s both}
-  @keyframes open-shackle {
-    0%,51% {transform:translateY(11%)}
-    58% {transform:translateY(11.6%);animation-timing-function:cubic-bezier(.14,.86,.3,1)}
-    74% {transform:translateY(-1.35%)}
-    83% {transform:translateY(.55%)}
-    93% {transform:translateY(-.18%)}
-    100% {transform:none}
-  }
-  .lock-graphic:hover .lock-assembly {transform:translate(var(--dx,0px),var(--dy,0px)) rotate(-4deg) scale(1.03)}
-}
-@media(prefers-reduced-motion:reduce){.lock-assembly{transform:none}}
-.hero .copy h1 {font-size:min(5.75vw,98px)}
-.hero .copy h1 span:last-child {font-size:1.07em}
 .spend h2 {font-size:clamp(42px,5.3vw,88px);max-width:none}
 .spend-inputs,.spend-breakdown {display:grid;grid-template-columns:1fr 1fr;gap:5vw}
 .spend-slider span {display:flex;align-items:center;justify-content:space-between;gap:12px;font-weight:600}
@@ -2045,30 +2007,9 @@ dialog.blueprint {
   scale: 1;
 }
 
-.video-stories {
-  display:grid;
-  grid-template-columns:1.2fr 1fr 1fr;
-  gap:clamp(24px,3vw,52px);
-  align-items:center;
-}
-.video-stories h1 {font-size:clamp(44px,5.8vw,100px);line-height:1;margin:0 0 32px}
-.video-stories h1 em {display:block}
-.video-stories figure {margin:0;min-width:0;width:100%;max-width:420px;justify-self:center;align-self:start}
-.video-stories video {display:block;width:100%;height:auto;aspect-ratio:512/910;background:var(--ink)}
-.video-stories figcaption {padding:16px 0;color:var(--g);font-size:15px}
-.video-stories figcaption strong {display:block;color:var(--paper);font:clamp(23px,2.05vw,36px)/1.2 "Times New Roman",serif;letter-spacing:-.035em;margin-bottom:6px}
-@media(max-width:1000px){
-  .video-stories {grid-template-columns:1fr 1fr}
-  .story-intro {grid-column:1/-1}
-  .video-stories h1 em {display:inline}
-  .video-stories h1 {margin-bottom:16px}
-}
-@media(max-width:620px){
-  .video-stories {grid-template-columns:1fr;gap:36px}
-  .video-stories h1 {font-size:clamp(38px,10vw,60px)}
-}
+.clientpage #share h1 {font-size:clamp(42px,5.1vw,86px);margin:26px 0 32px}
+#lead-options {scroll-margin-top:48px}
 
-.example+.spend {border-top:1px solid #ffffff30}
 .example .service-switch {display:flex;flex-wrap:wrap;gap:9px;margin-top:26px}
 .service-switch button {font-size:15px;min-height:44px;border:1px solid #ffffff59;padding:9px 17px;border-radius:30px}
 .service-switch button[aria-pressed=true] {background:var(--g);border-color:var(--g);color:var(--ink)}
@@ -2090,7 +2031,6 @@ dialog.blueprint {
 /* Contractor homepage */
 .jump-story {font-size:16px;border-bottom:1px solid #ffffff6b;padding-block:5px}
 .jump-story span {color:var(--g);margin-left:4px}
-.options .trades-photo {display:block;width:100%;margin-top:30px;height:auto;aspect-ratio:2.6;object-fit:cover;object-position:50% 43%;border-bottom:3px solid var(--g)}
 .options .choices p {padding:24px 0}
 .options .choices strong {display:block;font:normal clamp(27px,2.5vw,42px)/1.15 "Times New Roman",serif;letter-spacing:-.03em;margin-bottom:9px}
 .example h2 {margin-bottom:24px}
@@ -2106,12 +2046,6 @@ dialog.blueprint {
 .ledger-total {border-top:1px dashed #ffffff55;padding-top:18px;flex-wrap:wrap;font-size:16px}
 .ledger-total strong {font:normal clamp(32px,3vw,54px)/1 "Times New Roman",serif;color:var(--g);letter-spacing:-.035em;overflow-wrap:anywhere}
 .job-math small {display:block;font-size:13px;color:#c4c5bb;margin-top:14px}
-.client-voices .wrap {display:grid;align-items:center;grid-template-columns:1.35fr 1fr 1fr;gap:clamp(24px,4vw,60px)}
-.client-voices figure {min-width:0;margin:0;width:min(100%,340px);justify-self:center}
-.client-voices video {display:block;width:100%;height:auto;aspect-ratio:512/910;background:#151612;object-fit:contain}
-.client-voices figcaption {margin-top:12px;font-size:14px;color:var(--olive)}
-.client-voices figcaption strong {display:block;font:normal clamp(23px,2.1vw,34px)/1.15 "Times New Roman",serif;letter-spacing:-.035em;color:var(--ink);margin-bottom:4px}
-.voice-intro h2 {font-size:clamp(45px,5.25vw,86px);max-width:12ch}
 #about {align-items:start}
 .owner-portrait {width:min(100%,520px);margin:0 auto}
 .story .owner-portrait .photo.owners {max-width:100%}
@@ -2126,21 +2060,13 @@ dialog.blueprint {
   .owner-portrait {position:sticky;top:7vh;max-width:min(520px,64vh)}
   .story .owner-portrait .photo.owners {padding:4% 3% 0}
 }
-@media(max-width:1000px){
-  .client-voices .wrap {grid-template-columns:1fr 1fr}
-  .voice-intro {grid-column:1/-1}
-  .voice-intro h2 {max-width:none;margin:18px 0}
-}
 @media(max-width:819px){
   .jump-story {font-size:14px}
   .options .choices p {padding:18px 0}
   .options .choices p:last-child {padding-bottom:0}
   .owner-portrait {max-width:400px}
-  .client-voices .wrap {align-items:start}
 }
 @media(max-width:540px){
-  .client-voices .wrap {grid-template-columns:1fr;gap:32px}
-  .client-voices figure {width:min(100%,292px)}
   .hero .actions {gap:16px}
   .hero .cta.book {padding:15px 24px;font-size:16px}
   .options .tag {font-size:11px;letter-spacing:.08em}
@@ -2151,4 +2077,19 @@ dialog.blueprint {
   .ledger-total {gap:8px}
   .ledger-total span {font-size:14px}
   .portrait-note {font-size:12px}
+}
+
+.hero {text-align:center;min-height:0;padding:clamp(58px,5vw,94px) 0 clamp(66px,6vw,110px)}
+.hero::before {background:radial-gradient(ellipse at center,#242820 0%,transparent 70%);opacity:.6;inset:0;transform:none}
+.hero .copy {max-width:100%;margin-inline:auto}
+.hero .copy h1 {font-size:clamp(42px,8vw,132px);margin:24px 0;line-height:.98}
+.hero .copy h1 span:last-child {font-size:1.04em;line-height:1.02}
+.hero .copy p {margin:24px auto 0;width:100%;max-width:58ch;text-wrap:pretty}
+.hero .independent {max-width:none;margin:18px auto 0}
+.hero .tag,.hero .actions {justify-content:center}
+.hero .tag::after {content:"//";color:var(--g);font:bold italic 1.6rem/1 Arial;letter-spacing:-.08em}
+@media(max-width:819px){
+ .hero .copy h1 {font-size:min(11.75vw,80px)}
+ .hero .actions {align-items:center}
+ .hero .copy p {max-width:43ch}
 }
