@@ -2086,3 +2086,69 @@ dialog.blueprint {
   .service-path li {gap:14px}
   .service-switch button {font-size:14px;padding:9px 13px}
 }
+
+/* Contractor homepage */
+.jump-story {font-size:16px;border-bottom:1px solid #ffffff6b;padding-block:5px}
+.jump-story span {color:var(--g);margin-left:4px}
+.options .trades-photo {display:block;width:100%;margin-top:30px;height:auto;aspect-ratio:2.6;object-fit:cover;object-position:50% 43%;border-bottom:3px solid var(--g)}
+.options .choices p {padding:24px 0}
+.options .choices strong {display:block;font:normal clamp(27px,2.5vw,42px)/1.15 "Times New Roman",serif;letter-spacing:-.03em;margin-bottom:9px}
+.example h2 {margin-bottom:24px}
+.job-math {margin-top:28px;border-top:3px solid var(--g);background:#20231f;padding:clamp(16px,2vw,30px);font-variant-numeric:tabular-nums}
+.ledger-head,.ledger-total,.portrait-note {display:flex;align-items:center;justify-content:space-between;gap:14px}
+.ledger-head {font-size:15px;color:var(--paper)}
+.ledger-head button {font-size:14px;color:var(--g);padding:7px 0;text-decoration:underline;text-underline-offset:3px}
+.ledger-inputs {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:17px 0 22px}
+.ledger-inputs label {font-size:14px;color:#d0d1c8}
+.ledger-inputs span {display:flex;gap:5px;align-items:center;background:#131512;color:var(--g);padding:10px 9px;margin-top:6px;border:1px solid #555b51}
+.ledger-inputs span:focus-within {border-color:var(--g)}
+.ledger-inputs input {width:100%;min-width:0;padding:0;font:normal 17px/1.4 Arial,sans-serif;font-variant-numeric:tabular-nums;color:white;background:none;border:none}
+.ledger-total {border-top:1px dashed #ffffff55;padding-top:18px;flex-wrap:wrap;font-size:16px}
+.ledger-total strong {font:normal clamp(32px,3vw,54px)/1 "Times New Roman",serif;color:var(--g);letter-spacing:-.035em;overflow-wrap:anywhere}
+.job-math small {display:block;font-size:13px;color:#c4c5bb;margin-top:14px}
+.client-voices .wrap {display:grid;align-items:center;grid-template-columns:1.35fr 1fr 1fr;gap:clamp(24px,4vw,60px)}
+.client-voices figure {min-width:0;margin:0;width:min(100%,340px);justify-self:center}
+.client-voices video {display:block;width:100%;height:auto;aspect-ratio:512/910;background:#151612;object-fit:contain}
+.client-voices figcaption {margin-top:12px;font-size:14px;color:var(--olive)}
+.client-voices figcaption strong {display:block;font:normal clamp(23px,2.1vw,34px)/1.15 "Times New Roman",serif;letter-spacing:-.035em;color:var(--ink);margin-bottom:4px}
+.voice-intro h2 {font-size:clamp(45px,5.25vw,86px);max-width:12ch}
+#about {align-items:start}
+.owner-portrait {width:min(100%,520px);margin:0 auto}
+.story .owner-portrait .photo.owners {max-width:100%}
+.portrait-note {font-size:13px;line-height:1.45;margin-top:14px;color:#cfcec6}
+.portrait-note span {white-space:nowrap;color:var(--g)}
+.story-text h2 {margin-bottom:30px}
+.story-text h2 em {display:block}
+.story-text p {font-size:clamp(17px,1.22vw,20px);line-height:1.65;max-width:58ch;opacity:.92}
+.story-text blockquote {margin:32px 0 0;padding:24px 0 0;border-top:1px solid #ffffff47;color:var(--g);font:italic clamp(28px,2.6vw,44px)/1.14 "Times New Roman",serif;letter-spacing:-.028em}
+@media(min-width:820px){
+  .story.grid {grid-template-columns:.9fr 1.1fr}
+  .owner-portrait {position:sticky;top:7vh;max-width:min(520px,64vh)}
+  .story .owner-portrait .photo.owners {padding:4% 3% 0}
+}
+@media(max-width:1000px){
+  .client-voices .wrap {grid-template-columns:1fr 1fr}
+  .voice-intro {grid-column:1/-1}
+  .voice-intro h2 {max-width:none;margin:18px 0}
+}
+@media(max-width:819px){
+  .jump-story {font-size:14px}
+  .options .choices p {padding:18px 0}
+  .options .choices p:last-child {padding-bottom:0}
+  .owner-portrait {max-width:400px}
+  .client-voices .wrap {align-items:start}
+}
+@media(max-width:540px){
+  .client-voices .wrap {grid-template-columns:1fr;gap:32px}
+  .client-voices figure {width:min(100%,292px)}
+  .hero .actions {gap:16px}
+  .hero .cta.book {padding:15px 24px;font-size:16px}
+  .options .tag {font-size:11px;letter-spacing:.08em}
+  .ledger-inputs {gap:6px}
+  .ledger-inputs span {padding:10px 5px;gap:2px}
+  .ledger-inputs label {font-size:12px}
+  .ledger-inputs input {font-size:16px}
+  .ledger-total {gap:8px}
+  .ledger-total span {font-size:14px}
+  .portrait-note {font-size:12px}
+}

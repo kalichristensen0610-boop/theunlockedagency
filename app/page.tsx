@@ -131,11 +131,12 @@ export default function Home() {
         <Logo />
         <nav>
           <a href="#how">How It Works</a>
+          <a href="#about">Our Story</a>
           <a href="/testimonials">Testimonials</a>
           <a href="#faq">FAQ</a>
         </nav>
-        <a href="/testimonials" className="mobileStories">
-          Testimonials
+        <a href="#about" className="mobileStories">
+          Our Story
         </a>
         <button className="member" onClick={book}>
           Book a Call
@@ -151,10 +152,10 @@ export default function Home() {
                 <span><em>in-house.</em></span>
               </h1>
               <p>
-                We build marketing systems for contractors and service-based businesses. In 30 minutes a week for 12 weeks, we coach you on running your ads and tracking which jobs pay off.
+                We help contractors and service businesses run their own ads. We build your website, connect your CRM and teach you to track every lead from the first call to the paid invoice.
               </p>
-              <div className="independent">You own the accounts. No required retainer.</div>
-              <div className="actions">{button}</div>
+              <div className="independent">12 weeks. 30 minutes a week. No required retainer.</div>
+              <div className="actions">{button}<a className="jump-story" href="#about">Meet Kali &amp; Caleb <span aria-hidden="true">↓</span></a></div>
             </div>
           </div>
           <div className="art lock-stage">
@@ -194,10 +195,11 @@ export default function Home() {
           </div>
         </div>
 
-        <section className="wrap area grid handoff" aria-labelledby="three-options">
+        <section className="wrap area grid handoff options" aria-labelledby="three-options">
           <div>
-            <div className="tag">Getting more work</div>
+            <div className="tag">For contractors &amp; service businesses</div>
             <h2 id="three-options">It used to feel like you had <em>three options.</em></h2>
+            <img className="trades-photo" src={b.trades} loading="lazy" width="1536" height="1024" alt="Roofing, framing and HVAC work on residential jobs" />
           </div>
           <div className="choices">
             <p><strong>Hire an agency.</strong> A $2,000–$5,000 monthly retainer can eat up a big part of your budget before you spend a dollar on ads.</p>
@@ -210,22 +212,22 @@ export default function Home() {
             <div>
               <div className="tag">The fourth option · 12 weeks</div>
               <h2>We build it. <em>You learn to run it.</em></h2>
-              <p>Our team handles the setup in accounts you own. Set aside 30 minutes a week to work with us face-to-face on your actual ads, bookings and profit.</p>
+              <p>We build around the way you quote, schedule and invoice. Bring your numbers to a 30-minute video call each week. We’ll work through them together.</p>
               <div className="actions">{button}</div>
             </div>
             <div className="steps">
               {[
                 [
                   "Week 1 // Launch together",
-                  "We connect your website, landing pages, call tracking and automated follow-up to your CRM. We launch your first ads together, typically within seven days.",
+                  "We build or update your website and landing pages, connect call tracking and set up your CRM. Together, we launch your first ads, typically within seven days.",
                 ],
                 [
                   "Weeks 2–11 // Work side by side",
-                  "We follow a lead from the first call to a paid invoice, subtract ad spend and job costs, then adjust your ads and budget together.",
+                  "We automate follow-up on open estimates, trace paid work back to the ads that brought it in and teach you how to adjust your budget.",
                 ],
                 [
                   "Week 12 // Take the lead",
-                  "You run the review. You know how to change an ad, follow up with leads and decide where to spend your next dollar. You keep the playbook and all your accounts.",
+                  "You run the review. You leave with a written playbook and full access to your website, ads, contacts and automations. Keep it in-house or hire us to manage it.",
                 ],
               ].map(([t, ...paragraphs]) => (
                 <article key={t}>
@@ -237,23 +239,27 @@ export default function Home() {
           </div>
         </section>
         <ServiceExample />
-        <BudgetComparison />
-        <section className="wrap area grid story">
-          <div className={b.portrait ? "photo owners" : "photo"}>
-            <img
-              loading="lazy"
-              src={b.portrait || b.trades}
-              alt={b.portrait ? b.founders : "Illustration of contractors working in the trades"}
-            />
+        <ClientVoices />
+        <section id="about" className="wrap area grid story" aria-labelledby="owners-name">
+          <div className="owner-portrait">
+            <div className="photo owners">
+              <img loading="lazy" src={b.portrait} alt="Kali and Caleb Christensen" width="1147" height="1371" />
+            </div>
+            <div className="portrait-note">Founders of The Unlocked Agency <span>North Texas</span></div>
           </div>
-          <div>
-            <div className="tag">Our team</div>
-            <h2>Why we built <em>The Unlocked Agency.</em></h2>
-            <p>We run a service business here in North Texas, too. When the phone rings, we want to know which ad brought in the call, who followed up and what we made on the job.</p>
-            <p>We built this agency so you can answer those questions yourself. Want us to keep managing your ads because your calendar is full? We’d love to. Want to take it from here? That’s what we trained you for.</p>
-            <div className="actions"><a className="story-link" href="/testimonials">Hear from business owners →</a></div>
+          <div className="story-text">
+            <div className="tag">Our story · In Kali’s words</div>
+            <h2 id="owners-name">Kali &amp; Caleb <em>Christensen</em></h2>
+            <p>I’ve spent ten years in marketing. Within my first year at one of the country’s largest marketing companies, I became the top sales rep in my market. I loved working with contractors. But too often, what we delivered fell short of what I’d promised them.</p>
+            <p>I was the one who’d asked them to trust me with thousands of dollars. When all I could show them was a report full of clicks, I felt like I’d let them down.</p>
+            <p>So I opened my own agency and asked contractors to show me where they were losing work. Was it the time it took to return a call? An estimate nobody followed up on? Their answers shaped what we built. In our first year, we helped businesses generate over $20 million in revenue.</p>
+            <p>My husband, Caleb, brought years of sales and contracting experience. Together we built <strong>Rugged American Exteriors</strong> here in North Texas and collected seven figures in six months. Now when a homeowner calls while we’re out on a job, it’s our own estimate on the line.</p>
+            <p>Building a business we could run on our own terms changed our family’s life. We started The Unlocked Agency to help other families do the same.</p>
+            <blockquote>“If you choose to keep working with us, we want it to be because we’ve earned it.”</blockquote>
+            <div className="actions">{button}</div>
           </div>
         </section>
+        <BudgetComparison />
         <section className="light" id="faq">
           <div className="wrap grid area">
             <h2>
@@ -266,8 +272,20 @@ export default function Home() {
                   "We work best with contractors and service business owners who are already booking work, have a budget for growth and want to learn how to run their marketing. You or someone on your team should be able to join us for 30 minutes each week.",
                 ],
                 [
+                  "What do I keep after 12 weeks?",
+                  "You keep your website, landing pages, ad accounts, contacts, campaign history, automations and written playbook. Your team has admin access from day one. You can change an offer or launch a campaign without asking us for permission.",
+                ],
+                [
+                  "Are my leads shared with other contractors?",
+                  "No. A homeowner who calls or fills out your form goes directly into your CRM. We never resell that inquiry to another crew.",
+                ],
+                [
                   "What happens on the first call?",
                   "You’ll meet the team you’d work with. We’ll talk about where you want to take your business, what we’d build together and the time and budget involved. Then we’ll decide together whether the 12-week program makes sense.",
+                ],
+                [
+                  "What happens if I’m on a job and miss a call?",
+                  "We can log the caller in your CRM, alert the right person and create a follow-up task. We set up automated text replies only for people who have opted in.",
                 ],
                 [
                   "Can I keep my website or booking software?",
@@ -299,8 +317,7 @@ export default function Home() {
             Let’s talk about <em>your business.</em>
           </h2>
           <p>
-            Where do you want to take it, and what systems will you need to get there?
-            Meet our team face-to-face on Google Meet for 30 minutes. We’ll talk through the investment and decide together if our 12-week program fits.
+            Tell us where you want to go and what’s getting in the way. In 30 minutes on Google Meet, we’ll talk through the systems you need, the investment and whether we’re a fit.
           </p>
           <div className="actions">{button}</div>
         </section>
@@ -323,22 +340,22 @@ export default function Home() {
 }
 
 const examples = [
-  { label: "Contractors", steps: [
-    ["Tracked call", "A homeowner calls about a patio from a Google ad. Call tracking records the source in your CRM."],
+  { label: "Contractors", work: "Patio cover", numbers: [12500,8100,650], steps: [
+    ["Tracked call", "A homeowner sees your Google ad and calls about a patio cover. Call tracking records the source in your CRM."],
     ["Estimate", "Your office schedules a visit and gets a reminder to follow up after the quote goes out."],
     ["Completed job", "Compare the paid invoice with job costs and ad spend to see what you kept."]
   ]},
-  { label: "Med spas", steps: [
+  { label: "Med spas", work: "Treatment package", numbers: [1200,480,150], steps: [
     ["Consultation request", "A client finds your Instagram ad and requests a skin consultation on your landing page."],
     ["Appointment", "Your CRM records the ad and sends a booking link. Your team can see who still needs a call."],
     ["Treatment revenue", "When the client books a treatment, you can trace the sale back to the ad."]
   ]},
-  { label: "Studios", steps: [
+  { label: "Studios", work: "First month of membership", numbers: [195,60,45], steps: [
     ["Trial class", "Someone finds your fitness studio through an ad and signs up for a trial class."],
     ["First visit", "Your booking system sends a reminder. Your team can see who attended and who needs a new time."],
     ["Membership", "When a visitor joins, you can see which campaign brought you a paying member."]
   ]},
-  { label: "Other services", steps: [
+  { label: "Other services", work: "Service appointment", numbers: [750,300,110], steps: [
     ["First inquiry", "A future client calls or fills out your form. You see where they came from in your CRM."],
     ["Next step", "Your team sees who needs a call, a proposal or a link to book, all in one place."],
     ["Paying client", "Track which inquiries turned into sales and use that history to plan your next campaign."]
@@ -352,10 +369,11 @@ function ServiceExample() {
       <div>
         <div className="tag">See how it connects</div>
         <h2 id="lead-options">Which ad landed <em>that job?</em></h2>
-        <p>Pick a business to follow a lead from the first click to a sale. We tailor the steps to the way you work.</p>
+        <p>Follow one inquiry through to payment. Choose your industry and try your own numbers.</p>
         <div className="service-switch" role="group" aria-label="Choose a business example">
           {examples.map(({label},index)=><button key={label} type="button" aria-pressed={selected===index} onClick={()=>select(index)}>{label}</button>)}
         </div>
+        <JobMath key={selected} example={examples[selected]} />
       </div>
       <div>
         <ol aria-live="polite" aria-atomic="true" className="service-path">
@@ -367,4 +385,49 @@ function ServiceExample() {
       </div>
     </section>
   );
+}
+
+function JobMath({example}:{example:typeof examples[number]}) {
+  const [values,setValues]=useState(example.numbers.map(String));
+  const [paid,costs,ads]=values.map(Number);
+  const left=paid-costs-ads;
+  const format=new Intl.NumberFormat("en-US",{style:"currency",currency:"USD",maximumFractionDigits:2});
+  return <div className="job-math" role="group" aria-label="Editable job example">
+    <div className="ledger-head"><span>Example · {example.work}</span>
+      <button type="button" onClick={()=>setValues(example.numbers.map(String))}>Reset</button>
+    </div>
+    <div className="ledger-inputs">
+      {["Collected","Direct costs","Ad cost"].map((label,i)=>
+        <label key={label}>{label}<span>$<input aria-label={label+" in dollars"} type="text" inputMode="decimal" autoComplete="off"
+          value={values[i]} onChange={e=>{
+            const n=e.target.value.replace(/[$,]/g,"");
+            if(!/^\d{0,8}(?:\.\d{0,2})?$/.test(n)||n===".")return;
+            setValues(values.map((v,j)=>j===i?n:v));
+          }}/></span></label>)}
+    </div>
+    <div className="ledger-total" aria-live="polite"><span>Left before overhead</span><strong>{format.format(left)}</strong></div>
+    <small>Use the ad cost per paying customer. These numbers are illustrative.</small>
+  </div>
+}
+
+function ClientVoices(){
+  return <section className="light client-voices" aria-labelledby="client-heading">
+    <div className="wrap area">
+      <div className="voice-intro">
+        <div className="tag">Client stories</div>
+        <h2 id="client-heading">Hear it from <em>the owners.</em></h2>
+        <a className="link" href="/testimonials">All testimonials →</a>
+      </div>
+      {[
+        ["cta-plumbing-100","CTA Plumbing 100","Plumbing · Idaho"],
+        ["aesthetics-barn","The Aesthetics Barn","Medical aesthetics"]
+      ].map(([slug,name,field])=>
+        <figure key={slug}>
+          <video controls playsInline preload="none" width="512" height="910"
+            aria-label={name+" testimonial"} poster={"/"+slug+".webp"} src={"/"+slug+".mp4"}
+            onPlay={e=>{const current=e.currentTarget;current.closest("section")?.querySelectorAll("video").forEach(video=>{if(video!==current)video.pause()})}}/>
+          <figcaption><strong>{name}</strong>{field}</figcaption>
+        </figure>)}
+    </div>
+  </section>
 }

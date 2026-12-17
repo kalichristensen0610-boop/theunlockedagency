@@ -1,6 +1,6 @@
 import "./globals.css";
 import { brand as b } from "./brand";
-const title = b.name + " | Bring your marketing in-house";
+const title = b.name + " | In-house marketing for contractors & service businesses";
 const description =
   "We build websites, connect CRMs and teach contractors and service-based businesses to run their own ads. Meet our team to discuss the 12-week build and coaching program.";
 export const metadata = {
