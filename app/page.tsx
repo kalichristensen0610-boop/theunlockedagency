@@ -249,17 +249,11 @@ export default function Home() {
             <p>My husband had years of experience in sales and contracting. I’d been building these systems for my clients. And I thought, <em>What the hell, why don’t we start our own construction company?</em></p>
             <p>So we started <a className="rugged-link" href="https://ruggedamericanexteriors.com/" target="_blank" rel="noopener noreferrer">Rugged American Exteriors</a> right here in North Texas. We took what I’d built for my clients and made it fit the way Caleb quoted, sold and scheduled jobs.</p>
             <div className="rugged-result">We grew Rugged to <strong>seven figures</strong> in our first six months.</div>
-            <p>Here’s what surprised me. Building the foundation took work. Running it week to week was actually pretty easy.</p>
-            <p>At one point, we had a pile of estimates out and hardly any coming back signed. We could pull them up, see who needed a call and change when our follow-ups went out. We could do that ourselves before spending another dollar on leads.</p>
-            <p>And I remember thinking…</p>
-            <blockquote>Imagine if Caleb and I had to pay somebody thousands of dollars every month, on top of our ad spend, to do what we just did.</blockquote>
-            <p>And mind you, <strong>I was the one charging a monthly retainer.</strong></p>
-            <p>Some of my clients wanted me to handle everything. Others just needed me to set it up, show them how it worked and be around when they had a question.</p>
-            <h3>Why should both of those owners have to pay me every month?</h3>
-            <p>You can price a job, manage a crew and make payroll. I’m pretty sure I can teach you how to change an ad budget. I don’t know why we’ve made that such a trade secret.</p>
-            <p>That’s why we built The Unlocked Agency. Your website, phone numbers, ad accounts and customer records belong to you. We build the system with your team and teach you how to run it.</p>
-            <p>If you want us to keep managing it, we’re here. If you’d rather put that money toward your next hire, we’ll make sure you know what to teach them.</p>
-            <p><em>I want you to keep us around because we’re worth it to you.</em></p>
+            <p>Once we had the foundation in place, running our own marketing was surprisingly simple. That changed how I ran my agency.</p>
+            <p>I started helping my existing clients take ownership of their marketing systems. That’s how The Unlocked Agency came to be.</p>
+            <p>We work alongside you and your team to learn how you run jobs, where things get stuck and what needs to change as you grow.</p>
+            <blockquote>Ready to run it without us? I’ll be the first one cheering you on.</blockquote>
+            <p>Want to keep working together? <em>Let’s go.</em></p>
             <div className="actions">{button}</div>
           </div>
         </section>
