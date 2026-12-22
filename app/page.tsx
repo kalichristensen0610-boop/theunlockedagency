@@ -164,18 +164,21 @@ export default function Home() {
             <div>
               <div className="tag">Your guided 12-week program</div>
               <h2>We build it with you. <em>Then we hand you the keys.</em></h2>
-              <p>You own the accounts from day one. In a 30-minute call each week, we work through your actual leads and sales together until your team can make the decisions.</p>
+              <p>Take two concrete companies on the same street. At one, the owner answers calls between pours, runs estimates and follows up at night. At the other, the office books appointments and three estimators split the work.</p>
+              <p><strong>Same trade. Completely different workday.</strong> Why would we copy and paste the same system into both?</p>
+              <p>That’s where business consulting comes in. We sit down with you and the people doing the work. Walk us through what happens when the phone rings. Who takes it from there? Where do things get held up? What would you like to get off your plate as you grow?</p>
+              <p>You own your accounts from day one. We recommend changes, build workflows around your team and coach you through them on a 30-minute call each week.</p>
               <div className="actions">{button}</div>
             </div>
             <div className="steps">
               {[
                 [
                   "Week 1 // Launch together",
-                  "We build your landing pages, connect your CRM and set up call tracking and automatic follow-up. Together we launch your first ads, typically within seven days.",
+                  "We map out who handles each lead, build your landing pages and connect your CRM and call tracking. We set up automations like missed-call replies or estimate assignments, then launch your first ads together, typically within seven days.",
                 ],
                 [
                   "Weeks 2–11 // Work side by side",
-                  "We show you which ads bring qualified inquiries, where deals stall and how to adjust your offer and budget. You learn to follow each lead from the first click to a paid invoice.",
+                  "We review real leads with your team, from first click to paid invoice. If estimates are sitting unanswered, we look at why, agree on who follows up and adjust the reminders. You learn which ads bring qualified inquiries and when to change your offer or budget.",
                 ],
                 [
                   "Week 12 // Take the lead",
