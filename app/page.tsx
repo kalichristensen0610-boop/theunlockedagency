@@ -129,7 +129,7 @@ export default function Home() {
                 <span><em>systems.</em></span>
               </h1>
               <p>
-                We build your marketing system around how your service business works today and where you want to grow. First, we connect your website, landing pages, booking and follow-up. Then we launch your ads, track revenue and teach you to run the system.
+                Before you spend a dollar on ads, your website, landing pages, CRM and calendar should all talk to each other. We build that foundation around how you book and follow up with customers, then help you scale with paid ads.
               </p>
               <div className="independent">12 weeks of hands-on coaching. Your accounts. No required retainer.</div>
               <div className="actions">{button}<a className="jump-story" href="#how">How it works <span aria-hidden="true">↓</span></a></div>
