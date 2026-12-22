@@ -201,11 +201,18 @@ export default function Home() {
           <div className="story-text">
             <div className="tag">Our story · In Kali’s words</div>
             <h2 id="owners-name">Kali &amp; Caleb <em>Christensen</em></h2>
-            <p>I grew up around family businesses in the trades. When I started selling ads, I could tell an owner how many calls their campaign generated. What I really wanted to know was <em>how many turned into paying customers?</em></p>
-            <p>Then Caleb and I started <a className="rugged-link" href="https://ruggedamericanexteriors.com/" target="_blank" rel="noopener noreferrer">Rugged American Exteriors</a> here in North Texas. Suddenly it was our phone ringing, our estimates sitting in someone’s inbox and our money going into the next ad.</p>
-            <p>A $2,000–$5,000 monthly agency retainer can take a big bite out of your budget before you spend a dollar on ads. We kept thinking about what else that money could do for our business and our family.</p>
-            <blockquote>“If we stopped paying someone to run our marketing tomorrow, what would we still own?”</blockquote>
-            <p>That question shaped The Unlocked Agency. We built the kind of partnership we wanted for ourselves. You get the tools, the training and the freedom to decide when it makes sense to hire help.</p>
+            <p>I grew up sitting on tailgates shooting the shit with contractors. If I wasn’t there, I was probably in somebody’s service or sales office talking their ear off.</p>
+            <p>That’s why I love the trades. The name on the side of a truck was often the last name of a family I knew.</p>
+            <p>I started selling ads for a large digital marketing company and quickly worked my way up to national sales trainer. Contractors were still my favorite people to work with, and I kept getting hung up on the same thing.</p>
+            <blockquote style={{fontFamily:"var(--display)",fontStyle:"normal",fontWeight:700}}>I could tell you how many calls your ads generated. I couldn’t tell you how much money you kept.</blockquote>
+            <p>How many of those calls turned into paying jobs? Once you paid your crew, bought materials and covered overhead, did it even make sense to spend more on ads?</p>
+            <p>I couldn’t stand behind teaching a sales process that left that question unanswered. So I opened my own agency and spent the next year building a better one.</p>
+            <h3>Then we put our own money on it.</h3>
+            <p>Caleb brought his sales and contracting experience. I brought the systems I’d built for my clients. We started <a className="rugged-link" href="https://ruggedamericanexteriors.com/" target="_blank" rel="noopener noreferrer">Rugged American Exteriors</a> here in North Texas and grew it to seven figures in our first six months.</p>
+            <p>We built the foundation first. Every lead had a place to go, every estimate had a follow-up, and we could trace a signed job back to the ad that brought it in.</p>
+            <h3>Why should you have to keep paying an agency just to keep what you’ve built?</h3>
+            <p>That’s why we started The Unlocked Agency. We build in your accounts and teach you to run everything. Your phone numbers, website, ad accounts and customer records stay yours.</p>
+            <p>Pay for help when it makes sense. Put that retainer toward your next hire when it doesn’t. <em>Either way, you keep the keys.</em></p>
             <div className="actions">{button}</div>
           </div>
         </section>
