@@ -12,16 +12,16 @@ export default function Book(){
  @media(max-width:680px){.ua-book{padding-inline:0}.ua-book h1{margin-bottom:16px;padding-inline:10px}.ua-book iframe{height:920px}.ua-book .below{padding:0 16px}}
  `}</style>
  <h1>Let’s talk about your business.</h1>
- <p style={{maxWidth:620,margin:"-8px auto 24px",padding:"0 16px",fontSize:17,color:"#414141"}}>Choose a time to meet our team on video for 30 minutes. We’ll discuss where you want to go, the systems you need and what it would cost to work together.</p>
+ <p style={{maxWidth:620,margin:"-8px auto 24px",padding:"0 16px",fontSize:17,color:"#414141"}}>Meet our team by video for 30 minutes to discuss your goals, next steps and pricing.</p>
  <section aria-labelledby="updates-title" style={{margin:"0 auto 18px",background:"#f6f7f0",maxWidth:790,padding:"20px clamp(16px,3vw,30px)",borderRadius:16,textAlign:"left",font:"15px/1.55 Arial,sans-serif",color:"#242820"}}>
    <h2 id="updates-title" style={{font:"bold 22px/1.3 Georgia,serif",letterSpacing:0,textTransform:"none",margin:"0 0 6px"}}>Optional texts from The Unlocked Agency</h2>
-   <p style={{margin:"0 0 12px"}}>Choose a date and time in the <a href="#calendar">calendar below</a> and tap <strong>Select</strong>. Under <strong>Enter details</strong>, enter your phone and email. Check the box only if you want texts, then select <strong>Book your strategy call</strong>.</p>
+   <p style={{margin:"0 0 12px"}}>Choose a <a href="#calendar">time below</a> and tap <strong>Select</strong>. To get texts, check the box under <strong>Enter details</strong>.</p>
    <div style={{background:"white",padding:"14px 16px",border:"1px solid #d7ddcf",borderRadius:10}}>
     <strong>Booking form preview</strong>
     <div style={{margin:"6px 0 8px"}}>Phone * &nbsp; +1 (555) 000-0000</div>
     <div style={{display:"flex",gap:10,alignItems:"flex-start"}}>
      <span aria-hidden="true" style={{flex:"0 0 17px",height:17,border:"1.5px solid #687460",borderRadius:3,marginTop:3}}/>
-     <span>Optional text updates · I’m 18 or older and agree to receive automated texts from The Unlocked Agency at the number provided about my inquiry, booking link, appointment reminders, confirmations, rescheduling and cancellations. Message frequency varies. Message and data rates may apply. Reply STOP to opt out or HELP for help. Consent is not required to book or purchase.</span>
+     <span>I’m 18+ and agree to receive automated texts from The Unlocked Agency about my inquiry, booking and appointment updates. Message frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out or HELP for help. Consent is optional and not required to book or purchase.</span>
     </div>
     <div style={{marginTop:8}}><a href="/privacy-policy">Privacy Policy</a> · <a href="/terms">Terms of Service</a></div>
    </div>
