@@ -2302,3 +2302,6 @@ body .sale-list li{color:var(--ink)}
  .hero.own-hero .copy h1 span,.hero.own-hero .copy h1 span+span{display:block;margin-inline:auto}
  .hero.own-hero .copy p{max-width:46ch;text-wrap:pretty}
 }
+
+/* Light calendar headings need a dark accent on both booking surfaces. */
+.ua-book #call-title em { color: var(--olive); }
