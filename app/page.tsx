@@ -164,10 +164,13 @@ export default function Home() {
             <div>
               <div className="tag">Your guided 12-week program</div>
               <h2>We build it with you. <em>Then we hand you the keys.</em></h2>
-              <p>Take two concrete companies on the same street. At one, the owner answers calls between pours, runs estimates and follows up at night. At the other, the office books appointments and three estimators split the work.</p>
-              <p><strong>Same trade. Completely different workday.</strong> Why would we copy and paste the same system into both?</p>
-              <p>That’s where business consulting comes in. We sit down with you and the people doing the work. Walk us through what happens when the phone rings. Who takes it from there? Where do things get held up? What would you like to get off your plate as you grow?</p>
-              <p>You own your accounts from day one. We recommend changes, build workflows around your team and coach you through them on a 30-minute call each week.</p>
+              <p>We get to know every business owner we work with. We want to know how you run things today and what you want a Tuesday morning to look like a year from now.</p>
+              <p>Take two concrete companies. One owner wants enough work to hire a second crew. The other has two crews booked solid and wants to quit chasing estimates at 9 p.m.</p>
+              <p><strong>Same trade. Two very different game plans.</strong></p>
+              <p>That’s where business consulting comes in. We sit down with you and your team, walk through a job from the first call to the final payment and look at which jobs actually make you money.</p>
+              <p><strong>So where should your next marketing dollar go?</strong></p>
+              <p>That’s a question too many agencies leave you to figure out. We look at your SEO, ads, content and sales process together. Maybe you need to show up in more local searches. Maybe you’ve got plenty of leads and nobody has time to follow up.</p>
+              <p>We lay out what to fix first, where to invest and what can wait. Then we build the tracking, workflows and automations to support that plan in accounts you own. Each week, we coach you and your team through it on a 30-minute call.</p>
               <div className="actions">{button}</div>
             </div>
             <div className="steps">
