@@ -206,10 +206,15 @@ export default function Home() {
             <h2 id="owners-name">Kali &amp; Caleb <em>Christensen</em></h2>
             <p>I grew up sitting on tailgates shooting the shit with contractors. If I wasn’t there, I was probably in somebody’s service or sales office talking their ear off.</p>
             <p>I’ve always loved the trades. A lot of the time, I knew the whole family behind the name on the side of the truck. So years later, when I went to work selling advertising for a large digital marketing company, you can probably guess who I spent most of my time with.</p>
-            <p>I loved sales, and I was good at it. The sales process I developed as a rep helped me move up quickly to national sales trainer. But the further I got in my career, the harder it became to shake one question.</p>
-            <blockquote style={{fontFamily:"var(--display)",fontStyle:"normal",fontWeight:700}}>If I’m going to sit across from you and ask you to spend more money, shouldn’t I be able to tell you what you made on the last dollar you gave me?</blockquote>
-            <p>I could tell you how many calls your ads generated. How many turned into estimates? Which jobs did you win? After you paid for labor, materials and overhead, were those even the jobs you wanted more of?</p>
-            <p>It bothered me that I was training people to recommend a bigger budget without having those answers. So in 2025, I left and opened my own agency.</p>
+            <p>I loved sales, and I was good at it. The sales process I developed as a rep helped me move up quickly to national sales trainer. But there was one question I couldn’t shake.</p>
+            <blockquote style={{fontFamily:"var(--display)",fontStyle:"normal",fontWeight:700}}>If I’m going to sit across from you and ask you to spend more money, shouldn’t I be able to show you what the money you’ve already spent did for your business?</blockquote>
+            <p>I could tell you how many calls your ads generated. How many turned into estimates? Which jobs did you win? And after labor, materials and overhead, did it make sense to go spend more money getting those same kinds of jobs?</p>
+            <p>Then there were the owners who’d sit across from me and say, <em>“You’re my sixth one.”</em></p>
+            <p>Six. Can you imagine trying to run a business and having to go through six different marketing companies?</p>
+            <p>And for some of them, switching meant losing the website they’d been paying for every month. Now they had to get a new site built, sort out which phone numbers they could keep and get everything connected again. All while trying to keep their crews busy.</p>
+            <p>They’d spent years paying for the systems their business ran on, only to find out they’d essentially been renting them.</p>
+            <p>What bothered me most was how normal that had become in our industry. And here I was, training salespeople all over the country to walk in and ask for more of that family’s money.</p>
+            <p>I couldn’t keep teaching a process I didn’t fully stand behind. So in 2025, I left and opened my own agency.</p>
             <p>Over the next year, I got a lot more involved in how my clients ran their businesses. Before we spent money driving calls, I wanted to know who answered the phone, how estimates got scheduled and what happened when a homeowner said, “Let me talk to my husband and get back to you.”</p>
             <h3>Then Caleb and I decided to build a business of our own.</h3>
             <p>My husband had spent years in sales and contracting. I’d been building marketing systems for other people’s companies. At some point I thought, <em>What the hell, why don’t we take everything we know and see what we can do with it?</em></p>
