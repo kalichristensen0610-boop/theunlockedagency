@@ -129,7 +129,7 @@ export default function Home() {
                 <span><em>systems.</em></span>
               </h1>
               <p>
-                We build your marketing system around how your service business works today and where you want to grow. First, we connect your website, landing pages, booking and automated follow-up. Then we launch your ads, track revenue and teach you to run the system.
+                We build your marketing system around how your service business works today and where you want to grow. First, we connect your website, landing pages, booking and follow-up. Then we launch your ads, track revenue and teach you to run the system.
               </p>
               <div className="independent">12 weeks of hands-on coaching. Your accounts. No required retainer.</div>
               <div className="actions">{button}<a className="jump-story" href="#how">How it works <span aria-hidden="true">↓</span></a></div>
@@ -148,13 +148,13 @@ export default function Home() {
           <div className="wrap area">
             <div className="tag">Business consulting &amp; marketing</div>
             <h2 id="foundation-title">Build the foundation <em>before you buy more leads.</em></h2>
-            <p className="foundation-intro">When someone reaches out, what should happen in the first five minutes? What if they never reply? We sit down with you and your team to map out how you want to handle each step, from the first inquiry to the final payment.</p>
+            <p className="foundation-intro">When someone reaches out, what should happen in the first five minutes? What if they never reply? We sit down with your team and decide what’s worth automating and where a personal call makes more sense. Even two businesses in the same trade might handle that first conversation completely differently.</p>
             <div className="paths">
               <article>
                 <div className="tag">Concrete contractor</div>
                 <h3>You’re on a pour when a lead comes in.</h3>
-                <p>A homeowner clicks your patio ad and shares their address, project size and photos. Your system automatically checks the job against your service area and minimum project size. If it’s a fit, your AI assistant reaches out right away to book an estimate.</p>
-                <p><strong>No reply?</strong> A short series of follow-ups starts automatically. Once the homeowner books, those messages stop. When you send the quote, the system checks back with them if it’s still open.</p>
+                <p>A homeowner clicks your patio ad and shares their address, project size and photos. Your system can check the job against your service area and minimum project size. If it’s a fit, it can send a booking link right away or flag the request for your estimator to call personally.</p>
+                <p><strong>No reply?</strong> You might want a few automatic check-ins until the homeowner replies or books. Once you send a quote, you might prefer a reminder to call them yourself. We set up both steps your way.</p>
               </article>
               <article>
                 <div className="tag">Med spa</div>
@@ -258,7 +258,7 @@ export default function Home() {
               {[
                 ["A website template with your logo on it.", "Landing pages built around the decision your customer needs to make, from requesting a quote to booking a consultation."],
                 ["The same ads as the business down the street.", "Campaigns built around your work, your market and the services you have room to sell."],
-                ["A lead notification in your inbox.", "Your AI assistant reaches out immediately. If the customer goes quiet, automated follow-ups keep the conversation going."],
+                ["A lead notification in your inbox.", "You choose what happens next. Send an instant reply, route the lead to your team for a call or combine the two."],
                 ["A report full of clicks and impressions.", "A way to connect ad spend to booked appointments, closed sales and revenue."],
                 ["A support ticket every time your team changes.", "The access and training to update your own forms, calendars and automations."],
                 ["Separate specialists for your website, ads and sales software.", "One team that works with yours to connect the whole process."],
@@ -285,7 +285,8 @@ export default function Home() {
             <h2 id="owners-name">Kali &amp; Caleb <em>Christensen</em></h2>
             <p>I grew up sitting on tailgates shooting the shit with contractors. Half the time, I knew the whole family behind the name on the truck. I had a lot of respect for the guy who’d put in a full day on a job site, then go home and spend his evening getting estimates out so his crew had work the next week.</p>
             <p>Years later, selling ads, I’d sit across from that same kind of owner and leave with a dozen ideas. But for all the little things I could point to that made us “different,” we were selling pretty much the same package as the last guy. Even a simple change meant calling corporate. I moved up quickly, but I knew what I really wanted. <em>I wanted to be the person who could sit across from you, hear what you needed and actually build it.</em></p>
-            <p>In 2025, I opened my own agency. I spent my first year asking clients to walk me through how they won business. A med spa books a consultation. A concrete contractor measures a patio and sends a bid. I built the follow-up around those differences, and the systems started bringing my clients a lot of new business. Then Caleb and I figured, <em>why don’t we do this for ourselves?</em> We paired his contracting experience with the same systems I’d built for other contractors and started <a className="rugged-link" href="https://ruggedamericanexteriors.com/" target="_blank" rel="noopener noreferrer">Rugged American Exteriors</a> here in North Texas. We grew it to <strong>seven figures in our first six months.</strong> What I want for you is the same control we had. We build the system around your business, teach you to run it and hand you the keys.</p>
+            <p>In 2025, I opened my own agency. I spent my first year asking clients to walk me through how they won business. A med spa books a consultation. A concrete contractor measures a patio and sends a bid. I built the follow-up around those differences, and the systems started bringing my clients a lot of new business. Then Caleb and I figured, <em>why don’t we do this for ourselves?</em> We paired his contracting experience with the same systems I’d built for other contractors and started <a className="rugged-link" href="https://ruggedamericanexteriors.com/" target="_blank" rel="noopener noreferrer">Rugged American Exteriors</a> here in North Texas. We grew it to <strong>seven figures in our first six months.</strong> I want you to have the same control we had. So we build your system, teach you how every piece works and hand you the keys.</p>
+            <blockquote style={{fontFamily:"var(--display)",fontStyle:"normal",fontWeight:700}}>If you keep us on retainer, it should be because you want us on your team. You shouldn’t have to pay us every month to keep the keys.</blockquote>
             <div className="actions">{button}</div>
           </div>
         </section>
@@ -299,7 +300,7 @@ export default function Home() {
               {[
                 [
                   "Does this work if it’s just me?",
-                  "Yes. You set the hours you’re available. Your system qualifies inquiries, offers booking times and follows up automatically. When you hire an estimator or receptionist, we can route new inquiries to them.",
+                  "Yes. You set the hours you’re available. We can automate qualification, scheduling and follow-up, or just the parts that take up too much of your day. When you hire an estimator or receptionist, we can route new inquiries to them.",
                 ],
                 [
                   "How does a custom sales pipeline work?",
@@ -307,7 +308,7 @@ export default function Home() {
                 ],
                 [
                   "What if a customer doesn’t respond?",
-                  "We agree on the timing, wording and stopping point for a short series of messages, often called a drip campaign. A reply pauses the sequence so your team can take over. Once someone books, we stop asking them to schedule. Anyone who opts out stops receiving those messages.",
+                  "If you prefer to call, we can simply remind you when it’s time. If you’d like a drip campaign, we agree on the timing, wording and stopping point for a short series of messages. A reply pauses the sequence so your team can take over. Once someone books, we stop asking them to schedule. Anyone who opts out stops receiving those messages.",
                 ],
                 [
                   "What if I already have a sales team?",
