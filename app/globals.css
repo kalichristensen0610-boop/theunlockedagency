@@ -2279,3 +2279,26 @@ body .sale-list li{color:var(--ink)}
  .project-col:last-child small{left:45%}
 }
 @media(max-width:360px){.project-col small{font-size:10px}}
+
+/* Center the ownership message and keep the sales section high contrast. */
+.hero.own-hero{text-align:center;padding-block:clamp(44px,5vw,88px)}
+.hero.own-hero>.wrap{display:block}
+.hero.own-hero .copy{max-width:1320px;margin-inline:auto}
+.hero.own-hero .tag,.hero.own-hero .actions{justify-content:center}
+.hero.own-hero .copy .tag:before{display:none}
+.hero.own-hero .copy h1{font-size:clamp(52px,8.5vw,136px);line-height:1.04;letter-spacing:-.065em;margin:20px auto}
+.hero.own-hero .copy h1 span{display:inline-block}
+.hero.own-hero .copy h1 span+span{margin-left:.22em}
+.hero.own-hero .copy p{max-width:720px;margin:20px auto 0;text-wrap:balance}
+.hero.own-hero .independent{margin:16px auto 0;text-wrap:balance}
+.hero.own-hero .actions{margin:28px auto 0}
+#recent-sales #sales-heading,#recent-sales #sales-heading em,#recent-sales .wins-head p,#recent-sales .wins-head button:not(:hover),#recent-sales .wins-book p{color:#0A0A0A;opacity:1}
+#recent-sales .wins-head p{font-weight:500}
+#recent-sales .wins-head button:hover{color:#fff}
+#recent-sales .sale-list li>span{color:#373834}
+#client-voices{border-top:1px solid var(--line-dark)}
+@media(max-width:819px){
+ .hero.own-hero .copy h1{font-size:clamp(48px,16.5vw,88px);line-height:.99}
+ .hero.own-hero .copy h1 span,.hero.own-hero .copy h1 span+span{display:block;margin-inline:auto}
+ .hero.own-hero .copy p{max-width:46ch;text-wrap:pretty}
+}

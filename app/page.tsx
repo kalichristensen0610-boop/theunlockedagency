@@ -1,5 +1,5 @@
 "use client";
-import ClosedSales, {ProjectGraph} from "./closed-sales";
+import ClosedSales from "./closed-sales";
 import BusinessDisclosure from "./business-disclosure";
 import { useEffect } from "react";
 import ClientVoices from "./client-voices";
@@ -133,7 +133,7 @@ export default function Home() {
               </p>
               <div className="independent">Built for you. Owned by you. No ongoing retainer required.</div>
               <div className="actions">{button}<a className="jump-story" href="#how">How it works <span aria-hidden="true">↓</span></a></div>
-            </div><ProjectGraph />
+            </div>
           </div>
         </section>
         <section className="track-record" aria-label="Client results and typical launch time">
@@ -144,7 +144,6 @@ export default function Home() {
           </dl>
         </section>
         <ClosedSales />
-        <ClientVoices />
 
         <section className="wrap area better" aria-labelledby="different">
           <div className="tag">The Unlocked approach</div>
@@ -215,6 +214,7 @@ export default function Home() {
         <div><p>Run everything yourself, train someone on your team or keep working with us. You don’t owe us a retainer to keep what we built.</p>
         <p>For ongoing partnerships, we offer performance-based pricing through revenue sharing. We agree up front on which sales count, how we track them and what percentage we earn. Our compensation grows with the revenue we help generate.</p>
         <div className="actions">{button}</div></div></section>
+        <ClientVoices />
         <section className="light" id="faq">
           <div className="wrap grid area">
             <h2>
@@ -286,4 +286,5 @@ export default function Home() {
     </div>
   );
 }
+
 
