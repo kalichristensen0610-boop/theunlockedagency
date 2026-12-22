@@ -1,6 +1,7 @@
 "use client";
 import { useRef, useState } from "react";
 import { brand as b } from "../brand";
+import ClientVoices from "../client-voices";
 import { Callback } from "../callback";
 export default function Stories({
   reviews,
@@ -36,7 +37,7 @@ export default function Stories({
       set("error");
     }
   }
-  const Heading = reviews.length ? "h2" : "h1";
+  const Heading = "h2";
   return (
     <>
       <header className="wrap">
@@ -50,15 +51,16 @@ export default function Stories({
             b.links.calendar ? location.assign(b.links.calendar) : open(true)
           }
         >
-          Book a Call
+          Book a Discovery Call
         </button>
       </header>
       <main className="clientpage">
+        <ClientVoices standalone/>
         {reviews.length > 0 && (
           <section className="drawing">
             <div className="area wrap">
               <div className="tag">Client testimonials</div>
-              <h1>In their <em>own words.</em></h1>
+              <h2>In their <em>own words.</em></h2>
               <a className="link" href="#share">Share your experience</a>
             </div>
           </section>

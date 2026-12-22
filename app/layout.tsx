@@ -1,8 +1,8 @@
 import "./globals.css";
 import { brand as b } from "./brand";
-const title = b.name + " | In-house marketing for contractors & service businesses";
+const title = b.name + " | Own your marketing systems";
 const description =
-  "We build websites, connect CRMs and teach contractors and service-based businesses to run their own ads. Meet our team to discuss the 12-week build and coaching program.";
+  "We build social media ads, landing pages and follow-up systems in your own accounts. Learn to run them with 12 weeks of coaching for service businesses.";
 export const metadata = {
   metadataBase: new URL(b.origin),
   title,

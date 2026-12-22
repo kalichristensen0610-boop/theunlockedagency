@@ -52,8 +52,8 @@ export default function ClosedSales(){
     <div className="wrap">
       <div className="wins-head">
         <div>
-          <h2 id="sales-heading">What our clients have <em>recently closed.</em></h2>
-          <p>These local contractors and service businesses use the same system we teach.</p>
+          <h2 id="sales-heading">Real businesses. <em>Real results.</em></h2>
+          <p>We help service businesses across the country. Here’s what our clients have been closing.</p>
         </div>
         <div className="wins-actions">
           <button className="wins-toggle" type="button" aria-expanded={expanded} aria-controls="sale-list" onClick={()=>setExpanded(!expanded)}>
@@ -79,9 +79,26 @@ export default function ClosedSales(){
         )}
       </ul>
       <div className="wins-book">
-        <p>Ready to bring your marketing in-house?</p>
-        <a className="cta" href="/book">Book Your Call <span aria-hidden="true">→</span></a>
+        <p>Want to see what we’d build for your business?</p>
+        <a className="cta" href="#strategy-call">Book a Discovery Call <span aria-hidden="true">→</span></a>
       </div>
     </div>
   </section>
+}
+
+const featured = [[1,"Outdoor living"],[3,"Roofing"],[2,"Remodeling"],[10,"HVAC"],[9,"Landscaping"]] as const;
+const usd=(v:number)=>"$"+v.toLocaleString("en-US");
+export function ProjectGraph(){
+  return <figure className="project-graph" aria-label="Five selected client projects by contract value">
+    <figcaption><span className="graph-dot"/>Selected client wins<a href="#recent-sales">View sales ↓</a></figcaption>
+    <div className="graph-total">{usd(featured.reduce((sum,[i])=>sum+sales[i][2],0))}</div>
+    <div className="graph-caption">Combined value of five closed projects</div>
+    <div className="project-bars">
+      {featured.map(([i,label])=><div key={label} className="project-col" title={sales[i][0]+" · "+sales[i][1]}>
+        <div className="project-fill" style={{height:(sales[i][2]/80000*100)+"%"}}><span>{usd(sales[i][2])}</span></div>
+        <small>{label}</small>
+      </div>)}
+    </div>
+    <div className="graph-note">Contract values across different businesses. Individual results vary.</div>
+  </figure>
 }
