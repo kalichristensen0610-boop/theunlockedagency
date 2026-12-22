@@ -154,7 +154,7 @@ export default function Home() {
                 <div className="tag">Concrete contractor</div>
                 <h3>You’re on a pour when a lead comes in.</h3>
                 <p>A homeowner requests a patio estimate through your ad. Your system can check their address and project size against your service area and job minimum, then send a quick text. “Hey, thanks for reaching out about your patio! When’s a good time to give you a call?”</p>
-                <p><strong>No reply?</strong> You choose what to automate. We can set up a friendly check-in or leave the outreach to you. Either way, your system keeps the photos, messages and preferred call time together and puts the next step on the right person’s calendar, whether that’s you or someone on your sales team.</p>
+                <p><strong>No reply?</strong> You choose what to automate. We can set up a friendly check-in or leave the outreach to you. When the homeowner replies, your system can add the call to your calendar or your sales rep’s, with the project details and photos right there. Nobody has to dig through texts to get ready for the call.</p>
               </article>
               <article>
                 <div className="tag">Med spa</div>
