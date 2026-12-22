@@ -21,7 +21,7 @@ export default function Book(){
     <div style={{margin:"6px 0 8px"}}>Phone * &nbsp; +1 (555) 000-0000</div>
     <div style={{display:"flex",gap:10,alignItems:"flex-start"}}>
      <span aria-hidden="true" style={{flex:"0 0 17px",height:17,border:"1.5px solid #687460",borderRadius:3,marginTop:3}}/>
-     <span>I’m 18+ and agree to receive automated texts from The Unlocked Agency about my inquiry, booking and appointment updates. Message frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out or HELP for help. Consent is optional and not required to book or purchase.</span>
+     <span>I’m 18+ and consent to receive automated customer care SMS from Christensen Co Marketing Agency LLC (DBA The Unlocked Agency) about my inquiry, booking links, appointment confirmations, reminders, rescheduling and cancellations. Message frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out or HELP for help. Consent is optional and not required to book or purchase.</span>
     </div>
     <div style={{marginTop:8}}><a href="/privacy-policy">Privacy Policy</a> · <a href="/terms">Terms of Service</a></div>
    </div>
