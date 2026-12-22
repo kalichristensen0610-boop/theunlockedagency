@@ -156,7 +156,10 @@ export default function Home() {
             </ol>
             <h3 className="owner-choice">You can hire help and still own the whole thing.</h3>
             <p className="foundation-intro">We build the system in your accounts and show you how it works, from the moment someone fills out a form to the day you get paid. Run it yourself, hand it to your team or keep us on board. That choice stays yours.</p>
-            <p className="foundation-intro">What happens in the first five minutes after someone reaches out? We work with your team to decide what to automate and where a personal call makes more sense.</p>
+            <h3 className="owner-choice under-hood">What’s happening under the hood?</h3>
+            <p className="foundation-intro">We sit down with you and your team and walk through a few real customers. Who came from a referral? Who found you on social or Google? When someone calls, sends a DM or fills out a form on your website, where does that conversation go?</p>
+            <p className="foundation-intro">We look inside your CRM, inboxes and calendar to see what’s getting booked, where people drop off and which jobs bring in revenue. Then we recommend what to keep, what to fix and where your marketing dollars will do the most good.</p>
+            <p className="foundation-intro">Together, we turn what works into a process your team can repeat, with a clear next step for every lead. You decide where automation helps and where a personal call makes more sense.</p>
             <div className="paths">
               <article>
                 <div className="tag">Concrete contractor</div>
@@ -210,6 +213,7 @@ export default function Home() {
             #main .owner-options h3,#main .owner-choice{font-size:clamp(24px,2.1vw,34px);line-height:1.15;margin:12px 0}
             #main .owner-options p{margin:0;font-size:clamp(16px,1.15vw,19px);opacity:1}
             #main .owner-choice{color:var(--olive)}
+            #main .under-hood{margin-top:36px;padding-top:32px;border-top:1px solid var(--line-light)}
             #main .foundation-intro+.foundation-intro{margin-top:16px}
             @media(max-width:819px){#main .owner-options{grid-template-columns:1fr}}
             #main .paths{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:32px}
