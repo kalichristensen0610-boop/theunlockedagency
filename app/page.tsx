@@ -124,12 +124,12 @@ export default function Home() {
           <div className="wrap">
             <div className="copy">
               <div className="tag">The anti-agency agency</div>
-              <h1>
-                <span>Own your</span>
-                <span><em>systems.</em></span>
+              <h1 className="keys-headline">
+                <span>We build the systems.</span>{" "}
+                <span><em>You hold the keys.</em></span>
               </h1>
               <p>
-                Before you spend a dollar on ads, your website, landing pages, CRM and calendar should all talk to each other. We build that foundation around how you book and follow up with customers, then help you scale with paid ads.
+                You own every system we build from day one. We connect your website, landing pages, CRM and calendar around the way you work. We show you how it all fits together, how to run it yourself and when to scale with paid ads.
               </p>
               <div className="independent">12 weeks of hands-on coaching. Your accounts. No required retainer.</div>
               <div className="actions">{button}<a className="jump-story" href="#how">How it works <span aria-hidden="true">↓</span></a></div>
@@ -199,6 +199,8 @@ export default function Home() {
           <div className="tag">Compare the approach</div>
           <h2 id="different">What changes when <em>you own the system?</em></h2>
           <style>{`
+            #main .own-hero .copy h1.keys-headline{font-size:clamp(26px,8.6vw,120px);line-height:1.04}
+            #main .own-hero .copy h1.keys-headline span{display:block;margin-inline:auto}
             #main .program{background:#fff;color:var(--ink)}
             #main .program .tag:before,#main .program em{color:var(--olive)}
             #main .program .cta:hover{background:var(--ink);color:#fff}
