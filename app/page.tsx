@@ -218,25 +218,26 @@ export default function Home() {
           <div className="area wrap grid">
             <div>
               <div className="tag">Your guided 12-week program</div>
-              <h2>What do you want your <em>workday to look like?</em></h2>
-              <p>A med spa owner might want to fill a new provider’s calendar. A contractor with two crews booked solid might just want to quit chasing estimates at 9 p.m.</p>
-              <p>That’s where business consulting comes in. We sit down with you and your team, walk through what happens from the first inquiry to the final payment and find out where you’re losing business.</p>
-              <p>Then we look at your SEO, ads, content and sales process together. You get a plan for what to fix first, where to invest and what can wait.</p>
+              <h2>Where do you see <em>your business going?</em></h2>
+              <p>Maybe referrals keep you busy today, but you’re ready to add a second crew or bring on another provider. How many new customers would you need to keep them busy, too? And who’s going to handle those calls as you grow?</p>
+              <p>That’s where business consulting comes in. We sit down with you and your team and ask you to walk us through the last customer you booked. What worked? Where did you have to step in? Who do you want handling that part a year from now?</p>
+              <p><strong>Then we map out how you want new customers to come in alongside your referrals.</strong></p>
+              <p>We look at your SEO, ads and content to decide where to invest. Together, we plan what happens after someone clicks, calls or gets your name from a friend.</p>
               <div className="actions">{button}</div>
             </div>
             <div className="steps">
               {[
                 [
                   "Week 1 // Launch together",
-                  "We build your landing pages, connect your CRM and set up call tracking. We decide which questions to ask before a booking and who on your team gets each lead.",
+                  "Should a med spa referral go straight to your calendar? Should someone who clicks a remodeling ad land on a project page and request a call? We build the pages, connect your CRM and set up call tracking so each inquiry reaches the right person.",
                 ],
                 [
                   "Weeks 2–11 // Work side by side",
-                  "Each week, we spend 30 minutes reviewing real inquiries with you. If consultations go unbooked or quotes sit unanswered, we adjust the follow-up together.",
+                  "Who makes the first call? What should that conversation sound like? If someone asks for a quote and goes quiet, when do you want to follow up? In weekly 30-minute coaching calls, we review real leads and fine-tune the timing, messages and reminders with your team.",
                 ],
                 [
                   "Week 12 // Take the lead",
-                  "You run the review. Your team gets a written playbook for checking results, changing campaigns and keeping follow-up on track.",
+                  "You run the review. You can see which referrals and campaigns turned into paying customers. Your team leaves with a written plan for who handles each step and how to adjust it as you grow.",
                 ],
               ].map(([t, ...paragraphs]) => (
                 <article key={t}>
