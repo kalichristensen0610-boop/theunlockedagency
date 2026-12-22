@@ -1,13 +1,14 @@
+import { CalendarSection } from "./scheduler";
 import Script from "next/script";
 import BusinessDisclosure from "../business-disclosure";
 import "./intake.css";
 
-export const metadata={title:"Book a strategy call | The Unlocked Agency",description:"Tell us about your business, then choose a time for a 30-minute video call."};
+export const metadata={title:"Book a strategy call | The Unlocked Agency",description:"Choose a time for a 30-minute video call or send a quick inquiry."};
 const id="0KDFrex5quC8p4nOdXz5";
 const src="https://links.theunlockedagency.com/widget/form/"+id;
 
 export default function Book(){
- return <main className="uf intake-page">
+ return <main><CalendarSection onHome/><section id="inquiry" className="uf intake-page">
  <style>{`
  .intake-page{padding:20px clamp(12px,4vw,58px) 32px}
  .intake-page .uf-bar{max-width:1060px}
@@ -24,14 +25,14 @@ export default function Book(){
  `}</style>
  <div className="uf-bar"><a href="/" aria-label="The Unlocked Agency home"><img src="/the-unlocked-agency.svg" alt="The Unlocked Agency"/></a><a href="/" className="uf-close" aria-label="Close form">×</a></div>
  <section className="intake-content">
- <div className="steps">1 of 2 &nbsp; / &nbsp; Strategy call</div>
- <h1>Tell us about your business.</h1>
- <p className="intro">Answer three quick questions and share your contact details. Submit to send us your inquiry, then choose a time for your 30-minute video call. Text updates are optional.</p>
+ <div className="steps">Optional inquiry</div>
+ <h1>Prefer to reach out first?</h1>
+ <p className="intro">Send us a quick note if you’re not ready to pick a time. If you’ve already booked, you can skip this form. Text updates are optional.</p>
  <iframe className="intake-frame" title="Strategy inquiry | Website intake" src={src} id={"inline-"+id}
  data-layout="{'id':'INLINE'}" data-trigger-type="alwaysShow" data-trigger-value="" data-activation-type="alwaysActivated" data-activation-value="" data-deactivation-type="neverDeactivate" data-deactivation-value="" data-form-name="Strategy inquiry | Website intake" data-height="1068" data-layout-iframe-id={"inline-"+id} data-form-id={id} data-cookie-consent="true" data-cookie-consent-provider="auto"/>
  <Script src="https://links.theunlockedagency.com/js/form_embed.js" strategy="afterInteractive"/>
  <div className="intake-help"><a href={src}>Open the form separately</a> · <a href="mailto:info@theunlockedagency.com">Email our team</a><br/><a href="/privacy-policy">Privacy Policy</a> · <a href="/terms">Terms of Service</a></div>
  </section>
  <footer><BusinessDisclosure/></footer>
- </main>
+ </section></main>
 }

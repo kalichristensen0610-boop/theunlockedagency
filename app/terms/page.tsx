@@ -4,7 +4,7 @@ export default function Terms(){
  return <Policy title="Terms of Service">
  <p>These terms cover use of The Unlocked Agency website, appointment scheduling and optional text messaging. Please review our <a href="/privacy-policy">Privacy Policy</a> before sharing information.</p>
  <h2>Strategy calls</h2>
- <p>Use accurate information you are authorized to provide. Submitting your answers sends us your inquiry. To confirm a call, choose a time and complete the calendar booking. Check the time zone shown on the calendar. Use your confirmation email to cancel or reschedule, or contact us for help.</p>
+ <p>Use accurate information you are authorized to provide. Choose a time and complete the calendar booking to confirm your call. The follow-up questionnaire is optional. Sending a separate inquiry does not reserve an appointment. Check the time zone shown on the calendar. Use your confirmation email to cancel or reschedule, or contact us for help.</p>
  <p>A strategy call does not commit you to a purchase. Paid services, fees and deliverables are covered by a separate agreement. Marketing examples illustrate past work. Results depend on your market, offer, budget and follow-up, and we do not guarantee leads, bookings or revenue.</p>
  <h2>Text message program</h2>
  <p>The Unlocked Agency offers optional non-marketing texts to adults 18 or older. By checking the optional SMS box where offered, you agree to receive automated texts at the number provided about your inquiry, including scheduling links, confirmations, reminders, rescheduling, cancellations and related follow-up. You must be authorized to use that number.</p>

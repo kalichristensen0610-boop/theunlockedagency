@@ -4,7 +4,7 @@ import BusinessDisclosure from "./business-disclosure";
 import { useEffect, useState } from "react";
 import { BudgetComparison } from "./budget-comparison";
 import { brand as b } from "./brand";
-import { Callback } from "./callback";
+import { CalendarSection } from "./book/scheduler";
 function Motion() {
   useEffect(() => {
     const motion = matchMedia("(prefers-reduced-motion: no-preference)");
@@ -91,9 +91,7 @@ function Logo() {
   );
 }
 export default function Home() {
-  const [show, open] = useState(false);
-  const book = () =>
-    b.links.calendar ? location.assign(b.links.calendar) : open(true);
+  const book = () => document.getElementById("strategy-call")?.scrollIntoView({behavior:"instant",block:"start"});
   const button = (
     <button className="cta book" onClick={book}>
       Book a Call
@@ -272,15 +270,7 @@ export default function Home() {
             </div>
           </div>
         </section>
-        <section className="wrap area end">
-          <h2>
-            Let’s talk about <em>your business.</em>
-          </h2>
-          <p>
-            Tell us where you want to go and what’s getting in the way. In 30 minutes on Google Meet, we’ll talk through the systems you need, the investment and whether we’re a fit.
-          </p>
-          <div className="actions">{button}</div>
-        </section>
+        <CalendarSection onHome/>
       </main>
       <footer className="wrap">
         <Logo />
@@ -289,13 +279,13 @@ export default function Home() {
       </footer>
       <div className="wrap" style={{display:"flex",gap:24,flexWrap:"wrap",paddingBottom:36,fontSize:14}}>
         <span style={{width:"100%"}}>The Unlocked Agency · Dallas–Fort Worth, TX · <a href="mailto:info@theunlockedagency.com">info@theunlockedagency.com</a> · <a href="tel:+16822903986">(682) 290-3986</a></span>
-        <a href="/book">Book a call</a>
+        <a href="#strategy-call">Book a call</a>
         <a href="/schedule">Booking &amp; SMS consent</a>
         <a href="/privacy-policy">Privacy Policy</a>
         <a href="/terms">Terms of Service</a>
         <BusinessDisclosure />
       </div>
-      {show && <Callback close={() => open(false)} />}
+
     </div>
   );
 }
@@ -342,7 +332,7 @@ function ServiceExample() {
             <li key={title}><span aria-hidden="true">0{i+1}</span><div><strong>{title}</strong><p>{body}</p></div></li>
           )}
         </ol>
-        <p className="service-invite">Don’t see your industry? <a href="/book">Tell us about your business →</a></p>
+        <p className="service-invite">Don’t see your industry? <a href="/book#inquiry">Tell us about your business →</a></p>
       </div>
     </section>
   );
