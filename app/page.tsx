@@ -148,6 +148,46 @@ export default function Home() {
         <section className="wrap area better" aria-labelledby="different">
           <div className="tag">The Unlocked approach</div>
           <h2 id="different">We do things a little <em>differently.</em></h2>
+          <style>{`
+            .agency-compare{width:100%;border-collapse:separate;border-spacing:0;table-layout:fixed;margin:32px 0 40px;border:1px solid var(--line-dark);border-radius:16px;overflow:hidden;text-align:left}
+            .agency-compare th,.agency-compare td{padding:18px clamp(18px,2.2vw,36px);vertical-align:top}
+            .agency-compare th{font:700 clamp(22px,2vw,32px)/1.2 var(--display);letter-spacing:-.035em;background:var(--gray)}
+            .agency-compare th:last-child{background:var(--g);color:var(--ink)}
+            .agency-compare td{font:400 clamp(16px,1.16vw,19px)/1.5 var(--body);color:#DDDFD8;border-top:1px solid var(--line-dark)}
+            .agency-compare td:last-child{background:var(--gray);color:white}
+            .agency-compare .compare-line{display:flex;gap:14px;align-items:flex-start}
+            .compare-line svg{flex:none;margin-top:3px;color:var(--muted)}
+            td:last-child .compare-line svg{color:var(--g)}
+            .compare-line b{display:none}
+            @media(max-width:740px){
+              .agency-compare{display:block;border:none;border-radius:0;margin:24px 0 32px}
+              .agency-compare thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+              .agency-compare tbody{display:grid;gap:16px}
+              .agency-compare tr{display:block;border:1px solid var(--line-dark);border-radius:16px;overflow:hidden}
+              .agency-compare td{display:block;padding:16px;border:0}
+              .agency-compare .compare-line{gap:10px}
+              .compare-line svg{margin:0}
+              .compare-line b{display:block;font:400 12px/20px var(--mono);letter-spacing:.06em;text-transform:uppercase;margin-bottom:4px}
+              td:last-child .compare-line b{color:var(--g)}
+            }
+          `}</style>
+          <table className="agency-compare" aria-label="How the Unlocked approach compares with a typical agency">
+            <thead><tr><th scope="col">The typical agency</th><th scope="col">The Unlocked way</th></tr></thead>
+            <tbody>
+              {[
+                ["A cookie-cutter website with your logo and phone number swapped in.", "We build your site and landing pages around the jobs you want, with a clear path to request an estimate or book a call."],
+                ["The same ads your competitors run, right down to the stock photo.", "We build ads around your actual work, your service area and the questions customers ask before they hire you."],
+                ["A report full of clicks and impressions. You’re still wondering if you made any money.", "Follow each lead from the ad to the estimate, the signed job and the revenue it brought in."],
+                ["Your web, ads and SEO specialists all have different answers. You’re stuck playing phone tag and managing the whole thing.", "We sit down with your team, agree on where to invest first and put the plan into action together."],
+                ["The agency sends you a lead. You’re still chasing missed calls and following up on quotes after dinner.", "We set up your CRM to route leads, reply to missed calls and remind your team when an estimate needs a follow-up."],
+                ["Months go by before you know what’s working.", "We typically launch your first ads within seven days. Each week, we review real inquiries with you and adjust the plan."],
+                ["A long-term contract. Walk away and you could lose your website, phone numbers or access to your ads.", "You own the accounts from day one. After 12 weeks, run it yourself, hand it to your team or keep us on. No required monthly retainer."]
+              ].map(([typical,unlocked])=><tr key={typical}>
+                <td><div className="compare-line"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d="M4 10h12"/></svg><div><b>The typical agency</b>{typical}</div></div></td>
+                <td><div className="compare-line"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="m3 10 5 5 9-10"/></svg><div><b>The Unlocked way</b>{unlocked}</div></div></td>
+              </tr>)}
+            </tbody>
+          </table>
           <p>When the wrong people fill out your form, more leads just mean more calls that go nowhere. Here’s how we help you spend more time with people who are ready to buy.</p>
           <div className="benefits">
             {[
