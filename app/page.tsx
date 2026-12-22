@@ -147,8 +147,16 @@ export default function Home() {
         <section className="light" id="how" aria-labelledby="foundation-title">
           <div className="wrap area">
             <div className="tag">Business consulting &amp; marketing</div>
-            <h2 id="foundation-title">Build the foundation <em>before you buy more leads.</em></h2>
-            <p className="foundation-intro">When someone reaches out, what should happen in the first five minutes? What if they never reply? We sit down with your team and decide what’s worth automating and where a personal call makes more sense. Even two businesses in the same trade might handle that first conversation completely differently.</p>
+            <h2 id="foundation-title">Build the foundation. <em>Then scale with ads.</em></h2>
+            <p className="foundation-intro">For a lot of service business owners, it’s felt like there were only three ways to bring in more work.</p>
+            <ol className="owner-options">
+              <li><h3>Hire an agency.</h3><p>You pay a monthly retainer for someone to run your marketing. But what happens if you want to bring it in-house?</p></li>
+              <li><h3>Buy a course.</h3><p>You spend your evenings learning how to build it all yourself after a full day of running your business.</p></li>
+              <li><h3>Pay a lead broker.</h3><p>You might land your next job. When you need more work, you’re back to buying leads.</p></li>
+            </ol>
+            <h3 className="owner-choice">You can hire help and still own the whole thing.</h3>
+            <p className="foundation-intro">We build the system in your accounts and show you how it works, from the moment someone fills out a form to the day you get paid. Run it yourself, hand it to your team or keep us on board. That choice stays yours.</p>
+            <p className="foundation-intro">What happens in the first five minutes after someone reaches out? We work with your team to decide what to automate and where a personal call makes more sense.</p>
             <div className="paths">
               <article>
                 <div className="tag">Concrete contractor</div>
@@ -196,6 +204,14 @@ export default function Home() {
             #main .program h2{font-size:clamp(36px,4vw,68px);margin:16px 0 24px}
             #main #foundation-title{max-width:24ch}
             #main .foundation-intro{max-width:76ch}
+            #main .owner-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,48px);padding:0;margin:32px 0 40px;list-style:none;counter-reset:option}
+            #main .owner-options li{border-top:1px solid var(--olive);padding-top:16px;counter-increment:option}
+            #main .owner-options li:before{content:counter(option,decimal-leading-zero);font:700 16px/1.3 var(--display);color:var(--olive)}
+            #main .owner-options h3,#main .owner-choice{font-size:clamp(24px,2.1vw,34px);line-height:1.15;margin:12px 0}
+            #main .owner-options p{margin:0;font-size:clamp(16px,1.15vw,19px);opacity:1}
+            #main .owner-choice{color:var(--olive)}
+            #main .foundation-intro+.foundation-intro{margin-top:16px}
+            @media(max-width:819px){#main .owner-options{grid-template-columns:1fr}}
             #main .paths{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:32px}
             #main .paths article{background:white;border:1px solid var(--line-light);padding:clamp(20px,2.3vw,36px);border-radius:16px}
             #main .paths .tag{color:var(--olive)}
