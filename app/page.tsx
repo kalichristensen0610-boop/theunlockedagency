@@ -154,7 +154,7 @@ export default function Home() {
                 <div className="tag">Concrete contractor</div>
                 <h3>You’re on a pour when a lead comes in.</h3>
                 <p>A homeowner clicks your patio ad and shares their address, project size and photos. Your system can check the job against your service area and minimum project size. If it’s a fit, it can send a booking link right away or flag the request for your estimator to call personally.</p>
-                <p><strong>No reply?</strong> You might want a few automatic check-ins until the homeowner replies or books. Once you send a quote, you might prefer a reminder to call them yourself. We set up both steps your way.</p>
+                <p><strong>No reply?</strong> Maybe you like to make that first call yourself. But why put another reminder on your calendar every time you send an estimate? While you’re out quoting the next job, your system can follow up on open estimates behind the scenes and let you know when someone replies.</p>
               </article>
               <article>
                 <div className="tag">Med spa</div>
