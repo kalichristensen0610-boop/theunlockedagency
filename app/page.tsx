@@ -205,17 +205,26 @@ export default function Home() {
             <div className="tag">Our story · In Kali’s words</div>
             <h2 id="owners-name">Kali &amp; Caleb <em>Christensen</em></h2>
             <p>I grew up sitting on tailgates shooting the shit with contractors. If I wasn’t there, I was probably in somebody’s service or sales office talking their ear off.</p>
-            <p>That’s why I love the trades. The name on the side of a truck was often the last name of a family I knew.</p>
-            <p>I started selling ads for a large digital marketing company and quickly worked my way up to national sales trainer. Contractors were still my favorite people to work with, and I kept getting hung up on the same thing.</p>
-            <blockquote style={{fontFamily:"var(--display)",fontStyle:"normal",fontWeight:700}}>I could tell you how many calls your ads generated. I couldn’t tell you how much money you kept.</blockquote>
-            <p>How many of those calls turned into paying jobs? Once you paid your crew, bought materials and covered overhead, did it even make sense to spend more on ads?</p>
-            <p>I couldn’t stand behind teaching a sales process that left that question unanswered. So I opened my own agency and spent the next year building a better one.</p>
-            <h3>Then we put our own money on it.</h3>
-            <p>Caleb brought his sales and contracting experience. I brought the systems I’d built for my clients. We started <a className="rugged-link" href="https://ruggedamericanexteriors.com/" target="_blank" rel="noopener noreferrer">Rugged American Exteriors</a> here in North Texas and grew it to seven figures in our first six months.</p>
-            <p>We built the foundation first. Every lead had a place to go, every estimate had a follow-up, and we could trace a signed job back to the ad that brought it in.</p>
-            <h3>Why should you have to keep paying an agency just to keep what you’ve built?</h3>
-            <p>That’s why we started The Unlocked Agency. We build in your accounts and teach you to run everything. Your phone numbers, website, ad accounts and customer records stay yours.</p>
-            <p>Pay for help when it makes sense. Put that retainer toward your next hire when it doesn’t. <em>Either way, you keep the keys.</em></p>
+            <p>I’ve always loved the trades. A lot of the time, I knew the whole family behind the name on the side of the truck. So years later, when I went to work selling advertising for a large digital marketing company, you can probably guess who I spent most of my time with.</p>
+            <p>I loved sales, and I was good at it. The sales process I developed as a rep helped me move up quickly to national sales trainer. But the further I got in my career, the harder it became to shake one question.</p>
+            <blockquote style={{fontFamily:"var(--display)",fontStyle:"normal",fontWeight:700}}>If I’m going to sit across from you and ask you to spend more money, shouldn’t I be able to tell you what you made on the last dollar you gave me?</blockquote>
+            <p>I could tell you how many calls your ads generated. How many turned into estimates? Which jobs did you win? After you paid for labor, materials and overhead, were those even the jobs you wanted more of?</p>
+            <p>It bothered me that I was training people to recommend a bigger budget without having those answers. So in 2025, I left and opened my own agency.</p>
+            <p>Over the next year, I got a lot more involved in how my clients ran their businesses. Before we spent money driving calls, I wanted to know who answered the phone, how estimates got scheduled and what happened when a homeowner said, “Let me talk to my husband and get back to you.”</p>
+            <h3>Then Caleb and I decided to build a business of our own.</h3>
+            <p>My husband had spent years in sales and contracting. I’d been building marketing systems for other people’s companies. At some point I thought, <em>What the hell, why don’t we take everything we know and see what we can do with it?</em></p>
+            <p>That’s how we started <a className="rugged-link" href="https://ruggedamericanexteriors.com/" target="_blank" rel="noopener noreferrer">Rugged American Exteriors</a> here in North Texas. We took the same process I’d been using with my clients, built it around the way Caleb sold jobs, and grew Rugged to seven figures in our first six months.</p>
+            <p>But here’s the part that changed how I run my agency.</p>
+            <p>When we had a pile of estimates out and very few coming back signed, we could see exactly where things were slowing down. Before spending another dollar on leads, we could pull up the outstanding quotes, see who needed a call and adjust our follow-up.</p>
+            <p>The hard part was building the foundation. Once we had it, figuring out which ads were bringing us profitable jobs, adjusting a budget or changing when a follow-up went out was actually pretty easy.</p>
+            <blockquote style={{fontFamily:"var(--display)",fontStyle:"normal",fontWeight:700}}>I kept thinking, imagine if Caleb and I had to pay somebody thousands of dollars a month on top of our ad spend to do what we’re doing right now.</blockquote>
+            <p>And mind you, <strong>I was the one charging a monthly retainer.</strong></p>
+            <p>That made me take a hard look at what my clients really needed from me. Some wanted me to run everything. Others wanted someone to build it right, sit down with their team and teach them what to look for. After that, they mostly wanted somebody they could call when they had a question.</p>
+            <h3>Why was an ongoing retainer the price of getting started?</h3>
+            <p>We trusted these owners to price jobs, manage crews and make payroll, but somehow we’d made adjusting an ad budget feel like a trade secret.</p>
+            <p>That’s why we built The Unlocked Agency. We put the foundation in place in accounts you own, then work through your actual numbers with you until you know what to change, when to change it and when to leave it alone.</p>
+            <p>If you’d rather spend that time running your business and pay us to manage it, I get it. If you’d rather put that money toward hiring someone in-house, I want you to know exactly what to teach them.</p>
+            <p><em>I want you to keep us around because we’re worth it to you. You should know how to run it either way.</em></p>
             <div className="actions">{button}</div>
           </div>
         </section>
