@@ -129,9 +129,9 @@ export default function Home() {
                 <span><em>systems.</em></span>
               </h1>
               <p>
-                Whether you’re booking consultations at a med spa or quoting a kitchen remodel, you want to know which ads bring in paying customers. We build your website, ads and follow-up system in your accounts, then teach your team to run it in 12 weeks.
+                We build your marketing system around how your service business works today and where you want to grow. First, we connect your website, landing pages, booking and automated follow-up. Then we launch your ads, track revenue and teach you to run the system.
               </p>
-              <div className="independent">No ongoing retainer required.</div>
+              <div className="independent">12 weeks of hands-on coaching. Your accounts. No required retainer.</div>
               <div className="actions">{button}<a className="jump-story" href="#how">How it works <span aria-hidden="true">↓</span></a></div>
             </div>
           </div>
@@ -140,16 +140,73 @@ export default function Home() {
           <dl className="wrap">
             <div><dt>Service businesses served</dt><dd>55+</dd></div>
             <div><dt>Client revenue</dt><dd>$6M</dd></div>
-            <div><dt>Typical launch time</dt><dd>7 days</dd></div>
+            <div><dt>Typical first ad launch</dt><dd>7 days</dd></div>
           </dl>
         </section>
-        <ClosedSales />
+
+        <section className="light" id="how" aria-labelledby="foundation-title">
+          <div className="wrap area">
+            <div className="tag">Business consulting &amp; marketing</div>
+            <h2 id="foundation-title">Build the foundation <em>before you buy more leads.</em></h2>
+            <p className="foundation-intro">If you’ve got twelve estimates waiting on a follow-up, buying more leads may be the last thing you need. So we start by sitting down with you and the people who do the work. Walk us through the last customer you booked. Now tell us how you want that to work a year from now.</p>
+            <div className="paths">
+              <article>
+                <div className="tag">Concrete contractor</div>
+                <h3>You’re on a pour when a lead comes in.</h3>
+                <p>You’re running the business on your own. Your patio ad sends homeowners to a page where they can share their address, project size and photos. You get one list of requests to call back, with a reminder to follow up after each quote.</p>
+                <p><strong>When you hire an estimator,</strong> new requests go straight to them. You can still see which ads brought in signed jobs.</p>
+              </article>
+              <article>
+                <div className="tag">Med spa</div>
+                <h3>You’re filling a new provider’s calendar.</h3>
+                <p>Your front desk already handles bookings. A returning client can book directly. Someone finding you through an ad can learn about the service, choose a consultation time and get a reminder. Your team can see who asked a question but never booked.</p>
+                <p><strong>When you open a second location,</strong> the client picks a location and sees the right providers and available times.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section className="program" aria-labelledby="program-title">
+          <div className="area wrap grid">
+            <div>
+              <div className="tag">Your 12-week program</div>
+              <h2 id="program-title">We build it with you. <em>Then we hand you the keys.</em></h2>
+              <p>What work do you want more of? How much can your team take on? We look at what referrals, search and social content already bring in, then decide where paid ads can fill the gaps.</p>
+              <p>We build in accounts you control from day one. You’ll see how everything connects and learn how to change it as your business grows.</p>
+              <div className="actions">{button}</div>
+            </div>
+            <div className="steps">
+              {[
+                ["Week 1 // Build the foundation", "We build your landing pages and connect your website, customer database (CRM), calendar and call tracking. We set up automatic reminders and assign leads to the right people. We test a new inquiry together. Did it reach the right person? Can they book it, follow up and see where it came from? Once that works, we launch your first ads."],
+                ["Weeks 2–11 // Follow the money", "On a 30-minute call each week, we trace real inquiries through bookings, estimates and paid invoices. We coach you through what to change, whether that’s the ad, the page, the timing of a reminder or the budget."],
+                ["Week 12 // Take the lead", "You lead the review. You’ll know how to adjust a campaign, route leads to a new hire and see what you earned. We leave you with a written guide your team can use long after the last call."]
+              ].map(([title,body])=><article key={title}><h3>{title}</h3><p>{body}</p></article>)}
+            </div>
+          </div>
+        </section>
 
         <section className="compare-surface" aria-labelledby="different">
           <div className="wrap area better">
-          <div className="tag">The Unlocked approach</div>
-          <h2 id="different">We do things a little <em>differently.</em></h2>
+          <div className="tag">Compare the approach</div>
+          <h2 id="different">What changes when <em>you own the system?</em></h2>
           <style>{`
+            #main .program{background:#fff;color:var(--ink)}
+            #main .program .tag:before,#main .program em{color:var(--olive)}
+            #main .program .cta:hover{background:var(--ink);color:#fff}
+            #main .program h2{font-size:clamp(36px,4vw,68px);margin:16px 0 24px}
+            #main #foundation-title{max-width:24ch}
+            #main .foundation-intro{max-width:76ch}
+            #main .paths{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:32px}
+            #main .paths article{background:white;border:1px solid var(--line-light);padding:clamp(20px,2.3vw,36px);border-radius:16px}
+            #main .paths .tag{color:var(--olive)}
+            #main .paths h3{font-size:clamp(25px,2.3vw,38px);margin:16px 0}
+            #main .paths p{font-size:clamp(16px,1.15vw,19px);max-width:none;opacity:1}
+            #main .paths p+p{border-top:1px solid var(--line-light);margin-top:20px;padding-top:16px}
+            #main .paths strong{color:var(--olive)}
+            #main .better{padding-top:0}
+            #main .track-record{border-bottom:1px solid var(--line-light)}
+            #main .track-record dt{max-width:20ch;margin-inline:auto}
+            @media(max-width:819px){#main .paths{grid-template-columns:1fr;gap:16px}#main .track-record dt{max-width:12ch}}
             #main .area,#main .voices{padding-block:clamp(48px,5.25vw,88px)}
             #main .compare-surface,#main .drawing.spend,#main #faq{background:#fff;color:var(--ink)}
             #main .compare-surface em,#main .compare-surface .tag:before,#main .spend em,#main .spend .tag:before{color:var(--olive)}
@@ -199,13 +256,13 @@ export default function Home() {
             <thead><tr><th scope="col">The typical agency</th><th scope="col">The Unlocked way</th></tr></thead>
             <tbody>
               {[
-                ["A template with your logo swapped in.", "A custom site and landing pages built to turn visits into bookings or estimate requests."],
-                ["The same stock photos and ads as everyone else.", "Ads built around your work, your market and the questions your customers ask."],
-                ["Reports full of clicks and impressions.", "Track which ads lead to appointments, signed work and revenue."],
-                ["You’re stuck coordinating the website, SEO and ads teams.", "One team works with yours to decide where your next dollar will do the most good."],
-                ["Leads land in your inbox. Follow-up falls on you.", "Your CRM routes inquiries, sends reminders and flags people who need a call."],
-                ["Months of waiting for an update.", "Weekly reviews of what’s working, what’s getting missed and what to change."],
-                ["Leaving a contract can mean losing your website or ad history.", "You control your accounts from day one, even if you switch providers."]
+                ["A website template with your logo on it.", "Landing pages built around the decision your customer needs to make, from requesting a quote to booking a consultation."],
+                ["The same ads as the business down the street.", "Campaigns built around your work, your market and the services you have room to sell."],
+                ["A lead notification in your inbox.", "A shared record in your CRM showing who’s responsible and when to follow up."],
+                ["A report full of clicks and impressions.", "A way to connect ad spend to booked appointments, closed sales and revenue."],
+                ["A support ticket every time your team changes.", "The access and training to update your own forms, calendars and automations."],
+                ["Separate specialists for your website, ads and sales software.", "One team that works with yours to connect the whole process."],
+                ["Switching agencies can mean starting over.", "Keep your accounts, customer records and campaign history, whoever manages them next."]
               ].map(([typical,unlocked])=><tr key={typical}>
                 <td><div className="compare-line"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d="M4 10h12"/></svg><div><b>The typical agency</b>{typical}</div></div></td>
                 <td><div className="compare-line"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="m3 10 5 5 9-10"/></svg><div><b>The Unlocked way</b>{unlocked}</div></div></td>
@@ -214,41 +271,7 @@ export default function Home() {
           </table>
           </div>
         </section>
-        <section className="light" id="how">
-          <div className="area wrap grid">
-            <div>
-              <div className="tag">Your guided 12-week program</div>
-              <h2>Where do you see <em>your business going?</em></h2>
-              <p>Maybe referrals keep you busy today, but you’re ready to add a second crew or bring on another provider. How many new customers would you need to keep them busy, too? And who’s going to handle those calls as you grow?</p>
-              <p>That’s where business consulting comes in. We sit down with you and your team and ask you to walk us through the last customer you booked. What worked? Where did you have to step in? Who do you want handling that part a year from now?</p>
-              <p><strong>Then we map out how you want new customers to come in alongside your referrals.</strong></p>
-              <p>We look at your SEO, ads and content to decide where to invest. Together, we plan what happens after someone clicks, calls or gets your name from a friend.</p>
-              <div className="actions">{button}</div>
-            </div>
-            <div className="steps">
-              {[
-                [
-                  "Week 1 // Launch together",
-                  "Should a med spa referral go straight to your calendar? Should someone who clicks a remodeling ad land on a project page and request a call? We build the pages, connect your CRM and set up call tracking so each inquiry reaches the right person.",
-                ],
-                [
-                  "Weeks 2–11 // Work side by side",
-                  "Who makes the first call? What should that conversation sound like? If someone asks for a quote and goes quiet, when do you want to follow up? In weekly 30-minute coaching calls, we review real leads and fine-tune the timing, messages and reminders with your team.",
-                ],
-                [
-                  "Week 12 // Take the lead",
-                  "You run the review. You can see which referrals and campaigns turned into paying customers. Your team leaves with a written plan for who handles each step and how to adjust it as you grow.",
-                ],
-              ].map(([t, ...paragraphs]) => (
-                <article key={t}>
-                  <h3>{t}</h3>
-                  {paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
-                </article>
-              ))}
-            </div>
-          </div>
-        </section>
-
+        <ClosedSales />
         <div id="partnership"><BudgetComparison /></div>
         <section id="about" className="wrap area grid story" aria-labelledby="owners-name">
           <div className="owner-portrait">
@@ -260,9 +283,9 @@ export default function Home() {
           <div className="story-text">
             <div className="tag">Our story · In Kali’s words</div>
             <h2 id="owners-name">Kali &amp; Caleb <em>Christensen</em></h2>
-            <p>I grew up sitting on tailgates shooting the shit with contractors. Half the time, I knew the whole family behind the name on the truck. Years later, selling ads, I’d sit across from an owner who’d tell me, “You’re my sixth agency.” I’d say, <em>“Well, I’ll do my best to be your last.”</em> And I meant it. I’d leave with a dozen ideas for their business, but as their sales rep, I had so little say in what happened next. Even a simple change could mean sending them through a corporate phone tree.</p>
-            <p>By the time I became a national sales trainer, I knew what I wanted to do differently. Instead of giving every owner the same playbook, I wanted to learn how their team worked and build a plan with them. So in 2025, I opened my own agency. Then Caleb and I paired his contracting experience with the marketing systems I’d built for my clients and started <a className="rugged-link" href="https://ruggedamericanexteriors.com/" target="_blank" rel="noopener noreferrer">Rugged American Exteriors</a> here in North Texas. We grew it to <strong>seven figures in our first six months.</strong> What surprised me was how manageable the marketing became once we had the right systems in place.</p>
-            <p><strong>Hiring an agency is a lot like hiring someone for your team.</strong> If you’re booked solid and don’t have anyone in-house to run marketing, a long-term partner can be a great hire. Maybe you’d rather train someone on your team. Maybe you like keeping things small and want to run it yourself. That’s why we built The Unlocked Agency. You own the systems and know how they work. <em>If you keep us on for years, I want it to be because the work we do for you is worth what you pay us.</em></p>
+            <p>I grew up sitting on tailgates shooting the shit with contractors. Half the time, I knew the family behind the name on the truck. Years later, when I sold ads, I’d sit across from an owner and hear, “You’re my sixth agency.” I’d tell them, <em>“Well, I’ll do my best to be your last.”</em> I meant it. But I could leave that meeting with a dozen ideas and still have to send them through a phone tree to make one change.</p>
+            <p>By the time I became a national sales trainer, I knew I wanted to be the person who could sit down with an owner and actually build what we’d talked about. In 2025, I opened my own agency. Then Caleb and I paired his contracting experience with the systems I’d built for my clients and started <a className="rugged-link" href="https://ruggedamericanexteriors.com/" target="_blank" rel="noopener noreferrer">Rugged American Exteriors</a> in North Texas. We grew it to <strong>seven figures in our first six months.</strong></p>
+            <p>At one point, we had a pile of estimates out and hardly any coming back signed. We could see who needed a call and change the follow-up ourselves. That’s the kind of control I wanted my clients to have, too. <em>That’s why we built The Unlocked Agency.</em> If you keep us around, I want it to be because we’re worth it to you.</p>
             <div className="actions">{button}</div>
           </div>
         </section>
@@ -270,45 +293,49 @@ export default function Home() {
         <section className="light" id="faq">
           <div className="wrap grid area">
             <h2>
-              What business owners <em>ask us most.</em>
+              Before we <em>get started.</em>
             </h2>
             <div>
               {[
                 [
-                  "Is my business a good fit?",
-                  "We work with service businesses, including med spas, studios, home service companies and contractors. You’ll get the most out of the program if you’re already booking clients, have a marketing budget and can join a weekly coaching call.",
+                  "Does this work if it’s just me?",
+                  "Yes. We start with what you can handle today. That might mean blocking off two afternoons for estimates, sending reminders automatically and keeping one list of people to call. If you hire someone later, you can hand those tasks over.",
                 ],
                 [
-                  "What do I keep after 12 weeks?",
-                  "You keep your website, landing pages, ad accounts, contacts, campaign history, automations and written playbook. Your team has admin access from day one. You can change an offer or launch a campaign without asking us for permission.",
+                  "What if I already have a sales team?",
+                  "We work with the people answering calls, booking customers and closing sales. Together we decide how to assign inquiries by service, location or availability, when to follow up and what you want to see as the owner.",
                 ],
                 [
-                  "Are my leads exclusive to my business?",
-                  "Yes. Your ads bring people directly to your business. We never sell the same inquiry to another provider. Prospects are still free to compare quotes on their own.",
+                  "Can we keep our website and software?",
+                  "We review what’s working first. Where your tools support it, we connect your existing website, scheduling and invoicing software to your CRM. We’ll explain any gaps before recommending a change.",
                 ],
                 [
-                  "What happens on the discovery call?",
-                  "You’ll meet the team you’d work with. We’ll talk about where you want to take your business, what we’d build together and the time and budget involved. Then we’ll decide together whether the 12-week program makes sense.",
+                  "Do I need to spend more on ads?",
+                  "We start with your sales and your capacity. If inquiries are going unanswered, we fix that first. If you have room for more customers, we’ll look at your costs and decide what you can afford to spend to win one.",
                 ],
                 [
-                  "What happens if my team misses a call?",
-                  "We can log the caller in your CRM, alert the right person and create a follow-up task. We set up automated text replies only for people who have opted in.",
+                  "Are the leads exclusive to my business?",
+                  "Yes. Customers reach you directly. We never resell or share your leads. We also track referrals separately so you can tell what your ads added.",
                 ],
                 [
-                  "Can I keep my website or booking software?",
-                  "We’ll check your current setup together. Where your tools support it, we connect your booking or invoicing software to your CRM so you can follow a lead through to payment.",
+                  "What happens if we miss a call?",
+                  "Your CRM can log the call, alert the right person and schedule a callback. We set up automatic text replies only for people who have opted in.",
                 ],
                 [
-                  "What can go live in seven days?",
-                  "Your first campaign typically launches within a week of getting access to your accounts, photos and offer details. A full website, custom integrations or ad approvals can take longer.",
+                  "What can launch in seven days?",
+                  "Your first campaign can typically go live within a week of getting access to your accounts, photos and offer details. A full website, custom integrations and ad approvals can take longer.",
                 ],
                 [
-                  "Will I need to keep paying an agency?",
-                  "No. We quote the build and training together. You’ll still budget for ads, software and hosting. If you want ongoing help after week 12, we offer revenue sharing. We agree up front on which sales count, how we track them and what percentage we earn.",
+                  "What do I own after 12 weeks?",
+                  "Your website, landing pages, ad accounts, contacts, campaign history, automations and written guide stay with you. You have admin access from the start. Your team can change an offer or launch another campaign without asking us.",
                 ],
                 [
-                  "What if I want to try a different ad platform?",
-                  "We’ll show you how to connect a new campaign to the same CRM, track where inquiries come from and compare the bookings each channel brings in.",
+                  "What will I keep paying for?",
+                  "We quote the build and coaching together. Budget separately for ads, hosting and software. Ongoing management is optional. For revenue-sharing partnerships, we agree in advance on which sales count, how we track them and what percentage we earn.",
+                ],
+                [
+                  "What should I bring to the discovery call?",
+                  "Think of one service you want to grow and one recent customer. We’ll walk through how they found you, what happened next and where you’d like help. We’ll also discuss timing, budget and whether the program fits.",
                 ],
               ].map(([q, a]) => (
                 <details key={q}>

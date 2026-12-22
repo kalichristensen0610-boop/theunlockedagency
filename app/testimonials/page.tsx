@@ -6,7 +6,7 @@ const title = "Client testimonials | " + brand.name;
 export const metadata = {
   title,
   description:
-    "Feedback from service business owners. Share your experience working with " +
+    "Hear from service business owners about their experience building and managing their marketing with " +
     brand.name +
     ".",
 };

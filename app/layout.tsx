@@ -2,7 +2,7 @@ import "./globals.css";
 import { brand as b } from "./brand";
 const title = b.name + " | Own your marketing systems";
 const description =
-  "We build social media ads, landing pages and follow-up systems in your own accounts. Learn to run them with 12 weeks of coaching for service businesses.";
+  "We build websites, landing pages, booking and follow-up systems for service businesses, then launch ads and coach your team to track revenue and manage it all.";
 export const metadata = {
   metadataBase: new URL(b.origin),
   title,

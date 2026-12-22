@@ -81,8 +81,7 @@ export default function Stories({
                 Share your <em>experience.</em>
               </Heading>
               <p>
-                What did we build for your business? Describe how your team used
-                it and what changed in your day-to-day operations.
+                What did we build together? Tell us how you handle a new inquiry today and what’s changed for you or your team.
               </p>
             </div>
             {state === "saved" ? (

@@ -53,7 +53,7 @@ export default function ClosedSales(){
       <div className="wins-head">
         <div>
           <h2 id="sales-heading">Real businesses. <em>Real results.</em></h2>
-          <p>We help service businesses across the country. Here’s what our clients have been closing.</p>
+          <p>A form submission is only the beginning. Here’s a look at the work our clients have booked and the value of each sale.</p>
         </div>
         <div className="wins-actions">
           <button className="wins-toggle" type="button" aria-expanded={expanded} aria-controls="sale-list" onClick={()=>setExpanded(!expanded)}>
@@ -79,7 +79,7 @@ export default function ClosedSales(){
         )}
       </ul>
       <div className="wins-book">
-        <p>Want to see what we’d build for your business?</p>
+        <p>What would you like to book more of?</p>
         <a className="cta" href="#strategy-call">Book a Discovery Call <span aria-hidden="true">→</span></a>
       </div>
     </div>

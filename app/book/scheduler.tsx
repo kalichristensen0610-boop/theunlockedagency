@@ -27,8 +27,8 @@ export function CalendarSection({onHome=false}:{onHome?:boolean}){
  @media(max-width:680px){.ua-book{padding-inline:0}.ua-book #call-title{padding-inline:14px}.ua-book iframe{height:1220px}.ua-book .below{padding:0 16px}}
  `}</style>
  <div className="call-label">Free discovery call · 30 min · Google Meet</div>
- <Title id="call-title">Let’s dive into your business <em>and see how we can help.</em></Title>
- <p className="call-intro">Pick a time that works for you. We’ll talk through where your leads come from, what happens after they reach out, and what you’d like to improve.</p>
+ <Title id="call-title">Ready to own <em>your marketing?</em></Title>
+ <p className="call-intro">Tell us what you want to grow and how you book customers today. We’ll talk through what to keep, what to build and whether you’re ready to put ad spend behind it.</p>
  <div id="calendar">{source&&<iframe title="Choose a time for your discovery call" src={source} loading={onHome?"lazy":"eager"}/>}</div>
  <div className="below"><a href={source||url} target="_blank" rel="noopener noreferrer">Open calendar separately</a><a href="/book#inquiry">Prefer to send an inquiry?</a></div>
  {!onHome&&<>
