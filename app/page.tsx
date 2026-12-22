@@ -124,15 +124,15 @@ export default function Home() {
           <div className="wrap">
             <div className="copy">
               <div className="tag">The anti-agency agency</div>
-              <h1 className="keys-headline">
-                <span>We build the systems.</span>{" "}
-                <span><em>You hold the keys.</em></span>
+              <h1>
+                <span>Own your</span>{" "}<span><em>marketing.</em></span>
               </h1>
               <p>
-                You own every system we build from day one. We connect your website, landing pages, CRM and calendar around the way you work. We show you how it all fits together, how to run it yourself and when to scale with paid ads.
+                We build the systems behind your business’s growth. From websites, landing pages and paid ads to your CRM, automated follow-ups and revenue tracking, everything works together around how you run your business and where you want to take it.
               </p>
-              <div className="independent">12 weeks of hands-on coaching. Your accounts. No required retainer.</div>
-              <div className="actions">{button}<a className="jump-story" href="#how">How it works <span aria-hidden="true">↓</span></a></div>
+              <div className="ownership-promise">We build it. We teach you how it works. You own it.</div>
+              <div className="actions">{button}<a className="jump-story" href="#how">See how it works <span aria-hidden="true">↓</span></a></div>
+              <div className="independent">12 weeks of hands-on coaching. No required retainer.</div>
             </div>
           </div>
         </section>
@@ -199,8 +199,8 @@ export default function Home() {
           <div className="tag">Compare the approach</div>
           <h2 id="different">What changes when <em>you own the system?</em></h2>
           <style>{`
-            #main .own-hero .copy h1.keys-headline{font-size:clamp(26px,8.6vw,120px);line-height:1.04}
-            #main .own-hero .copy h1.keys-headline span{display:block;margin-inline:auto}
+            #main .own-hero .ownership-promise{font-size:clamp(18px,1.5vw,23px);line-height:1.35;font-weight:700;text-wrap:balance;margin-top:18px}
+            #main .own-hero .copy h1 span+span{margin-left:0}
             #main .program{background:#fff;color:var(--ink)}
             #main .program .tag:before,#main .program em{color:var(--olive)}
             #main .program .cta:hover{background:var(--ink);color:#fff}
