@@ -152,10 +152,10 @@ export default function Home() {
             <ol className="owner-options">
               <li><h3>Hire an agency.</h3><p>You pay a monthly retainer for someone to run your marketing. But what happens if you want to bring it in-house?</p></li>
               <li><h3>Buy a course.</h3><p>You spend your evenings learning how to build it all yourself after a full day of running your business.</p></li>
-              <li><h3>Pay a lead broker.</h3><p>You might land your next job. When you need more work, you’re back to buying leads.</p></li>
+              <li><h3>Pay a lead broker.</h3><p>If you’ve paid for leads on Angi or HomeAdvisor, you know the game. One homeowner, several bids. Who calls first? Who comes in cheapest? It can turn into a race to the bottom.</p></li>
             </ol>
             <h3 className="owner-choice">You can hire help and still own the whole thing.</h3>
-            <p className="foundation-intro">We start by looking under the hood with you. Where do your best customers come from? We follow real inquiries from referrals, social media and Google through your inbox, CRM and calendar to see what turns into paid work and where leads slip through the cracks.</p>
+            <p className="foundation-intro">What would it cost to bring that same customer directly to you through your own ads? We start by looking under the hood with you. We follow real inquiries from referrals, social media and Google through your inbox, CRM and calendar to see what turns into paid work and where leads slip through the cracks.</p>
             <p className="foundation-intro">We show you what’s working, recommend what to change and build it right in your accounts. We connect your landing pages, set up your sales pipeline and automate the follow-ups you want handled behind the scenes.</p>
             <p className="foundation-intro">We teach you how it all works so you can run it yourself, bring it in-house or keep us on your team. You keep the keys either way.</p>
             <div className="paths">
