@@ -204,32 +204,62 @@ export default function Home() {
           <div className="story-text">
             <div className="tag">Our story · In Kali’s words</div>
             <h2 id="owners-name">Kali &amp; Caleb <em>Christensen</em></h2>
+            <style>{`
+              #about .story-text{min-width:0}
+              #about .story-text blockquote{font:700 clamp(24px,2.15vw,36px)/1.15 var(--display);letter-spacing:-.035em;margin:28px 0}
+              #about .story-text h3{margin:40px 0 16px}
+              #about .story-text p+p{margin-top:16px}
+              #about .story-checks{list-style:none;padding:0;margin:16px 0 28px;border-top:1px solid var(--line-dark)}
+              #about .story-checks li{display:flex;align-items:baseline;gap:14px;padding:12px 0;border-bottom:1px solid var(--line-dark);font-size:17px;line-height:1.5}
+              #about .story-checks li:before{content:"";flex:none;width:16px;height:4px;background:var(--g);transform:translateY(-3px)}
+              #about .six-agencies{margin:28px 0 20px;padding:22px;background:var(--gray);border:1px solid var(--line-dark);border-radius:16px}
+              #about .six-agencies q{display:block;font:700 clamp(25px,2.3vw,38px)/1.15 var(--display);letter-spacing:-.04em}
+              #about .six-bars{display:flex;gap:6px;margin:18px 0 10px}
+              #about .six-bars i{flex:1;height:10px;background:var(--g);border-radius:2px}
+              #about .six-bars i:last-child{background:transparent;border:2px solid var(--g)}
+              #about .six-agencies figcaption{font:400 13px/1.5 var(--mono);color:var(--g)}
+              #about .rugged-result{margin:24px 0;padding:20px 24px;border-radius:16px;background:var(--g);color:var(--ink);font:600 18px/1.35 var(--display)}
+              #about .rugged-result strong{display:block;font:700 clamp(36px,3.8vw,60px)/1.1 var(--display);letter-spacing:-.055em}
+            `}</style>
             <p>I grew up sitting on tailgates shooting the shit with contractors. If I wasn’t there, I was probably in somebody’s service or sales office talking their ear off.</p>
-            <p>I’ve always loved the trades. A lot of the time, I knew the whole family behind the name on the side of the truck. So years later, when I went to work selling advertising for a large digital marketing company, you can probably guess who I spent most of my time with.</p>
-            <p>I loved sales, and I was good at it. The sales process I developed as a rep helped me move up quickly to national sales trainer. But there was one question I couldn’t shake.</p>
-            <blockquote style={{fontFamily:"var(--display)",fontStyle:"normal",fontWeight:700}}>If I’m going to sit across from you and ask you to spend more money, shouldn’t I be able to show you what the money you’ve already spent did for your business?</blockquote>
-            <p>I could tell you how many calls your ads generated. How many turned into estimates? Which jobs did you win? And after labor, materials and overhead, did it make sense to go spend more money getting those same kinds of jobs?</p>
-            <p>Then there were the owners who’d sit across from me and say, <em>“You’re my sixth one.”</em></p>
-            <p>Six. Can you imagine trying to run a business and having to go through six different marketing companies?</p>
-            <p>And for some of them, switching meant losing the website they’d been paying for every month. Now they had to get a new site built, sort out which phone numbers they could keep and get everything connected again. All while trying to keep their crews busy.</p>
-            <p>They’d spent years paying for the systems their business ran on, only to find out they’d essentially been renting them.</p>
-            <p>What bothered me most was how normal that had become in our industry. And here I was, training salespeople all over the country to walk in and ask for more of that family’s money.</p>
-            <p>I couldn’t keep teaching a process I didn’t fully stand behind. So in 2025, I left and opened my own agency.</p>
-            <p>Over the next year, I got a lot more involved in how my clients ran their businesses. Before we spent money driving calls, I wanted to know who answered the phone, how estimates got scheduled and what happened when a homeowner said, “Let me talk to my husband and get back to you.”</p>
-            <h3>Then Caleb and I decided to build a business of our own.</h3>
-            <p>My husband had spent years in sales and contracting. I’d been building marketing systems for other people’s companies. At some point I thought, <em>What the hell, why don’t we take everything we know and see what we can do with it?</em></p>
-            <p>That’s how we started <a className="rugged-link" href="https://ruggedamericanexteriors.com/" target="_blank" rel="noopener noreferrer">Rugged American Exteriors</a> here in North Texas. We took the same process I’d been using with my clients, built it around the way Caleb sold jobs, and grew Rugged to seven figures in our first six months.</p>
-            <p>But here’s the part that changed how I run my agency.</p>
-            <p>When we had a pile of estimates out and very few coming back signed, we could see exactly where things were slowing down. Before spending another dollar on leads, we could pull up the outstanding quotes, see who needed a call and adjust our follow-up.</p>
-            <p>The hard part was building the foundation. Once we had it, figuring out which ads were bringing us profitable jobs, adjusting a budget or changing when a follow-up went out was actually pretty easy.</p>
-            <blockquote style={{fontFamily:"var(--display)",fontStyle:"normal",fontWeight:700}}>I kept thinking, imagine if Caleb and I had to pay somebody thousands of dollars a month on top of our ad spend to do what we’re doing right now.</blockquote>
+            <p>That’s what I love about the trades. A lot of times, I knew the whole family behind the name on the side of the truck.</p>
+            <p>So when I took a job selling ads for a big digital marketing company, you can probably guess who my favorite clients were.</p>
+            <p>I went from sales rep to national sales trainer pretty quickly. And there was one question I couldn’t shake.</p>
+            <blockquote>Before I sit across from you and ask you to spend more on ads, shouldn’t I be able to show you what the last round brought in?</blockquote>
+            <p>I could tell you how many times the phone rang. What I wanted to know was…</p>
+            <ul className="story-checks">
+              <li>How many of those calls turned into estimates?</li>
+              <li>Which jobs did you actually land?</li>
+              <li>After you paid your crew and covered your costs, what did you keep?</li>
+            </ul>
+            <p>Then I’d sit down with a business owner and hear this.</p>
+            <figure className="six-agencies">
+              <q>You’re my sixth one.</q>
+              <div className="six-bars" aria-hidden="true"><i/><i/><i/><i/><i/><i/></div>
+              <figcaption>One business. Six marketing companies.</figcaption>
+            </figure>
+            <p>Six. And for some of these guys, the minute they stopped paying, their website went away. Now they had to rebuild it, figure out which phone numbers they could keep and get everything hooked back up. Again.</p>
+            <p>They’d been paying for years, only to find out they were essentially renting the whole thing.</p>
+            <p>What got me was how normal that was in our industry. And here I was teaching the next rep how to walk in and ask for more of that family’s money.</p>
+            <p>I couldn’t stand behind it anymore. So in 2025, I left and opened my own agency.</p>
+            <h3>I started asking a lot more questions.</h3>
+            <p>Who picks up when you’re on a job? Who sends the estimate? And when a homeowner says, “Let me talk to my husband and get back to you,” does anybody ever call them back?</p>
+            <p>I spent the next year working with owners and their teams to get those pieces in place before we paid for more leads.</p>
+            <h3>Then Caleb and I decided to try it ourselves.</h3>
+            <p>My husband had years of experience in sales and contracting. I’d been building these systems for my clients. And I thought, <em>What the hell, why don’t we start our own construction company?</em></p>
+            <p>So we started <a className="rugged-link" href="https://ruggedamericanexteriors.com/" target="_blank" rel="noopener noreferrer">Rugged American Exteriors</a> right here in North Texas. We took what I’d built for my clients and made it fit the way Caleb quoted, sold and scheduled jobs.</p>
+            <div className="rugged-result">We grew Rugged to <strong>seven figures</strong> in our first six months.</div>
+            <p>Here’s what surprised me. Building the foundation took work. Running it week to week was actually pretty easy.</p>
+            <p>At one point, we had a pile of estimates out and hardly any coming back signed. We could pull them up, see who needed a call and change when our follow-ups went out. We could do that ourselves before spending another dollar on leads.</p>
+            <p>And I remember thinking…</p>
+            <blockquote>Imagine if Caleb and I had to pay somebody thousands of dollars every month, on top of our ad spend, to do what we just did.</blockquote>
             <p>And mind you, <strong>I was the one charging a monthly retainer.</strong></p>
-            <p>That made me take a hard look at what my clients really needed from me. Some wanted me to run everything. Others wanted someone to build it right, sit down with their team and teach them what to look for. After that, they mostly wanted somebody they could call when they had a question.</p>
-            <h3>Why was an ongoing retainer the price of getting started?</h3>
-            <p>We trusted these owners to price jobs, manage crews and make payroll, but somehow we’d made adjusting an ad budget feel like a trade secret.</p>
-            <p>That’s why we built The Unlocked Agency. We put the foundation in place in accounts you own, then work through your actual numbers with you until you know what to change, when to change it and when to leave it alone.</p>
-            <p>If you’d rather spend that time running your business and pay us to manage it, I get it. If you’d rather put that money toward hiring someone in-house, I want you to know exactly what to teach them.</p>
-            <p><em>I want you to keep us around because we’re worth it to you. You should know how to run it either way.</em></p>
+            <p>Some of my clients wanted me to handle everything. Others just needed me to set it up, show them how it worked and be around when they had a question.</p>
+            <h3>Why should both of those owners have to pay me every month?</h3>
+            <p>You can price a job, manage a crew and make payroll. I’m pretty sure I can teach you how to change an ad budget. I don’t know why we’ve made that such a trade secret.</p>
+            <p>That’s why we built The Unlocked Agency. Your website, phone numbers, ad accounts and customer records belong to you. We build the system with your team and teach you how to run it.</p>
+            <p>If you want us to keep managing it, we’re here. If you’d rather put that money toward your next hire, we’ll make sure you know what to teach them.</p>
+            <p><em>I want you to keep us around because we’re worth it to you.</em></p>
             <div className="actions">{button}</div>
           </div>
         </section>
