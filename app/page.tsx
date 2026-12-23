@@ -127,7 +127,7 @@ export default function Home() {
         <section className="hero own-hero">
           <div className="wrap">
             <div className="copy">
-              <div className="tag">The anti-agency agency</div>
+              <div className="tag">Your Personal Marketing Agency</div>
               <h1>
                 <span>Own your</span>{" "}<span><em>marketing.</em></span>
               </h1>
@@ -171,7 +171,7 @@ export default function Home() {
               <div><div className="tag">04 · The Unlocked Agency<svg aria-hidden="true" className="mini-mark mini-spark" viewBox="0 0 24 24" fill="currentColor"><path d="M10 3Q11 12 20 13Q11 14 10 23Q9 14 0 13Q9 12 10 3Z"/><path d="M19 0Q19.5 4 24 5Q19.5 6 19 10Q18.5 6 14 5Q18.5 4 19 0Z"/></svg></div>
               <h3 className="owner-choice">We offer a fourth option.</h3></div>
               <div><p>Hire us to build a marketing system you own. We connect your website, landing pages, CRM and follow-up around how your team books work. Once it all works together, we launch your ads.</p>
-              <p>We teach you how to run it. Keep us on, take it in-house or manage it yourself.</p></div>
+              <p>Our goal is to build a marketing system you can run without us and a partnership you never want to leave.</p></div>
             </div>
             <h3 className="business-examples">What that looks like in two different businesses</h3>
             <div className="paths">
@@ -324,20 +324,18 @@ export default function Home() {
               td:last-child .compare-line b{color:var(--olive)}
             }
           `}</style>
-          <table className="agency-compare" aria-label="How the Unlocked approach compares with a typical agency">
-            <thead><tr><th scope="col">The typical agency</th><th scope="col">The Unlocked way</th></tr></thead>
+          <table className="agency-compare" aria-label="Agency dependency compared with a client-owned marketing partnership">
+            <thead><tr><th scope="col">Agency dependency</th><th scope="col">The Unlocked partnership</th></tr></thead>
             <tbody>
               {[
-                ["A website template with your logo on it.", "Landing pages built around the decision your customer needs to make, from requesting a quote to booking a consultation."],
-                ["The same ads as the business down the street.", "Campaigns built around your work, your market and the services you have room to sell."],
-                ["A lead notification in your inbox.", "You choose what happens next. Send an instant reply, route the lead to your team for a call or combine the two."],
-                ["A report full of clicks and impressions.", "A way to connect ad spend to booked appointments, closed sales and revenue."],
-                ["A support ticket every time your team changes.", "The access and training to update your own forms, calendars and automations."],
-                ["Separate specialists for your website, ads and sales software.", "One team that works with yours to connect the whole process."],
-                ["Switching agencies can mean starting over.", "Keep your accounts, customer records and campaign history, whoever manages them next."]
+                ["Your agency owns the accounts your business runs on.", "We build in accounts you control from day one, even when we manage everything for you."],
+                ["You have to ask for a report to see where your money went.", "You can see spend, bookings and sales in your dashboard. We walk through the numbers together."],
+                ["Only your agency knows what happens after someone fills out a form.", "We map out who gets each lead, when follow-up happens and how to change it as your team grows."],
+                ["Every small change requires a support ticket.", "We teach you to update your pages, calendars and campaigns. If you’d rather have us handle it, we can."],
+                ["You keep paying because switching would mean starting over.", "Keep us on for ongoing strategy and campaign management, or take it in-house. Your systems, data and campaign history stay with you."]
               ].map(([typical,unlocked])=><tr key={typical}>
-                <td><div className="compare-line"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d="M4 10h12"/></svg><div><b>The typical agency</b>{typical}</div></div></td>
-                <td><div className="compare-line"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="m3 10 5 5 9-10"/></svg><div><b>The Unlocked way</b>{unlocked}</div></div></td>
+                <td><div className="compare-line"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d="M4 10h12"/></svg><div><b>Agency dependency</b>{typical}</div></div></td>
+                <td><div className="compare-line"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="m3 10 5 5 9-10"/></svg><div><b>The Unlocked partnership</b>{unlocked}</div></div></td>
               </tr>)}
             </tbody>
           </table>
