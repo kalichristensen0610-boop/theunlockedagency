@@ -266,6 +266,7 @@ export default function Home() {
             #main #how h2,#main #faq h2,#main #about h2,#main .spend h2{font-size:clamp(36px,4vw,68px);margin:16px 0 24px}
             #main #about{align-items:center}
             #main #about .owner-portrait{position:static}
+            #main #about .owner-title{font:600 clamp(18px,1.5vw,24px)/1.3 var(--display);color:var(--paper);margin:-10px 0 24px}
             #main #about .story-text p+p{margin-top:18px}
             #main .voices{border-top:1px solid var(--line-dark)}
             #main .voices .link{color:var(--g)}
@@ -322,13 +323,13 @@ export default function Home() {
         <section id="about" className="wrap area grid story" aria-labelledby="owners-name">
           <div className="owner-portrait">
             <div className="photo owners">
-              <img loading="lazy" src={b.portrait} alt="Kali and Caleb Christensen" width="1147" height="1371" />
+              <img loading="lazy" src={b.portrait} alt="Kali Christensen with her husband" width="1147" height="1371" />
             </div>
-            <div className="portrait-note">Founders of The Unlocked Agency <span>North Texas</span></div>
           </div>
           <div className="story-text">
-            <div className="tag">Our story · In Kali’s words</div>
-            <h2 id="owners-name">Kali &amp; Caleb <em>Christensen</em></h2>
+            <div className="tag">Our story</div>
+            <h2 id="owners-name">Kali <em>Christensen</em></h2>
+            <div className="owner-title">Owner of The Unlocked Agency</div>
             <p>I grew up around family-owned businesses in the trades. I spent much of my childhood in service and sales offices or sitting on the tailgate of somebody’s truck shooting the shit with contractors. I developed a tremendous respect for the people behind these businesses because I understood what was riding on their success long before I understood anything about marketing.</p>
             <p>Years later, I found myself sitting across the table from those same business owners, selling advertising for one of the largest digital marketing companies in the country.</p>
             <p><strong>“You’re the sixth marketing company I’ve worked with.”</strong></p>
