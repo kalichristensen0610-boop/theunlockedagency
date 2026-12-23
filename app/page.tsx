@@ -161,11 +161,15 @@ export default function Home() {
               <li><h3>Buy a course.</h3><p>You spend your evenings learning how to build it all yourself after a full day of running your business.</p></li>
               <li><h3>Pay a lead broker.</h3><p>One homeowner requests a quote on HomeAdvisor. You pay for the lead, and other contractors can get that same request. Their phone blows up. Now you’re racing to call first and quote lowest. It’s a race to the bottom.</p></li>
             </ol>
-            <h3 className="owner-choice">What does it cost to win the job?</h3>
-            <p className="foundation-intro">Say you pay $90 for a shared lead and $30 to bring someone directly to you through your own ads. That’s three times the cost per lead. But how many leads from each source does it take to land a paying customer? That’s the math we want you to see.</p>
-            <p className="foundation-intro">We look under the hood with your team. We trace referrals, social messages and Google inquiries through your CRM and calendar to see what turns into revenue and where people drop off. Then we build your landing pages, sales pipeline and follow-up in your accounts and teach you how to run them.</p>
-            <h3 className="owner-choice business-examples">What should happen after someone clicks your ad?</h3>
-            <p className="foundation-intro">A contractor needs to know whether a job is worth a site visit. A med spa needs to get the right client on the right provider’s calendar. Here’s how we’d build for each.</p>
+            <div className="fourth-option">
+              <div className="tag">04 · The Unlocked Agency</div>
+              <h3 className="owner-choice">We offer a fourth option.</h3>
+              <p className="foundation-intro">Hire us to build a marketing system you own. We set it up in your accounts, launch your campaigns and teach you how to run it. Keep us on your team for as long as it makes business sense.</p>
+            </div>
+            <h3 className="owner-choice business-examples">How can we bring you more customers without understanding how you win them today?</h3>
+            <p className="foundation-intro">We sit down with your team and follow real customers from a referral, a Google search or a message on social media all the way to a paid invoice. We look at your CRM, who handles each step and what needs to change as you grow.</p>
+            <p className="foundation-intro">Even two concrete contractors might need different systems. One takes every call between pours. The other has three estimators covering different service areas. That changes what we ask on the landing page, where each request goes and who follows up.</p>
+            <p className="foundation-intro"><strong>Here’s what that looks like for a solo contractor and a med spa with a front desk.</strong></p>
             <div className="paths">
               <article>
                 <div className="tag">Concrete contractor</div>
@@ -228,7 +232,10 @@ export default function Home() {
             #main .owner-options h3,#main .owner-choice{font-size:clamp(24px,2.1vw,34px);line-height:1.15;margin:12px 0}
             #main .owner-options p{margin:0;font-size:clamp(16px,1.15vw,19px);opacity:1}
             #main .owner-choice{color:var(--olive)}
-            #main .business-examples{margin-top:36px}
+            #main .fourth-option{background:var(--ink);color:#fff;border-radius:16px;padding:clamp(22px,3vw,42px)}
+            #main .fourth-option :is(.tag,.owner-choice){color:var(--g)}
+            #main .fourth-option p{color:#fff;opacity:1;margin-bottom:0}
+            #main .business-examples{margin-top:36px;max-width:44ch}
             #main .foundation-intro+.foundation-intro{margin-top:16px}
             @media(max-width:819px){#main .owner-options{grid-template-columns:1fr}}
             #main .paths{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:32px}
