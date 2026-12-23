@@ -354,30 +354,18 @@ export default function Home() {
             <div className="tag">Our story</div>
             <h2 id="owners-name">Kali <em>Christensen</em></h2>
             <div className="owner-title">Owner of The Unlocked Agency</div>
-            <p>I grew up around family-owned businesses in the trades. I spent much of my childhood in service and sales offices or sitting on the tailgate of somebody’s truck shooting the shit with contractors. I developed a tremendous respect for the people behind these businesses because I understood what was riding on their success long before I understood anything about marketing.</p>
+            <p>I grew up around family-owned businesses in the trades, spending my childhood in service offices and sitting on the tailgates of trucks shooting the shit with contractors. I knew the families behind the names on those trucks, and I understood what was riding on their success long before I understood anything about marketing.</p>
             <p>Years later, I found myself sitting across the table from those same business owners, selling advertising for one of the largest digital marketing companies in the country.</p>
-            <p><strong>“You’re the sixth marketing company I’ve worked with.”</strong></p>
-            <p>I’d hear that far more often than I should have. My response was always, “Well, I’ll do my best to be your last.”</p>
-            <p>And I meant it.</p>
-            <p>I advanced quickly within the company, but the more businesses I worked with, the more I began questioning the fundamental approach to marketing.</p>
-            <p>We were selling nearly identical strategies to businesses with entirely different operational structures, profit margins, sales processes and growth objectives.</p>
+            <p>I advanced quickly, but the more businesses I worked with, the more I questioned the industry’s approach. We were selling nearly identical strategies to businesses with entirely different operations, margins, sales processes and ambitions.</p>
             <p><strong>How could we intelligently scale customer acquisition without understanding the business acquiring the customer?</strong></p>
-            <p>What was their cost to acquire a paying customer? Their average transaction value? Their closing ratio? Where were they losing opportunities? If we doubled their lead volume tomorrow, could their operational infrastructure support it?</p>
-            <p>And perhaps most importantly, if I was going to recommend that a business owner spend another dollar, shouldn’t I be able to articulate what that dollar was expected to accomplish?</p>
-            <p>I became fascinated with the relationship between marketing, sales and operations. The more I studied it, the more apparent it became that generating demand was only one component of building a scalable business.</p>
-            <p><strong>So in 2025, I went out on my own.</strong></p>
-            <p>I spent my first year working closely with business owners across multiple industries, engineering marketing systems around their individual business models. We connected customer acquisition, sales pipelines, automation and revenue attribution, giving owners visibility into the entire lifecycle of a customer.</p>
-            <p>Then Caleb and I decided to become our own case study.</p>
-            <p>We combined his background in sales with the infrastructure and acquisition strategies I’d developed for my clients and launched <a className="rugged-link" href="https://ruggedamericanexteriors.com/" target="_blank" rel="noopener noreferrer">Rugged American Exteriors</a> in North Texas.</p>
+            <p>If I was going to ask an owner to invest another dollar, I wanted to understand exactly what happened to the first one.</p>
+            <p>So in 2025, I went out on my own. I spent my first year working alongside business owners, studying their operations and building marketing systems around how they actually generated revenue.</p>
+            <p>Then my husband and I became our own case study. We took those same principles and launched <a className="rugged-link" href="https://ruggedamericanexteriors.com/" target="_blank" rel="noopener noreferrer">Rugged American Exteriors</a> in North Texas.</p>
             <h3>Seven figures in our first six months.</h3>
-            <p>For the first time, I was evaluating every marketing decision from both sides of the table.</p>
-            <p>And something became abundantly clear. Once the right infrastructure was established, the ongoing management of it was far less complicated than the marketing industry had led business owners to believe.</p>
-            <p>I began restructuring my agency around a principle I wish had been standard practice from the beginning.</p>
-            <p><strong>Business owners should own, understand and have the ability to operate the systems responsible for their growth.</strong></p>
-            <p>That’s how The Unlocked Agency was born.</p>
-            <p>I believe wholeheartedly in outsourcing. Hiring an agency can be an incredibly intelligent allocation of capital and resources. But that decision should be evaluated the same way you’d evaluate any other investment in your company.</p>
-            <p>Does it make financial sense? Does it create operational efficiency? Does it contribute to the growth of the business?</p>
-            <blockquote style={{fontFamily:"var(--display)",fontStyle:"normal",fontWeight:700}}>An agency should have to earn its place in your business every month. Ownership should never be part of the negotiation.</blockquote>
+            <p>For the first time, I was evaluating every marketing decision from both sides of the table. And it fundamentally changed how I believed an agency should operate.</p>
+            <p>I believe in outsourcing. I also believe business owners should own, understand and have the ability to operate the systems responsible for their growth.</p>
+            <p>That conviction became The Unlocked Agency.</p>
+            <blockquote style={{fontFamily:"var(--display)",fontStyle:"normal",fontWeight:700}}>An agency should earn its place in your business every month. Ownership should never be part of the negotiation.</blockquote>
             <div className="actions">{button}</div>
           </div>
         </section>
