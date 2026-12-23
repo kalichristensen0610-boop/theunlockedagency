@@ -154,34 +154,32 @@ export default function Home() {
         <section className="light" id="how" aria-labelledby="foundation-title">
           <div className="wrap area">
             <div className="tag">How it works</div>
-            <h2 id="foundation-title">Build the foundation. <em>Then scale with ads.</em></h2>
-            <p className="foundation-intro">For a lot of service business owners, it’s felt like there were only three ways to bring in more work.</p>
+            <h2 id="foundation-title">We build the foundation. <em>Then we scale with ads.</em></h2>
+            <p className="foundation-intro">For a lot of service business owners, bringing in more work used to feel like a choice between three options.</p>
             <ol className="owner-options">
-              <li><h3>Hire an agency.</h3><p>You pay a monthly retainer for someone to run your marketing. But what happens if you want to bring it in-house?</p></li>
-              <li><h3>Buy a course.</h3><p>You spend your evenings learning how to build it all yourself after a full day of running your business.</p></li>
-              <li><h3>Pay a lead broker.</h3><p>One homeowner requests a quote on HomeAdvisor. You pay for the lead, and other contractors can get that same request. Their phone blows up. Now you’re racing to call first and quote lowest. It’s a race to the bottom.</p></li>
+              <li><h3>Hire an agency.</h3><p>Pay a monthly retainer to have someone else run your marketing.</p></li>
+              <li><h3>Buy a course.</h3><p>Spend your evenings figuring out how to build and run it yourself.</p></li>
+              <li><h3>Pay a lead broker.</h3><p>Buy a lead on HomeAdvisor and race other contractors to reach the same homeowner.</p></li>
             </ol>
             <div className="fourth-option">
-              <div className="tag">04 · The Unlocked Agency</div>
-              <h3 className="owner-choice">We offer a fourth option.</h3>
-              <p className="foundation-intro">Hire us to build a marketing system you own. We set it up in your accounts, launch your campaigns and teach you how to run it. Keep us on your team for as long as it makes business sense.</p>
+              <div><div className="tag">04 · The Unlocked Agency</div>
+              <h3 className="owner-choice">We offer a fourth option.</h3></div>
+              <div><p>Hire us to build a marketing system you own. We connect your website, landing pages, CRM and follow-up around how your team books work. Once it all works together, we launch your ads.</p>
+              <p>We teach you how to run it. Keep us on, take it in-house or manage it yourself.</p></div>
             </div>
-            <h3 className="owner-choice business-examples">How can we bring you more customers without understanding how you win them today?</h3>
-            <p className="foundation-intro">We sit down with your team and follow real customers from a referral, a Google search or a message on social media all the way to a paid invoice. We look at your CRM, who handles each step and what needs to change as you grow.</p>
-            <p className="foundation-intro">Even two concrete contractors might need different systems. One takes every call between pours. The other has three estimators covering different service areas. That changes what we ask on the landing page, where each request goes and who follows up.</p>
-            <p className="foundation-intro"><strong>Here’s what that looks like for a solo contractor and a med spa with a front desk.</strong></p>
+            <h3 className="business-examples">What that looks like in two different businesses</h3>
             <div className="paths">
               <article>
                 <div className="tag">Concrete contractor</div>
-                <h3>Qualify the job while you’re on a pour.</h3>
-                <p>A homeowner clicks your patio ad and submits their address, project size and photos. Your system checks your service area and job minimum. If the project fits, it can text back, “Thanks for reaching out about your patio! When’s a good time to call?”</p>
-                <p><strong>No reply?</strong> Choose a friendly automated check-in or handle it personally. Once you agree on a time, the call goes on your calendar with the project details. Hire an estimator down the road? We can route those calls straight to them.</p>
+                <h4>You’re on a pour when a request comes in.</h4>
+                <p>A homeowner clicks your patio ad. Your form checks the address and job size against your service area and minimum. If it’s a fit, a text goes out asking, “When’s a good time to call?”</p>
+                <p><strong>No reply?</strong> Automate a check-in or call personally. When you hire an estimator, we can route requests straight to them.</p>
               </article>
               <article>
                 <div className="tag">Med spa</div>
-                <h3>Fill a new provider’s open appointments.</h3>
-                <p>You’ve hired an esthetician with openings on Tuesdays and Thursdays. Your facial ad takes clients to a page with the treatment details and that provider’s available times. Returning clients can book directly. New clients can choose a consultation.</p>
-                <p><strong>Someone has a question?</strong> Your front desk sees the inquiry and can pick up the conversation. Once the client books, the system stops following up about scheduling and sends appointment reminders instead.</p>
+                <h4>Your new esthetician has openings to fill.</h4>
+                <p>Your facial ad takes clients straight to that provider’s availability. Returning clients can book a treatment. New clients can schedule a consultation.</p>
+                <p><strong>Questions before booking?</strong> Your front desk takes over. Once the client books, appointment reminders replace booking follow-ups.</p>
               </article>
             </div>
           </div>
@@ -232,16 +230,19 @@ export default function Home() {
             #main .owner-options h3,#main .owner-choice{font-size:clamp(24px,2.1vw,34px);line-height:1.15;margin:12px 0}
             #main .owner-options p{margin:0;font-size:clamp(16px,1.15vw,19px);opacity:1}
             #main .owner-choice{color:var(--olive)}
-            #main .fourth-option{background:var(--ink);color:#fff;border-radius:16px;padding:clamp(22px,3vw,42px)}
+            #main .fourth-option{display:grid;grid-template-columns:2fr 3fr;gap:clamp(20px,3vw,48px);align-items:center;background:var(--ink);color:#fff;border-radius:16px;padding:clamp(22px,3vw,42px)}
             #main .fourth-option :is(.tag,.owner-choice){color:var(--g)}
-            #main .fourth-option p{color:#fff;opacity:1;margin-bottom:0}
-            #main .business-examples{margin-top:36px;max-width:44ch}
+            #main .fourth-option p{color:#fff;opacity:1;margin:0;font-size:clamp(16px,1.2vw,20px)}
+            #main .fourth-option p+p{margin-top:14px}
+            #main .fourth-option .owner-choice{font-size:clamp(32px,3vw,48px);margin:14px 0 0;line-height:1.05}
+            @media(max-width:819px){#main .fourth-option{grid-template-columns:1fr}}
+            #main .business-examples{margin:clamp(32px,4vw,56px) 0 0;font-size:clamp(25px,2.35vw,38px)}
             #main .foundation-intro+.foundation-intro{margin-top:16px}
             @media(max-width:819px){#main .owner-options{grid-template-columns:1fr}}
-            #main .paths{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:32px}
+            #main .paths{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:20px}
             #main .paths article{background:white;border:1px solid var(--line-light);padding:clamp(20px,2.3vw,36px);border-radius:16px}
             #main .paths .tag{color:var(--olive)}
-            #main .paths h3{font-size:clamp(25px,2.3vw,38px);margin:16px 0}
+            #main .paths h4{font-size:clamp(22px,1.85vw,30px);margin:16px 0;text-wrap:balance}
             #main .paths p{font-size:clamp(16px,1.15vw,19px);max-width:none;opacity:1}
             #main .paths p+p{border-top:1px solid var(--line-light);margin-top:20px;padding-top:16px}
             #main .paths strong{color:var(--olive)}
