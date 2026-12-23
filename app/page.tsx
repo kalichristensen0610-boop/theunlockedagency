@@ -171,7 +171,8 @@ export default function Home() {
               <div><div className="tag">04 · The Unlocked Agency<svg aria-hidden="true" className="mini-mark mini-spark" viewBox="0 0 24 24" fill="currentColor"><path d="M10 3Q11 12 20 13Q11 14 10 23Q9 14 0 13Q9 12 10 3Z"/><path d="M19 0Q19.5 4 24 5Q19.5 6 19 10Q18.5 6 14 5Q18.5 4 19 0Z"/></svg></div>
               <h3 className="owner-choice">We offer a fourth option.</h3></div>
               <div><p>Hire us to build a marketing system you own. We connect your website, landing pages, CRM and follow-up around how your team books work. Once it all works together, we launch your ads.</p>
-              <p>Our goal is to build a marketing system you can run without us and a partnership you never want to leave.</p></div>
+              <p>Our goal is to build a marketing system you can run without us and a partnership you never want to leave.</p>
+            </div>
             </div>
             <h3 className="business-examples">What that looks like in two different businesses</h3>
             <div className="paths">
