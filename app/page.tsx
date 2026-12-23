@@ -19,6 +19,10 @@ function Motion() {
           if (!isIntersecting) continue;
           io.unobserve(el);
           if (!motion.matches || el.getBoundingClientRect().top < 0) continue;
+          if (el.matches(".mini-mark, .sale-list")) {
+            el.classList.add("mark-in");
+            continue;
+          }
           const left = el.matches("h2"),
             big = el.matches(".end h2,#lead-options"),
             image = el.matches(".photo");
@@ -50,7 +54,7 @@ function Motion() {
     );
     document
       .querySelectorAll(
-        "main h2,.steps article,.handoff>div+div,.photo",
+        "main h2,.steps article,.handoff>div+div,.photo,.mini-mark,.sale-list",
       )
       .forEach((el) => io.observe(el));
     function paint() {
@@ -146,7 +150,9 @@ export default function Home() {
         <section className="track-record" aria-label="Client results and typical launch time">
           <dl className="wrap">
             <div><dt>Service businesses served</dt><dd>55+</dd></div>
-            <div><dt>Client revenue</dt><dd>$6M</dd></div>
+            <div><dt>Client revenue</dt><dd>$6M<svg className="mini-mark mini-bars" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
+                <rect x="1" y="14" width="5" height="9" rx="1.5"/><rect x="9" y="9" width="5" height="14" rx="1.5"/><rect x="17" y="2" width="5" height="21" rx="1.5"/>
+              </svg></dd></div>
             <div><dt>Typical first ad launch</dt><dd>7 days</dd></div>
           </dl>
         </section>
@@ -162,7 +168,7 @@ export default function Home() {
               <li><h3>Pay a lead broker.</h3><p>Buy a lead on HomeAdvisor and race other contractors to reach the same homeowner.</p></li>
             </ol>
             <div className="fourth-option">
-              <div><div className="tag">04 · The Unlocked Agency</div>
+              <div><div className="tag">04 · The Unlocked Agency<svg aria-hidden="true" className="mini-mark mini-spark" viewBox="0 0 24 24" fill="currentColor"><path d="M10 3Q11 12 20 13Q11 14 10 23Q9 14 0 13Q9 12 10 3Z"/><path d="M19 0Q19.5 4 24 5Q19.5 6 19 10Q18.5 6 14 5Q18.5 4 19 0Z"/></svg></div>
               <h3 className="owner-choice">We offer a fourth option.</h3></div>
               <div><p>Hire us to build a marketing system you own. We connect your website, landing pages, CRM and follow-up around how your team books work. Once it all works together, we launch your ads.</p>
               <p>We teach you how to run it. Keep us on, take it in-house or manage it yourself.</p></div>
@@ -188,7 +194,7 @@ export default function Home() {
         <section className="program" aria-labelledby="program-title">
           <div className="area wrap grid">
             <div>
-              <div className="tag">Your 12-week program</div>
+              <div className="tag">Your 12-week program<svg className="mini-mark mini-key" aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" fill="none" strokeWidth="2.3" strokeLinecap="round" strokeLinejoin="round"><circle cx="16.5" cy="7.5" r="5.5"/><path d="M12.5 11.5 3 21m2-2 2 2m1-5 2 2"/></svg></div>
               <h2 id="program-title">We build it with you. <em>Then we hand you the keys.</em></h2>
               <p>What work do you want more of? How much can your team take on? We look at what referrals, search and social content already bring in, then decide where paid ads can fill the gaps.</p>
               <p>We build in accounts you control from day one. You’ll see how everything connects and learn how to change it as your business grows.</p>
@@ -199,7 +205,7 @@ export default function Home() {
                 ["Week 1 // Build the foundation", "We build your landing pages and connect your website, calendar and call tracking to your CRM. We set up a custom sales pipeline around how you work, then test it together. Can a lead qualify, book and get the right follow-up while you’re busy? Once that works, we launch your first ads."],
                 ["Weeks 2–11 // Follow the money", "On a 30-minute call each week, we trace real inquiries through bookings, estimates and paid invoices. We coach you through what to change, whether that’s the ad, the page, the timing of a reminder or the budget."],
                 ["Week 12 // Take the lead", "You lead the review. You’ll know how to adjust a campaign, route leads to a new hire and see what you earned. We leave you with a written guide your team can use long after the last call."]
-              ].map(([title,body])=><article key={title}><h3>{title}</h3><p>{body}</p></article>)}
+              ].map(([title,body],index)=><article key={title}><h3>{title}{index===2 && <svg className="mini-mark mini-check" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="var(--g)"/><path d="m6.5 12 4 4 7-8" fill="none" stroke="var(--ink)" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round"/></svg>}</h3><p>{body}</p></article>)}
             </div>
           </div>
         </section>
@@ -209,6 +215,25 @@ export default function Home() {
           <div className="tag">Compare the approach</div>
           <h2 id="different">What changes when <em>you own the system?</em></h2>
           <style>{`
+            .mini-mark{display:inline-block;vertical-align:-.08em;width:22px;height:22px;flex:none;color:var(--olive);overflow:visible}
+            .mini-bars{width:clamp(14px,.52em,32px);height:auto;margin-left:.14em;vertical-align:baseline}
+            .mini-spark{color:var(--g);width:19px;height:19px}
+            .mini-check{margin-left:.32em;width:.8em;height:.8em}
+            @media(prefers-reduced-motion:no-preference){
+              .mini-bars.mark-in rect{transform-origin:center bottom;transform-box:fill-box;animation:ua-grow .56s cubic-bezier(.25,1.55,.5,1) backwards}
+              .mini-bars.mark-in rect:nth-child(2){animation-delay:.11s}
+              .mini-bars.mark-in rect:last-child{animation-delay:.22s}
+              .mini-spark.mark-in path{transform-box:fill-box;transform-origin:center;animation:ua-twinkle .7s ease-out backwards}
+              .mini-spark.mark-in path+path{animation-delay:.2s}
+              .mini-key.mark-in{animation:ua-turn .85s ease-in-out;transform-origin:70% 30%}
+              .mini-check.mark-in path,.sale-list.mark-in .sale-line svg path{stroke-dasharray:24;animation:ua-draw .55s .26s ease-out backwards}
+              .sale-list.mark-in li:nth-child(2) path{animation-delay:.38s}
+              .sale-list.mark-in li:nth-child(3) path{animation-delay:.5s}
+              @keyframes ua-grow{from{transform:scaleY(.12)}to{transform:scaleY(1)}}
+              @keyframes ua-twinkle{0%{transform:scale(.1) rotate(-55deg)}65%{transform:scale(1.22) rotate(8deg)}100%{transform:none}}
+              @keyframes ua-turn{0%,100%{transform:none}42%{transform:rotate(-32deg)}72%{transform:rotate(9deg)}}
+              @keyframes ua-draw{from{stroke-dashoffset:24}to{stroke-dashoffset:0}}
+            }
             .own-hero .retainer-note{display:inline-block;max-width:100%}
             .own-hero .key-lock{display:inline-block;width:1.25em;height:1.36em;vertical-align:-.26em;margin-right:.34em;overflow:visible}
             .key-lock .key-shackle{transform-origin:7px 12px;transform:rotate(-32deg)}
