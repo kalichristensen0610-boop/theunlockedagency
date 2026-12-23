@@ -132,7 +132,7 @@ export default function Home() {
               </p>
               <div className="ownership-promise">We build it. We teach you how it works. You own it.</div>
               <div className="actions">{button}<a className="jump-story" href="#how">See how it works <span aria-hidden="true">↓</span></a></div>
-              <div className="independent">12 weeks of hands-on coaching. No required retainer.</div>
+              <div className="independent">12 weeks of hands-on coaching. No ongoing retainer required.</div>
             </div>
           </div>
         </section>
