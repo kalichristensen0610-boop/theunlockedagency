@@ -127,7 +127,7 @@ export default function Home() {
         <section className="hero own-hero">
           <div className="wrap">
             <div className="copy">
-              <div className="tag">Your Personal Marketing Agency</div>
+              <div className="tag">Redefining the Agency Relationship</div>
               <h1>
                 <span>Own your</span>{" "}<span><em>marketing.</em></span>
               </h1>
