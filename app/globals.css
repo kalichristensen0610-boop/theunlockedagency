@@ -2380,7 +2380,7 @@ body .sale-list li{color:var(--ink)}
 .hero.own-hero .copy{max-width:1320px;margin-inline:auto}
 .hero.own-hero .tag,.hero.own-hero .actions{justify-content:center}
 .hero.own-hero .copy .tag:before{display:none}
-.hero.own-hero .copy h1{font-size:clamp(52px,8.15vw,130px);line-height:1.09;letter-spacing:-.052em;margin:20px auto}
+#main .own-hero .copy h1{font-size:clamp(52px,8.15vw,130px);line-height:1.09;letter-spacing:-.052em;margin:20px auto}
 .hero.own-hero .copy h1 span{display:inline-block}
 .hero.own-hero .copy h1 span+span{margin-left:.22em}
 .hero.own-hero .copy p{max-width:720px;margin:20px auto 0;text-wrap:balance}
@@ -2392,7 +2392,7 @@ body .sale-list li{color:var(--ink)}
 #recent-sales .sale-list li>span{color:#373834}
 #client-voices{border-top:1px solid var(--line-dark)}
 @media(max-width:819px){
- .hero.own-hero .copy h1{font-size:min(16vw,88px);line-height:1.06}
+ #main .own-hero .copy h1{font-size:min(16vw,88px);line-height:1.06}
  .hero.own-hero .copy h1 span,.hero.own-hero .copy h1 span+span{display:block;margin-inline:auto}
  .hero.own-hero .copy p{max-width:46ch;text-wrap:pretty}
 }
