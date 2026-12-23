@@ -132,7 +132,14 @@ export default function Home() {
               </p>
               <div className="ownership-promise">We build it. We teach you how it works. You own it.</div>
               <div className="actions">{button}<a className="jump-story" href="#how">See how it works <span aria-hidden="true">↓</span></a></div>
-              <div className="independent">12 weeks of hands-on coaching. No ongoing retainer required.</div>
+              <div className="independent">12 weeks of hands-on coaching.{" "}
+                <span className="retainer-note"><svg className="key-lock" aria-hidden="true" width="20" height="22" viewBox="0 0 22 24">
+                  <path className="key-shackle" d="M7 13V8a5 5 0 0 1 10 0v4" fill="none" stroke="currentColor" strokeWidth="2.3" strokeLinecap="round"/>
+                  <rect x="4" y="11" width="16" height="12" rx="3.5" fill="currentColor"/>
+                  <path d="M12 16v3" stroke="var(--g)" strokeWidth="2.2" strokeLinecap="round"/>
+                  <circle cx="12" cy="16" r="1.8" fill="var(--g)"/>
+                </svg>No ongoing retainer required.</span>
+              </div>
             </div>
           </div>
         </section>
@@ -199,6 +206,13 @@ export default function Home() {
           <div className="tag">Compare the approach</div>
           <h2 id="different">What changes when <em>you own the system?</em></h2>
           <style>{`
+            .own-hero .retainer-note{display:inline-block;max-width:100%}
+            .own-hero .key-lock{display:inline-block;width:1.25em;height:1.36em;vertical-align:-.26em;margin-right:.34em;overflow:visible}
+            .key-lock .key-shackle{transform-origin:7px 12px;transform:rotate(-32deg)}
+            @media(prefers-reduced-motion:no-preference){
+              .key-lock .key-shackle{animation:unlock-hero 720ms 650ms ease-in-out both}
+              @keyframes unlock-hero{0%{transform:rotate(0)}22%{transform:translateY(1px)}62%{transform:rotate(-40deg)}83%{transform:rotate(-28deg)}100%{transform:rotate(-32deg)}}
+            }
             #main .own-hero .ownership-promise{font-size:clamp(18px,1.5vw,23px);line-height:1.35;font-weight:700;text-wrap:balance;margin-top:18px}
             #main .own-hero .copy h1 span+span{margin-left:0}
             #main .program{background:#fff;color:var(--ink)}
