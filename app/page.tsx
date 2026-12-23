@@ -159,24 +159,25 @@ export default function Home() {
             <ol className="owner-options">
               <li><h3>Hire an agency.</h3><p>You pay a monthly retainer for someone to run your marketing. But what happens if you want to bring it in-house?</p></li>
               <li><h3>Buy a course.</h3><p>You spend your evenings learning how to build it all yourself after a full day of running your business.</p></li>
-              <li><h3>Pay a lead broker.</h3><p>If you’ve paid for leads on Angi or HomeAdvisor, you know the game. One homeowner, several bids. Who calls first? Who comes in cheapest? It can turn into a race to the bottom.</p></li>
+              <li><h3>Pay a lead broker.</h3><p>One homeowner requests a quote on HomeAdvisor. You pay for the lead, and other contractors can get that same request. Their phone blows up. Now you’re racing to call first and quote lowest. It’s a race to the bottom.</p></li>
             </ol>
-            <h3 className="owner-choice">You can hire help and still own the whole thing.</h3>
-            <p className="foundation-intro">What would it cost to bring that same customer directly to you through your own ads? We start by looking under the hood with you. We follow real inquiries from referrals, social media and Google through your inbox, CRM and calendar to see what turns into paid work and where leads slip through the cracks.</p>
-            <p className="foundation-intro">We show you what’s working, recommend what to change and build it right in your accounts. We connect your landing pages, set up your sales pipeline and automate the follow-ups you want handled behind the scenes.</p>
-            <p className="foundation-intro">We teach you how it all works so you can run it yourself, bring it in-house or keep us on your team. You keep the keys either way.</p>
+            <h3 className="owner-choice">What does it cost to win the job?</h3>
+            <p className="foundation-intro">Say you pay $90 for a shared lead and $30 to bring someone directly to you through your own ads. That’s three times the cost per lead. But how many leads from each source does it take to land a paying customer? That’s the math we want you to see.</p>
+            <p className="foundation-intro">We look under the hood with your team. We trace referrals, social messages and Google inquiries through your CRM and calendar to see what turns into revenue and where people drop off. Then we build your landing pages, sales pipeline and follow-up in your accounts and teach you how to run them.</p>
+            <h3 className="owner-choice business-examples">What should happen after someone clicks your ad?</h3>
+            <p className="foundation-intro">A contractor needs to know whether a job is worth a site visit. A med spa needs to get the right client on the right provider’s calendar. Here’s how we’d build for each.</p>
             <div className="paths">
               <article>
                 <div className="tag">Concrete contractor</div>
-                <h3>You’re on a pour when a lead comes in.</h3>
-                <p>A homeowner requests a patio estimate through your ad. Your system can check their address and project size against your service area and job minimum, then send a quick text. “Hey, thanks for reaching out about your patio! When’s a good time to give you a call?”</p>
-                <p><strong>No reply?</strong> You choose what to automate. We can set up a friendly check-in or leave the outreach to you. When the homeowner replies, your system can add the call to your calendar or your sales rep’s, with the project details and photos right there. Nobody has to dig through texts to get ready for the call.</p>
+                <h3>Qualify the job while you’re on a pour.</h3>
+                <p>A homeowner clicks your patio ad and submits their address, project size and photos. Your system checks your service area and job minimum. If the project fits, it can text back, “Thanks for reaching out about your patio! When’s a good time to call?”</p>
+                <p><strong>No reply?</strong> Choose a friendly automated check-in or handle it personally. Once you agree on a time, the call goes on your calendar with the project details. Hire an estimator down the road? We can route those calls straight to them.</p>
               </article>
               <article>
                 <div className="tag">Med spa</div>
-                <h3>You’re filling a new provider’s calendar.</h3>
-                <p>Your front desk already handles bookings. A returning client can book directly. Someone finding you through an ad can learn about the service, choose a consultation time and get a reminder. Your team can see who asked a question but never booked.</p>
-                <p><strong>When you open a second location,</strong> the client picks a location and sees the right providers and available times.</p>
+                <h3>Fill a new provider’s open appointments.</h3>
+                <p>You’ve hired an esthetician with openings on Tuesdays and Thursdays. Your facial ad takes clients to a page with the treatment details and that provider’s available times. Returning clients can book directly. New clients can choose a consultation.</p>
+                <p><strong>Someone has a question?</strong> Your front desk sees the inquiry and can pick up the conversation. Once the client books, the system stops following up about scheduling and sends appointment reminders instead.</p>
               </article>
             </div>
           </div>
@@ -227,6 +228,7 @@ export default function Home() {
             #main .owner-options h3,#main .owner-choice{font-size:clamp(24px,2.1vw,34px);line-height:1.15;margin:12px 0}
             #main .owner-options p{margin:0;font-size:clamp(16px,1.15vw,19px);opacity:1}
             #main .owner-choice{color:var(--olive)}
+            #main .business-examples{margin-top:36px}
             #main .foundation-intro+.foundation-intro{margin-top:16px}
             @media(max-width:819px){#main .owner-options{grid-template-columns:1fr}}
             #main .paths{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:32px}
