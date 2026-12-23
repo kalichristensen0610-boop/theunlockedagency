@@ -232,6 +232,9 @@ export default function Home() {
             #main .better,#main #about{border:0}
             #main .better h2{max-width:none;margin-bottom:28px}
             #main .track-record dt{font-size:clamp(11px,1vw,14px);line-height:1.35;letter-spacing:.04em}
+            #recent-sales .sale-list li{background:var(--gray);border-color:var(--line-dark);color:#fff}
+            #recent-sales .sale-list li>b,#recent-sales .sale-list li>span,#recent-sales .sale-line strong{color:#fff;opacity:1}
+            #recent-sales .sale-line>span{color:var(--g)}
             #main .wins-book p{font:600 clamp(19px,1.6vw,26px)/1.25 var(--display)}
             #main .wins-book .cta span{color:inherit}
             #main .steps h3{font-size:clamp(24px,2.15vw,36px);margin:20px 0 12px}
@@ -302,9 +305,12 @@ export default function Home() {
           <div className="story-text">
             <div className="tag">Our story · In Kali’s words</div>
             <h2 id="owners-name">Kali &amp; Caleb <em>Christensen</em></h2>
-            <p>I grew up sitting on tailgates shooting the shit with contractors. Half the time, I knew the whole family behind the name on the truck. I had a lot of respect for the guy who’d put in a full day on a job site, then go home and spend his evening getting estimates out so his crew had work the next week.</p>
-            <p>Years later, selling ads, I’d sit across from that same kind of owner and leave with a dozen ideas. But for all the little things I could point to that made us “different,” we were selling pretty much the same package as the last guy. Even a simple change meant calling corporate. I moved up quickly, but I knew what I really wanted. <em>I wanted to be the person who could sit across from you, hear what you needed and actually build it.</em></p>
-            <p>In 2025, I opened my own agency. I spent my first year asking clients to walk me through how they won business. A med spa books a consultation. A concrete contractor measures a patio and sends a bid. I built the follow-up around those differences, and the systems started bringing my clients a lot of new business. Then Caleb and I figured, <em>why don’t we do this for ourselves?</em> We paired his contracting experience with the same systems I’d built for other contractors and started <a className="rugged-link" href="https://ruggedamericanexteriors.com/" target="_blank" rel="noopener noreferrer">Rugged American Exteriors</a> here in North Texas. We grew it to <strong>seven figures in our first six months.</strong> I want you to have the same control we had. So we build your system, teach you how every piece works and hand you the keys.</p>
+            <p>I grew up around family businesses in the trades. If I wasn’t in a service or sales office, I was sitting on the tailgate of somebody’s truck shooting the shit with contractors. I knew the families behind the names on those trucks. I knew what a slow month meant at home, too.</p>
+            <p>Years later, I sold ads for a national marketing company. I’d sit across from an owner who’d already tried five agencies and tell them, “I’ll do my best to be your last.” I meant it. But I’d leave that meeting with a dozen ideas for their business and very little say in what actually got built.</p>
+            <p>I could tell you how many calls your ads brought in. I couldn’t always tell you which ones turned into paying customers. <em>If I was going to ask you to spend more, shouldn’t I be able to show you what the last dollar did?</em></p>
+            <p>In 2025, I opened my own agency. I spent that first year asking owners to walk me through a real sale. Who answered the phone? What happened after the estimate went out? I built their systems around those answers, from the first inquiry all the way to a paid invoice.</p>
+            <p>Then Caleb and I put that approach to work in our own business. We paired his sales experience with the systems I’d built for contractors and launched <a className="rugged-link" href="https://ruggedamericanexteriors.com/" target="_blank" rel="noopener noreferrer">Rugged American Exteriors</a> here in North Texas. We grew it to <strong>seven figures in our first six months.</strong></p>
+            <p>Running Rugged changed how I ran my agency. Once we had the foundation in place, we could handle a lot ourselves. I wanted my clients to have that same choice. So I started moving their systems into their own accounts and teaching them how to run everything.</p>
             <blockquote style={{fontFamily:"var(--display)",fontStyle:"normal",fontWeight:700}}>If you keep us on retainer, it should be because you want us on your team. You shouldn’t have to pay us every month to keep the keys.</blockquote>
             <div className="actions">{button}</div>
           </div>
