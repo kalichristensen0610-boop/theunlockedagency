@@ -132,7 +132,7 @@ export default function Home() {
                 <span>Own your</span>{" "}<span><em>marketing.</em></span>
               </h1>
               <p>
-                We build the systems behind your business’s growth. From websites, landing pages and paid ads to your CRM, automated follow-ups and revenue tracking, everything works together around how you run your business and where you want to take it.
+                We connect your website, landing pages, ads and CRM so you can automate follow-up and see which campaigns bring in paying customers.
               </p>
               <div className="ownership-promise">We build it. We teach you how it works. You own it.</div>
               <div className="actions">{button}<a className="jump-story" href="#how">See how it works <span aria-hidden="true">↓</span></a></div>
@@ -161,7 +161,7 @@ export default function Home() {
           <div className="wrap area">
             <div className="tag">How it works</div>
             <h2 id="foundation-title">We build the foundation. <em>Then we scale with ads.</em></h2>
-            <p className="foundation-intro">For a lot of service business owners, bringing in more work used to feel like a choice between three options.</p>
+            <p className="foundation-intro">For many service business owners, getting more work used to come down to three options.</p>
             <ol className="owner-options">
               <li><h3>Hire an agency.</h3><p>Pay a monthly retainer to have someone else run your marketing.</p></li>
               <li><h3>Buy a course.</h3><p>Spend your evenings figuring out how to build and run it yourself.</p></li>
@@ -170,23 +170,23 @@ export default function Home() {
             <div className="fourth-option">
               <div><div className="tag">04 · The Unlocked Agency<svg aria-hidden="true" className="mini-mark mini-spark" viewBox="0 0 24 24" fill="currentColor"><path d="M10 3Q11 12 20 13Q11 14 10 23Q9 14 0 13Q9 12 10 3Z"/><path d="M19 0Q19.5 4 24 5Q19.5 6 19 10Q18.5 6 14 5Q18.5 4 19 0Z"/></svg></div>
               <h3 className="owner-choice">We offer a fourth option.</h3></div>
-              <div><p>Hire us to build a marketing system you own. We connect your website, landing pages, CRM and follow-up around how your team books work. Once it all works together, we launch your ads.</p>
+              <div><p>We build around how your team turns an inquiry into a booked job or appointment. Then we launch your ads.</p>
               <p>Our goal is to build a marketing system you can run without us and a partnership you never want to leave.</p>
             </div>
             </div>
-            <h3 className="business-examples">What that looks like in two different businesses</h3>
+            <h3 className="business-examples">How it works in your business</h3>
             <div className="paths">
               <article>
                 <div className="tag">Concrete contractor</div>
                 <h4>You’re on a pour when a request comes in.</h4>
-                <p>A homeowner clicks your patio ad. Your form checks the address and job size against your service area and minimum. If it’s a fit, a text goes out asking, “When’s a good time to call?”</p>
-                <p><strong>No reply?</strong> Automate a check-in or call personally. When you hire an estimator, we can route requests straight to them.</p>
+                <p>A homeowner clicks your patio ad. Your form checks their address and project size. If both qualify, an automatic text asks, “When’s a good time to call?”</p>
+                <p><strong>No reply?</strong> Automate a check-in or call personally. When you hire an estimator, requests can go straight to them.</p>
               </article>
               <article>
                 <div className="tag">Med spa</div>
                 <h4>Your new esthetician has openings to fill.</h4>
-                <p>Your facial ad takes clients straight to that provider’s availability. Returning clients can book a treatment. New clients can schedule a consultation.</p>
-                <p><strong>Questions before booking?</strong> Your front desk takes over. Once the client books, appointment reminders replace booking follow-ups.</p>
+                <p>Your facial ad opens your new provider’s calendar. Returning clients book a treatment. New clients book a consultation.</p>
+                <p><strong>Questions before booking?</strong> Your front desk steps in. Once booked, clients get appointment reminders.</p>
               </article>
             </div>
           </div>
@@ -197,15 +197,15 @@ export default function Home() {
             <div>
               <div className="tag">Your 12-week program<svg className="mini-mark mini-key" aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" fill="none" strokeWidth="2.3" strokeLinecap="round" strokeLinejoin="round"><circle cx="16.5" cy="7.5" r="5.5"/><path d="M12.5 11.5 3 21m2-2 2 2m1-5 2 2"/></svg></div>
               <h2 id="program-title">We build it with you. <em>Then we hand you the keys.</em></h2>
-              <p>What work do you want more of? How much can your team take on? We look at what referrals, search and social content already bring in, then decide where paid ads can fill the gaps.</p>
-              <p>We build in accounts you control from day one. You’ll see how everything connects and learn how to change it as your business grows.</p>
+              <p>We look at what referrals, search and social already bring in, what work you want more of and how much your team can handle.</p>
+              <p>You control the accounts from day one. We show you how to adapt the system as you grow.</p>
               <div className="actions">{button}</div>
             </div>
             <div className="steps">
               {[
-                ["Week 1 // Build the foundation", "We build your landing pages and connect your website, calendar and call tracking to your CRM. We set up a custom sales pipeline around how you work, then test it together. Can a lead qualify, book and get the right follow-up while you’re busy? Once that works, we launch your first ads."],
-                ["Weeks 2–11 // Follow the money", "On a 30-minute call each week, we trace real inquiries through bookings, estimates and paid invoices. We coach you through what to change, whether that’s the ad, the page, the timing of a reminder or the budget."],
-                ["Week 12 // Take the lead", "You lead the review. You’ll know how to adjust a campaign, route leads to a new hire and see what you earned. We leave you with a written guide your team can use long after the last call."]
+                ["Week 1 // Build the foundation", "We build your landing pages and sales pipeline, then connect your website, calendar and call tracking to your CRM. Together, we test lead qualification, booking and follow-up before launching ads."],
+                ["Weeks 2–11 // Follow the money", "Each week, we spend 30 minutes tracing inquiries through bookings, estimates and paid invoices. Together, we decide what to adjust in your ads, follow-up or budget."],
+                ["Week 12 // Take the lead", "You lead the review. You’ll know how to adjust ads, route leads and track revenue. Your team gets a written guide."]
               ].map(([title,body],index)=><article key={title}><h3>{title}{index===2 && <svg className="mini-mark mini-check" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="var(--g)"/><path d="m6.5 12 4 4 7-8" fill="none" stroke="var(--ink)" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round"/></svg>}</h3><p>{body}</p></article>)}
             </div>
           </div>
