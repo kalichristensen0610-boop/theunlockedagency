@@ -2,7 +2,7 @@
 import { useEffect, useState } from "react";
 import BusinessDisclosure from "../business-disclosure";
 const url="https://api.leadconnectorhq.com/widget/booking/VYh0roM0ee0UWSP0BvAg";
-export function CalendarSection({onHome=false}:{onHome?:boolean}){
+export function CalendarSection({onHome=false,consentPage=false}:{onHome?:boolean,consentPage?:boolean}){
  const [source,setSource]=useState("");
  useEffect(()=>{
   const destination=new URL(url);
@@ -30,9 +30,8 @@ export function CalendarSection({onHome=false}:{onHome?:boolean}){
  <Title id="call-title">Ready to own <em>your marketing?</em></Title>
  <p className="call-intro">Tell us what you want to grow and how you book customers today. We’ll talk through what to keep, what to build and whether you’re ready to put ad spend behind it.</p>
  <div id="calendar">{source&&<iframe title="Choose a time for your discovery call" src={source} loading={onHome?"lazy":"eager"}/>}</div>
- <div className="below"><a href={source||url} target="_blank" rel="noopener noreferrer">Open calendar separately</a><a href="/book#inquiry">Prefer to send an inquiry?</a></div>
- {!onHome&&<>
- <section aria-labelledby="updates-title" style={{margin:"0 auto 18px",background:"#f6f7f0",maxWidth:790,padding:"20px clamp(16px,3vw,30px)",borderRadius:16,textAlign:"left",font:"15px/1.55 Arial,sans-serif",color:"#242820"}}>
+ <div className="below"><a href={source||url} target="_blank" rel="noopener noreferrer">Open calendar separately</a></div>
+ {consentPage&&<section aria-labelledby="updates-title" style={{margin:"0 auto 18px",background:"#f6f7f0",maxWidth:790,padding:"20px clamp(16px,3vw,30px)",borderRadius:16,textAlign:"left",font:"15px/1.55 Arial,sans-serif",color:"#242820"}}>
    <h2 id="updates-title" style={{font:"bold 22px/1.3 Georgia,serif",letterSpacing:0,textTransform:"none",margin:"0 0 6px"}}>Optional texts from The Unlocked Agency</h2>
    <p style={{margin:"0 0 12px"}}>Choose a <a href="#calendar">time above</a> and tap <strong>Select</strong>. To get texts, check the box under <strong>Enter details</strong>.</p>
    <div style={{background:"white",padding:"14px 16px",border:"1px solid #d7ddcf",borderRadius:10}}>
@@ -44,10 +43,9 @@ export function CalendarSection({onHome=false}:{onHome?:boolean}){
     </div>
     <div style={{marginTop:8}}><a href="/privacy-policy">Privacy Policy</a> · <a href="/terms">Terms of Service</a></div>
    </div>
- </section>
-
- <div className="below"><a href="/">The Unlocked Agency</a>Dallas–Fort Worth, TX <a href="tel:+16822903986">(682) 290-3986</a><a href="mailto:info@theunlockedagency.com">info@theunlockedagency.com</a></div>
+ </section>}
+ {!onHome&&<><div className="below"><a href="/">The Unlocked Agency</a>Dallas–Fort Worth, TX <a href="tel:+16822903986">(682) 290-3986</a><a href="mailto:info@theunlockedagency.com">info@theunlockedagency.com</a></div>
  <BusinessDisclosure /></>}
  </section>
 }
-export default function Book(){return <main><CalendarSection/></main>}
+export default function Book(){return <main><CalendarSection consentPage/></main>}

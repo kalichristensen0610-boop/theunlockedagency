@@ -1,3 +1,4 @@
+import { Confirmation } from "../confirmation";
 import Script from "next/script";
 import BusinessDisclosure from "../business-disclosure";
 import "../book/intake.css";
@@ -7,7 +8,7 @@ const id="jGfbLRzC8Kpu6NxLwGQl";
 const src="https://links.theunlockedagency.com/widget/form/"+id;
 
 export default async function Prep({searchParams}:{searchParams:Promise<{complete?:string}>}){
- if((await searchParams).complete==="1")return <main style={{maxWidth:680,margin:"auto",padding:"16vh 24px",textAlign:"center"}}><h1 style={{font:"500 44px/1.1 Georgia,serif"}}>Thanks for sharing!</h1><p style={{margin:"22px 0"}}>Our team has your answers. Your call is already booked. Check your confirmation email for the Google Meet link.</p><a href="/" style={{textDecoration:"underline"}}>Back to The Unlocked Agency</a></main>;
+ if((await searchParams).complete==="1")return <Confirmation prepared/>;
  return <main className="uf intake-page">
  <style>{`
  .intake-page{padding:20px clamp(12px,4vw,58px) 32px}
@@ -27,7 +28,7 @@ export default async function Prep({searchParams}:{searchParams:Promise<{complet
  <section className="intake-content">
  <div className="steps">Your call is booked · Optional prep</div>
  <h1>Where do you want your business to grow?</h1>
- <p className="intro">Your Google Meet link is in your confirmation email. Tell us which services you want to book more often and what slows your team down today. Use the same email and phone you booked with. Text updates are optional.</p>
+ <p className="intro">Your Google Meet link is in your confirmation email. Tell us which services you want to book more often and what slows your team down today. Use the same email and phone number you used to book your call.</p>
  <iframe className="intake-frame" title="Strategy call | Business questionnaire" src={src} id={"inline-"+id}
  data-layout="{'id':'INLINE'}" data-trigger-type="alwaysShow" data-trigger-value="" data-activation-type="alwaysActivated" data-activation-value="" data-deactivation-type="neverDeactivate" data-deactivation-value="" data-form-name="Strategy call | Business questionnaire" data-height="2190" data-layout-iframe-id={"inline-"+id} data-form-id={id} data-cookie-consent="true" data-cookie-consent-provider="auto"/>
  <Script src="https://links.theunlockedagency.com/js/form_embed.js" strategy="afterInteractive"/>
